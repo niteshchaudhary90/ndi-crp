@@ -42,10 +42,10 @@
 - [x] Complete `docs/API_DOCUMENTATION.md` and `docs/TESTING.md`
 
 ## Milestone 6: React + TypeScript Frontend & Interactive Nepal Map
-- [ ] Scaffold Vite + React + TypeScript + Tailwind CSS frontend
-- [ ] Build reusable layout, loading/empty/error states, charts, and Leaflet Nepal map
-- [ ] Implement all 7 pages connected to live FastAPI endpoints
-- [ ] Write and run frontend component tests
+- [x] Scaffold Vite + React + TypeScript + Tailwind CSS frontend (`frontend/`)
+- [x] Build reusable layout, loading/empty/error states, charts, and Leaflet Nepal map
+- [x] Implement all 7 pages connected to live FastAPI endpoints (`Overview`, `Map`, `Risk Analysis`, `Historical`, `Analytics`, `Data Sources`, `About`)
+- [x] Write and run frontend component tests (`vitest`: 4/4 passed; `tsc -b && vite build`: succeeded)
 
 ## Milestone 7: Backup & Recovery, Docker Deployment & Final QA
 - [ ] Implement and test local project ZIP backup (`scripts/backup_project.ps1`)
