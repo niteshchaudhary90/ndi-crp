@@ -1,0 +1,51 @@
+# NDI-CRP Implementation Checklist
+
+> Note: Items are only checked `[x]` after actual execution and verification.
+
+## Milestone 1: Project Foundation & Environment Verification
+- [x] Create monorepo directory structure (`data/`, `ml/`, `backend/`, `frontend/`, `reports/`, `docs/`, `scripts/`)
+- [x] Create `.gitignore` and `.env.example` (no secrets committed)
+- [x] Verify external data source reachability (`bipadportal.gov.np/api/v1/`, `dhm.gov.np`, `icimod.org`)
+- [x] Create Python `.venv` and install verified backend/ML dependencies
+- [x] Initialize Git repository and create initial baseline commit (`Initial project setup`)
+- [x] Create and verify local ZIP backup script (`scripts/backup_project.ps1`)
+- [ ] Install missing local runtime tools on workstation (Node.js LTS, PostgreSQL, Docker Desktop)
+
+## Milestone 2: Data Ingestion, Validation & Dictionary
+- [ ] Implement BIPAD API v1 ingestion (`ml/ingest_bipad.py`) for hazards, districts, municipalities, incidents, rain/river stations
+- [ ] Implement CSV/JSON cleaning, standardization, deduplication, and validation (`ml/preprocess.py`)
+- [ ] Save raw snapshots (`data/raw/`) and processed datasets (`data/processed/`)
+- [ ] Generate Data Validation Report (`data/reports/`)
+- [ ] Complete `docs/DATA_DICTIONARY.md` and `docs/DATA_SOURCES.md`
+
+## Milestone 3: Exploratory Data Analysis & Explainable ML Pipeline
+- [ ] Implement EDA script (`ml/eda.py`) and save figures to `reports/figures/`
+- [ ] Evaluate defensibility of supervised labels and document leakage strategy
+- [ ] Implement `ml/train.py` (Decision Tree & Random Forest comparison) and `ml/explain.py`
+- [ ] Save versioned model artifacts & evaluation report (`ml/artifacts/`)
+- [ ] Complete `docs/ML_METHODOLOGY.md` and `docs/LIMITATIONS.md`
+
+## Milestone 4: PostgreSQL Database Schema, Migrations & Seeding
+- [ ] Design normalized SQLAlchemy ORM models (`districts`, `municipalities`, `disaster_incidents`, `environmental_measurements`, `model_predictions`, `data_sources`)
+- [ ] Initialize Alembic and create initial migration
+- [ ] Implement idempotent database seed script (`backend/app/db/seed.py`)
+- [ ] Complete `docs/DATABASE_SCHEMA.md`
+
+## Milestone 5: FastAPI Backend & Automated Backend/ML Tests
+- [ ] Implement Pydantic schemas, service layer, and all required `/api/*` endpoints
+- [ ] Configure CORS, structured logging, environment validation, and error handling
+- [ ] Write and execute Pytest suite (API + DB + ML tests)
+- [ ] Complete `docs/API_DOCUMENTATION.md` and `docs/TESTING.md`
+
+## Milestone 6: React + TypeScript Frontend & Interactive Nepal Map
+- [ ] Scaffold Vite + React + TypeScript + Tailwind CSS frontend
+- [ ] Build reusable layout, loading/empty/error states, charts, and Leaflet Nepal map
+- [ ] Implement all 7 pages connected to live FastAPI endpoints
+- [ ] Write and run frontend component tests
+
+## Milestone 7: Backup & Recovery, Docker Deployment & Final QA
+- [ ] Implement and test local project ZIP backup (`scripts/backup_project.ps1`)
+- [ ] Implement and test PostgreSQL `pg_dump` / `pg_restore` scripts
+- [ ] Create Dockerfiles and `docker-compose.yml`
+- [ ] Complete `docs/BACKUP_AND_RECOVERY.md`, `docs/DEPLOYMENT.md`, and final `README.md`
+- [ ] Execute full Final Quality Check and prepare internship portfolio notes

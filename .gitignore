@@ -1,0 +1,43 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python virtual environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Local backups and database dumps (keep outside repo or untracked)
+backups/
+*.sql
+*.dump
+*.bak
+*.zip
+
+# Large raw data snapshots (manifests and sample data can be committed separately)
+data/raw/*.json
+data/raw/*.csv
+!data/raw/.gitkeep
+!data/raw/*_manifest.json
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
