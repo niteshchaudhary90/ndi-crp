@@ -80,11 +80,15 @@ erDiagram
         int affected_families
         int houses_destroyed
         bigint estimated_loss_npr
+        int historical_event_count
+        string nearest_rain_station_id
+        float nearest_rain_station_km
         string severity_tier
     }
 
     ENVIRONMENTAL_MEASUREMENTS {
         int id PK
+        string measurement_uid UK
         int source_id FK
         int district_id FK
         int municipality_id FK
@@ -127,11 +131,18 @@ erDiagram
 ## 3. Indexing Strategy
 - **`disaster_incidents`:**
   - Unique index on `external_disaster_id` (enables idempotent ingestion/upsert).
-  - B-tree indexes on `disaster_type`, `event_date`, `district_id`, `municipality_id`, and composite `(disaster_type, event_date)` for fast dashboard filters and trend queries.
+  - B-tree indexes on `disaster_type`, `event_date`, `district_id`, `municipality_id`, `(disaster_type, event_date)`, and `(district_id, event_date)` for fast dashboard filters and trend queries.
 - **`environmental_measurements`:**
-  - Unique composite index on `(measurement_type, station_external_id, measured_at)` to prevent duplicate sensor snapshots.
-  - Indexes on `district_id`, `measurement_type`, and `measured_at`.
+  - Unique index on `measurement_uid` (`{measurement_type}:{station_external_id}:{measured_at}`) to prevent duplicate sensor snapshots even when `measured_at` is null.
+  - Composite index on `(measurement_type, measured_at)` plus indexes on `district_id`, `station_external_id`, and `measured_at`.
 - **`districts` & `municipalities`:**
   - Unique indexes on `bipad_id` and `code`; standard index on `name_en` and `district_id`.
 - **`model_predictions`:**
   - Indexes on `district_id` and `created_at` for auditability and history.
+
+---
+
+## 4. Migrations & Idempotent Seeding
+- **ORM Models:** `backend/app/db/models.py`
+- **Migration Script:** `backend/alembic/versions/0001_initial_schema.py`
+- **Seeding Script:** `backend/app/db/seed.py` (loads `77` districts, `774` municipalities, `12,907` incidents, `967` station/weather records, and `4` data sources idempotently in 1,000-row batches).

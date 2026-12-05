@@ -28,10 +28,11 @@
 - [x] Verify automated ML & anti-leakage unit tests (`pytest`: 8/8 passed)
 
 ## Milestone 4: PostgreSQL Database Schema, Migrations & Seeding
-- [ ] Design normalized SQLAlchemy ORM models (`districts`, `municipalities`, `disaster_incidents`, `environmental_measurements`, `model_predictions`, `data_sources`)
-- [ ] Initialize Alembic and create initial migration
-- [ ] Implement idempotent database seed script (`backend/app/db/seed.py`)
-- [ ] Complete `docs/DATABASE_SCHEMA.md`
+- [x] Design normalized SQLAlchemy ORM models (`data_sources`, `districts`, `municipalities`, `disaster_incidents`, `environmental_measurements`, `model_predictions`)
+- [x] Initialize Alembic and create initial migration (`0001_initial_schema.py`)
+- [x] Implement and verify idempotent database seed script (`backend/app/db/seed.py`)
+- [x] Complete `docs/DATABASE_SCHEMA.md`
+- [ ] Run `alembic upgrade head` and `python -m app.db.seed` against live PostgreSQL once `.env` is configured with local DB password
 
 ## Milestone 5: FastAPI Backend & Automated Backend/ML Tests
 - [ ] Implement Pydantic schemas, service layer, and all required `/api/*` endpoints
