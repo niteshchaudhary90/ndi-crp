@@ -84,7 +84,7 @@ export function DataSourcesPage() {
             <h3 className="font-semibold">Known Dataset Limitations</h3>
             <ul className="mt-1.5 list-disc space-y-1 pl-5 text-xs text-amber-900">
               <li>BIPAD incident logs reflect reported occurrences (presence-only reporting bias; remote minor events may be under-reported).</li>
-              <li>`estimatedLoss` and `cause` fields contain missing values across many legacy records.</li>
+              <li><code>estimatedLoss</code> and <code>cause</code> fields contain missing values across many legacy records.</li>
               <li>DHM rain and river station feeds represent discrete point monitoring snapshots rather than continuous gridded rainfall across every ward.</li>
             </ul>
           </div>

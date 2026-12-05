@@ -68,7 +68,7 @@ export function AboutPage() {
             <Cpu className="h-5 w-5 text-emerald-600" /> ML Methodology & Limitations
           </h2>
           <p className="mt-2 text-sm text-slate-700">
-            The Random Forest classifier operates on a 9,240-row district-month panel (`2017–2026`) using strictly lagged historical counts (`shift(1)`), seasonality encodings, and static station elevation/counts. It is evaluated on unseen future years (`2024–2026`) and 5-fold district `GroupKFold` without fabricating missing historical rainfall values.
+            The Random Forest classifier operates on a 9,240-row district-month panel (2017–2026) using strictly lagged historical counts (<code>shift(1)</code>), seasonality encodings, and static station elevation/counts. It is evaluated on unseen future years (2024–2026) and 5-fold district <code>GroupKFold</code> without fabricating missing historical rainfall values.
           </p>
         </div>
 

@@ -1,6 +1,6 @@
 {
   "model_version": "v1.0.0",
-  "trained_at_utc": "2026-12-05T06:55:26.879319+00:00",
+  "trained_at_utc": "2026-12-05T06:59:52.410457+00:00",
   "random_seed": 42,
   "selected_model": "RandomForestClassifier",
   "task_definition": "Experimental 3-class District-Month Historical Incident Activity Tier classification (Low=0, Moderate=1-2, Elevated=3+ reported incidents) using strictly lagged pre-month features.",

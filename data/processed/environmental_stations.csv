@@ -1,4 +1,5 @@
 station_external_id,measurement_type,station_name,basin,district_id,municipality_id,latitude,longitude,elevation_m,measured_at,rainfall_1h_mm,rainfall_24h_mm,river_water_level_m,river_warning_level_m,river_danger_level_m,temperature_min_c,temperature_max_c,humidity_pct,station_status,source
+rain-116,rain_station,Chandragadi Airport,Mechi,4.0,4003.0,26.570391,88.075144,95.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-226,rain_station,Surkhet (Birendra Nagar),,64.0,59003.0,28.58786944,81.63516111,720.0,2020-08-29T18:05:14Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-581,rain_station,Tulsipur,,52.0,56010.0,28.072547,82.278636,607.0,2026-11-05T00:00:29Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-204,rain_station,Kamala River at Titriya,Kamala,17.0,17007.0,26.895948,86.22266,182.0,2020-09-10T03:35:20Z,0.0,27.2,,,,,,,NORMAL,hydrology.gov.np
@@ -7,41 +8,42 @@ rain-105,rain_station,Jogbudha,Mahakali,74.0,73007.0,29.12785778,80.34740778,379
 rain-362,rain_station,Kapilvastu,,38.0,50003.0,27.75636,83.0484679,174.0,2024-04-01T00:15:26Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-279,rain_station,Arung at Batasa (Rainfall),,481.0,76008.0,27.693036,83.953015,,2022-10-08T00:00:19Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-219,rain_station,Bheri at Samaijighat,Karnali,64.0,59002.0,28.5167,81.6667,,2020-07-14T18:15:18Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-535,rain_station,Hardinath,Kamla,17.0,17014.0,26.8,85.98333333,93.0,2026-12-05T06:30:11Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-344,rain_station,Babai at Chepang,Babai,65.0,58002.0,28.3565601,81.7135456,308.0,2022-12-08T00:00:18Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-656,rain_station,DUMRAKOT,Seti,68.0,70006.0,29.16335194,81.0118,1042.0,2026-12-05T06:45:07Z,0.0,1.8,,,,,,,NORMAL,hydrology.gov.np
 rain-337,rain_station,"Jumleti, Pokhara",,46.0,40004.0,28.284297943,83.9853439,,2021-10-03T00:15:46Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-248,rain_station,Riukhola (Bankatta),Narayani,35.0,35099.0,27.503344,84.278768,105.0,2021-04-26T05:15:42Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-198,rain_station,Haraincha,Kankai,5.0,5015.0,26.61000889,87.37074778,93.0,2021-09-15T14:00:45Z,,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-257,rain_station,Arung at Batasa (Rainfall),Narayani,481.0,76008.0,27.693036,83.953015,,2021-07-03T11:45:47Z,,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-657,rain_station,Kakerpakha,Mahakali,73.0,74002.0,29.65825694,80.53816111,783.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-39,rain_station,Bimalnagar (Rainfall),Narayani,43.0,38002.0,27.95,84.41,,2021-09-18T05:15:45Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-235,rain_station,"Achham, Kamalbazar",Karnali,69.0,69004.0,29.052831,81.34188,,2021-02-04T18:15:57Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-591,rain_station,Kalidamar,Karnali,64.0,59002.0,28.42094722,81.72940833,635.0,2026-09-17T00:00:11Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-4,rain_station,BudhanilKantha,Bagmati,27.0,27001.0,27.764588,85.352159,,2021-09-16T07:30:48Z,0.0,1.2,,,,,,,NORMAL,hydrology.gov.np
 rain-5,rain_station,Bijuwar Tar,West Rapti,53.0,52007.0,28.10354722,82.85201667,835.0,2022-01-11T00:00:44Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-115,rain_station,Dadeldhura_AWS,Mahakali,74.0,73003.0,29.30167,80.58778,1880.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-414,rain_station,Lukla Airport,Koshi,11.0,11003.0,27.68639,86.72817,2786.0,2026-12-05T06:45:11Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-181,rain_station,Bagmati at Khokana,Bagmati,28.0,25004.0,27.632222,85.293333,1255.0,2024-06-05T00:15:13Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-190,rain_station,Dhankuta_AWS,,7.0,7003.0,26.9833,87.3459,1153.0,2022-02-23T10:15:48Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-228,rain_station,Arun at Turkeghat,Koshi,10.0,9005.0,27.311719,87.189561,,2020-10-02T18:05:14Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-232,rain_station,Melung,Koshi,22.0,22007.0,27.513304,86.058485,1536.0,2022-02-23T10:15:48Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-414,rain_station,Lukla Airport,Koshi,11.0,11003.0,27.68639,86.72817,2786.0,2026-12-05T06:30:13Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-145,rain_station,Manthali Airport,Koshi,21.0,21005.0,27.39129,86.05911,496.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-45,rain_station,Aadhi Khola at Borlangpul,Narayani,42.0,39010.0,28.072732,83.811066,227.0,2021-09-18T05:15:45Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-303,rain_station,Ghalekharka,Narayani,46.0,40002.0,28.34472778,83.99905556,1665.0,2026-12-05T06:45:08Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-70,rain_station,Sahu Khark,Karnali,74.0,73005.0,29.21137583,80.62386694,2092.0,2026-03-16T06:30:22Z,0.0,17.2,,,,,,,NORMAL,hydrology.gov.np
 rain-15,rain_station,Rajaiya (rainfall station),Narayani,31.0,31004.0,27.43276,84.99817,,2021-09-18T05:15:46Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-57,rain_station,Chaurjhari Tar,Karnali,542.0,54003.0,28.65399306,82.21030694,863.0,2021-09-19T00:30:47Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-192,rain_station,Jyamirebari,Narayani,46.0,40002.0,28.40266667,83.98291389,1525.0,2021-09-18T05:15:46Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-6,rain_station,Chisapani(Karnali),Seti,67.0,71011.0,28.64721944,81.28542778,201.0,2021-09-19T00:30:47Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-575,rain_station,Rivan,,46.0,40002.0,28.32501667,83.91145,1506.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-315,rain_station,Aadhi Khola at Borlangpul (Rainfall),Narayani,42.0,39010.0,28.072732,83.811066,227.0,2026-10-07T00:00:05Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-387,rain_station,Rani Jaruwa Nursery,Babai,65.0,58003.0,28.33735833,81.33784167,145.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-575,rain_station,Rivan,,46.0,40002.0,28.32501667,83.91145,1506.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-250,rain_station,Budiganga at Chitreghat,Karnali,69.0,69005.0,29.15,81.208,227.0,2021-05-23T00:15:49Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-256,rain_station,Riukhola (Bankatta),Narayani,35.0,35099.0,27.503344,84.278768,105.0,2021-09-15T00:30:44Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-246,rain_station,Kumalgaon (rainfall),Narayani,39.0,47007.0,27.903204,83.770637,,2021-09-16T07:30:48Z,,15.6,,,,,,,NORMAL,hydrology.gov.np
 rain-208,rain_station,Okhaldhunga,Koshi,13.0,12007.0,27.3082,86.5042,1725.0,2021-09-18T05:15:46Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-182,rain_station,Kathmandu Airport_Runway,Bagmati,27.0,27006.0,27.68683,85.352523,1337.0,2021-09-29T00:15:47Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-535,rain_station,Hardinath,Kamla,17.0,17014.0,26.8,85.98333333,93.0,2026-12-05T06:45:09Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-506,rain_station,Phatepur,Koshi,16.0,15014.0,26.73666694,86.93144806,83.0,2025-04-30T05:15:15Z,508.896,11495.48,,,,,,,NORMAL,hydrology.gov.np
+rain-657,rain_station,Kakerpakha,Mahakali,73.0,74002.0,29.65825694,80.53816111,783.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-231,rain_station,Machhi Khola,Narayani,44.0,36005.0,28.23155,84.874304,550.0,2023-04-07T00:00:44Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-505,rain_station,Takukot,Narayani,44.0,36011.0,28.0823248,84.7042663,1268.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-145,rain_station,Manthali Airport,Koshi,21.0,21005.0,27.39129,86.05911,496.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-251,rain_station,Mari at Nayagaon,West Rapti,53.0,52005.0,28.076667,82.798889,,2022-01-11T00:00:44Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-576,rain_station,Sandhepani,Seti,67.0,71006.0,28.66417611,80.97850889,159.0,2026-03-16T06:30:22Z,0.0,5.8,,,,,,,NORMAL,hydrology.gov.np
 rain-273,rain_station,Sakhar at Tanahun,Narayani,43.0,38001.0,27.87916,84.53583,,2021-06-25T08:45:44Z,0.6,7.8,,,,,,,NORMAL,hydrology.gov.np
@@ -49,8 +51,8 @@ rain-291,rain_station,Gorkha (Birenchowk),Narayani,44.0,36007.0,27.97138889,84.5
 rain-50,rain_station,Santbajh,Mahakali,73.0,74001.0,29.4973,80.49741194,1881.0,2026-03-16T06:30:22Z,0.0,22.2,,,,,,,NORMAL,hydrology.gov.np
 rain-9,rain_station,Ghorahi,Babai,52.0,56005.0,28.037222,82.484167,,2021-09-17T00:30:49Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-10,rain_station,Gularia,,65.0,58005.0,28.203333,81.350556,,2022-01-02T00:00:46Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-648,rain_station,Thaprek,,43.0,38010.0,28.09111667,84.17326111,1131.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-552,rain_station,Chandragiri,,27.0,27002.0,27.674997,85.227859,1565.0,2026-10-30T07:00:07Z,0.0,0.6,,,,,,,NORMAL,hydrology.gov.np
+rain-371,rain_station,Aurahikhola at Godana,Karnali,65.0,58008.0,28.4485859,81.280054,,2026-12-05T06:45:05Z,,0.4,,,,,,,NORMAL,hydrology.gov.np
 rain-1,rain_station,"Achham, Kamalbazar",Karnali,69.0,69004.0,29.052831,81.34188,,2021-05-28T23:57:45Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-422,rain_station,Melamchi at Nakote,Koshi,24.0,23005.0,28.010844,85.535356,,2024-06-15T00:15:29Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-42,rain_station,"Itram, Birendranagar",Karnali,64.0,59003.0,28.602,81.624,,2021-01-18T08:57:46Z,,,,,,,,,NORMAL,hydrology.gov.np
@@ -58,142 +60,140 @@ rain-532,rain_station,GOPGHAT (Golabhat),Karnali,69.0,69006.0,29.28495694,81.274
 rain-234,rain_station,Melamchi at Nakote,Koshi,24.0,23005.0,28.010656,85.535703,,2021-01-27T18:15:47Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-113,rain_station,Bharatpur Airport,Narayani,35.0,35001.0,27.673928,84.431489,215.0,2026-10-30T07:00:06Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-104,rain_station,Chaurbandale,Mahakali,74.0,73002.0,29.157537,80.464178,1308.0,2021-09-13T11:15:45Z,0.0,858993472.4,,,,,,,NORMAL,hydrology.gov.np
-rain-371,rain_station,Aurahikhola at Godana,Karnali,65.0,58008.0,28.4485859,81.280054,,2026-12-05T06:30:07Z,,0.4,,,,,,,NORMAL,hydrology.gov.np
-rain-340,rain_station,Thori,Narayani,34.0,34014.0,27.36333333,84.57861111,243.0,2026-12-05T06:30:17Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-340,rain_station,Thori,Narayani,34.0,34014.0,27.36333333,84.57861111,243.0,2026-12-05T06:45:15Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-222,rain_station,Lohare Khola at Tallo Dungeshwor,Karnali,63.0,60005.0,28.784518,81.584198,,2021-09-13T08:45:45Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-2,rain_station,Bagasoti,West Rapti,52.0,56008.0,27.876389,82.803056,,2021-09-18T05:15:45Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-595,rain_station,West Rapti at Kusum Rainfall,West Rapti,66.0,57008.0,28.0075,82.093889,199.0,2026-12-05T06:30:18Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-227,rain_station,Arghakhanchi,,40.0,51006.0,27.885,83.1397,1575.0,2022-01-06T00:00:44Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-7,rain_station,Dailekh,Karnali,63.0,60009.0,28.83811111,81.70848333,1394.0,2021-07-31T00:00:47Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-21,rain_station,Siraha_Hydro,,15.0,16016.0,26.65,86.21,102.0,2022-01-22T00:00:44Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-387,rain_station,Rani Jaruwa Nursery,Babai,65.0,58003.0,28.33735833,81.33784167,145.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-427,rain_station,Chankhu,Koshi,22.0,22004.0,27.7728,86.2619,1397.0,2023-07-02T00:00:20Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-35,rain_station,Ilam Tea State_AWS,Kankai,3.0,3004.0,26.9095,87.9231,,2021-09-17T00:30:49Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-18,rain_station,SindhuliGadi,Bagmati,20.0,20005.0,27.266667,85.946667,,2021-09-17T04:30:47Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-97,rain_station,Danda,Narayani,481.0,76007.0,27.625647,84.090786,,2021-09-16T08:30:46Z,,9.6,,,,,,,NORMAL,hydrology.gov.np
-rain-458,rain_station,Anp Chour,Narayani,41.0,46009.0,28.12424389,83.32046694,738.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-458,rain_station,Anp Chour,Narayani,41.0,46009.0,28.12424389,83.32046694,738.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-327,rain_station,Chisapani(Karnali),Karnali,67.0,71011.0,28.64721944,81.28542778,201.0,2026-03-16T06:30:11Z,0.0,11.4,,,,,,,NORMAL,hydrology.gov.np
 rain-96,rain_station,Chiuri,Karnali,68.0,70002.0,28.99836306,80.80443194,1492.0,2026-03-16T06:30:11Z,0.0,8.0,,,,,,,NORMAL,hydrology.gov.np
 rain-205,rain_station,Nagarkot,Bagmati,29.0,26002.0,27.7,85.516667,,2021-10-12T00:15:44Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-424,rain_station,Chandarku,Koshi,24.0,23003.0,27.861439,85.95972,2303.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-202,rain_station,Mai Pokhari,Kankai,3.0,3004.0,27.00523,87.92863,2119.0,2021-09-17T00:30:49Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-56,rain_station,Trishuli at Betrawati,Narayani,25.0,28002.0,27.97,85.18,,2021-09-13T12:15:45Z,,18.0,,,,,,,NORMAL,hydrology.gov.np
-rain-116,rain_station,Chandragadi Airport,Mechi,4.0,4003.0,26.570391,88.075144,95.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-424,rain_station,Chandarku,Koshi,24.0,23003.0,27.861439,85.95972,2303.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-209,rain_station,Jomsom,Nayarani,48.0,42003.0,28.784025,83.729894,,2021-09-13T12:15:44Z,,0.8,,,,,,,NORMAL,hydrology.gov.np
+rain-437,rain_station,Chandrapur.,Bagmati,32.0,32003.0,27.15852,85.408021,178.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-34,rain_station,Mul Ghat,Koshi,7.0,7003.0,26.93175,87.31969,286.0,2021-09-18T05:15:46Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-106,rain_station,Kolagaun at Jorayal,Karnali (Thuligad),68.0,70005.0,29.120099,80.709455,,2022-01-02T00:00:46Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-437,rain_station,Chandrapur.,Bagmati,32.0,32003.0,27.15852,85.408021,178.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-428,rain_station,Dainsili (Sidhhapur),,73.0,74006.0,29.41647389,80.656015,2083.0,2026-03-16T06:30:11Z,0.0,20.0,,,,,,,NORMAL,hydrology.gov.np
 rain-49,rain_station,Trishuli at Kali Khola (Rainfall),Narayani,43.0,38001.0,27.8333,84.55,147.0,2021-09-18T05:15:46Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-656,rain_station,DUMRAKOT,Seti,68.0,70006.0,29.16335194,81.0118,1042.0,2026-12-05T06:30:09Z,0.0,1.8,,,,,,,NORMAL,hydrology.gov.np
-rain-115,rain_station,Dadeldhura_AWS,Mahakali,74.0,73003.0,29.30167,80.58778,1880.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-326,rain_station,Chaurjhari Tar,Karnali,542.0,54003.0,28.65399306,82.21030694,863.0,2025-06-21T00:15:10Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-529,rain_station,Dharmpani,Mahakali,72.0,75006.0,29.74093194,80.38900389,1167.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-197,rain_station,Singati,Koshi,22.0,22004.0,27.756831,86.193569,,2022-02-17T00:00:45Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-651,rain_station,Dhaulatiya (Dallekhdhar),Mahakali,72.0,75008.0,29.79923194,80.624715,2071.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-529,rain_station,Dharmpani,Mahakali,72.0,75006.0,29.74093194,80.38900389,1167.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-271,rain_station,Malangwa,Lokhandeni,19.0,19018.0,26.85282222,85.55730833,87.0,2025-11-20T00:15:20Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-259,rain_station,Shaktikhor(Rainfall),Narayani,35.0,35003.0,27.721124,84.585119,,2021-07-03T11:45:47Z,0.0,31.4,,,,,,,NORMAL,hydrology.gov.np
 rain-238,rain_station,Melamchi at Nakote,Koshi,24.0,23005.0,28.010844,85.535356,,2023-06-08T00:16:00Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-38,rain_station,Chautara,Koshi,24.0,23004.0,27.75378333,85.73207778,1552.0,2026-05-24T00:00:07Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-660,rain_station,Dhunche_JICS_AWS,,23.0,29001.0,28.110661,85.305032,1858.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-513,rain_station,Damauli,,43.0,38005.0,27.973675,84.26509167,347.0,2025-05-04T05:00:10Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-637,rain_station,Dumariya,,32.0,32003.0,27.059262,85.33885,125.0,2026-12-05T06:30:10Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-651,rain_station,Dhaulatiya (Dallekhdhar),Mahakali,72.0,75008.0,29.79923194,80.624715,2071.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-660,rain_station,Dhunche_JICS_AWS,,23.0,29001.0,28.110661,85.305032,1858.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-466,rain_station,Bolde,Koshi,24.0,23005.0,27.924032,85.524275,,2026-10-30T07:00:07Z,0.4,19.6,,,,,,,NORMAL,hydrology.gov.np
-rain-285,rain_station,Dumkauli,Narayani,481.0,76004.0,27.680534,84.22817,199.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-426,rain_station,Sunkoshi at Pachuwarghat,Koshi,30.0,24013.0,27.5537,85.7487,514.0,2024-05-08T00:15:37Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-16,rain_station,Achham at Safebagar,,69.0,69009.0,29.21091,81.22175,,2022-02-13T00:00:46Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-637,rain_station,Dumariya,,32.0,32003.0,27.059262,85.33885,125.0,2026-12-05T06:45:08Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-285,rain_station,Dumkauli,Narayani,481.0,76004.0,27.680534,84.22817,199.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-262,rain_station,Bhairahawa_AWOS_28,,37.0,49008.0,27.505331,83.398854,109.0,2022-02-21T11:00:41Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-641,rain_station,Dumkibas,,481.0,76001.0,27.59102222,83.86770278,167.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-92,rain_station,Gandakot,Narayani,39.0,47007.0,27.86541111,83.95603056,519.0,2026-12-05T06:30:10Z,0.0,0.4,,,,,,,NORMAL,hydrology.gov.np
-rain-303,rain_station,Ghalekharka,Narayani,46.0,40002.0,28.34472778,83.99905556,1665.0,2026-12-05T06:30:10Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-641,rain_station,Dumkibas,,481.0,76001.0,27.59102222,83.86770278,167.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-92,rain_station,Gandakot,Narayani,39.0,47007.0,27.86541111,83.95603056,519.0,2026-12-05T06:45:08Z,0.0,0.4,,,,,,,NORMAL,hydrology.gov.np
 rain-317,rain_station,Bimalnagar (Rainfall),Narayani,43.0,38002.0,27.95,84.41,,2026-10-30T00:00:06Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-201,rain_station,Chitti-Lamjung,Narayani,45.0,37001.0,28.205577,84.43742,1080.0,2021-04-19T18:15:48Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-193,rain_station,Ghalekharka,Narayani,46.0,40002.0,28.34472778,83.99905556,1665.0,2021-09-16T07:30:48Z,0.0,14.0,,,,,,,NORMAL,hydrology.gov.np
 rain-363,rain_station,Amlekhganj,Narayani,33.0,33005.0,27.282872,84.991582,310.0,2025-08-11T00:15:07Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-292,rain_station,Jeetpur,Kankai,3.0,3002.0,26.879517,87.820265,1391.0,2026-12-05T06:30:12Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-402,rain_station,Badigad at Rudrabeni,Narayani,41.0,46011.0,27.972,83.4669,511.0,2026-06-06T00:30:05Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-394,rain_station,Lohare Khola at Tallo Dungeshwor,Karnali,63.0,60005.0,28.784518,81.584198,,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-229,rain_station,Rake,Kankai,2.0,2002.0,27.027,87.796,2158.0,2021-06-18T12:00:43Z,,8.0,,,,,,,NORMAL,hydrology.gov.np
-rain-276,rain_station,Rainastar,Narayani,45.0,37007.0,28.076181,84.476667,588.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-589,rain_station,Dadimadi,Karnali,63.0,60001.0,29.085353187994567,81.53230531688304,1250.0,2026-12-05T06:30:09Z,,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-292,rain_station,Jeetpur,Kankai,3.0,3002.0,26.879517,87.820265,1391.0,2026-12-05T06:45:09Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-394,rain_station,Lohare Khola at Tallo Dungeshwor,Karnali,63.0,60005.0,28.784518,81.584198,,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-276,rain_station,Rainastar,Narayani,45.0,37007.0,28.076181,84.476667,588.0,2026-12-05T06:45:13Z,0.2,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-220,rain_station,Kanyam Tea State,Kankai,3.0,3010.0,26.868,88.078,1573.0,2021-09-17T00:30:49Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-356,rain_station,Lete,,48.0,42005.0,28.636261,83.605801,2617.0,2025-06-10T15:15:17Z,86.7,86.7,,,,,,,NORMAL,hydrology.gov.np
-rain-586,rain_station,Ghap AWS,,44.0,36004.0,28.529,84.831,2160.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-589,rain_station,Dadimadi,Karnali,63.0,60001.0,29.085353187994567,81.53230531688304,1250.0,2026-12-05T06:45:07Z,,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-586,rain_station,Ghap AWS,,44.0,36004.0,28.529,84.831,2160.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-281,rain_station,Nijgadh,Narayani,33.0,33010.0,27.184582,85.18584,244.0,2026-03-16T06:30:20Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-289,rain_station,Lohare Khola at Tallo Dungeshwor,Karnali,63.0,60005.0,28.784518,81.584198,,2021-10-20T01:45:46Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-515,rain_station,Kallagoth (Krishnapur),,75.0,72005.0,28.861957,80.4404371,189.0,2025-05-04T05:00:13Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-304,rain_station,Kumalgaon (rainfall),Narayani,39.0,47007.0,27.903204,83.770637,,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-93,rain_station,Shera Gaun,Karnali,541.0,77002.0,28.57825806,82.81537306,2170.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-187,rain_station,Gumthang_AWS,Bagmati,24.0,23002.0,27.865346,85.86016,1890.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-304,rain_station,Kumalgaon (rainfall),Narayani,39.0,47007.0,27.903204,83.770637,,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-93,rain_station,Shera Gaun,Karnali,541.0,77002.0,28.57825806,82.81537306,2170.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-153,rain_station,Jaleshore,Koshi,18.0,18007.0,26.644521,85.803789,68.0,2023-08-21T09:00:29Z,0.0,144.8,,,,,,,NORMAL,hydrology.gov.np
 rain-516,rain_station,Khairini Tar,,43.0,38010.0,28.02695833,84.08660278,515.0,2025-05-04T05:00:13Z,5.0,150.0,,,,,,,NORMAL,hydrology.gov.np
+rain-187,rain_station,Gumthang_AWS,Bagmati,24.0,23002.0,27.865346,85.86016,1890.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-386,rain_station,Gwati,Karnali,63.0,60009.0,28.90711111,81.75019167,1472.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-480,rain_station,Maheshpur,Lalbakaiya,32.0,32017.0,26.832106,85.273992,102.0,2025-11-11T00:15:20Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-386,rain_station,Gwati,Karnali,63.0,60009.0,28.90711111,81.75019167,1472.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-521,rain_station,Tallo Khokseli,,12.0,13004.0,27.20793,86.55991,917.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-244,rain_station,Rajapur,Karnali,65.0,58007.0,28.43402778,81.09758333,133.0,2023-05-09T00:16:04Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-80,rain_station,Lalmatiya,West rapti,52.0,56008.0,27.84243056,82.72612222,287.0,2022-02-23T10:15:48Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-647,rain_station,Thankot AWS,,27.0,27002.0,27.703954,85.204249,1552.0,2026-12-05T06:30:17Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-521,rain_station,Tallo Khokseli,,12.0,13004.0,27.20793,86.55991,917.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-647,rain_station,Thankot AWS,,27.0,27002.0,27.703954,85.204249,1552.0,2026-12-05T06:45:15Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-534,rain_station,Guthi Chaur,Karnali,60.0,63002.0,29.23088056,82.33041944,2727.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-91,rain_station,Kolbhi,Lalbakaiya,33.0,33008.0,27.07456667,85.17534722,114.0,2025-07-20T00:15:19Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-614,rain_station,Changu Narayan,Bagmati,29.0,26002.0,27.71605833,85.42675556,1502.0,2026-10-30T07:00:07Z,0.0,31.6,,,,,,,NORMAL,hydrology.gov.np
-rain-534,rain_station,Guthi Chaur,Karnali,60.0,63002.0,29.23088056,82.33041944,2727.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-217,rain_station,Sankhu-DHM,,27.0,27009.0,27.747,85.466,1698.0,2023-05-01T00:00:47Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-482,rain_station,Kerabari,Keshaliya,5.0,5009.0,26.761609,87.412499,299.0,2025-06-02T08:30:15Z,1.2,1687.0,,,,,,,NORMAL,hydrology.gov.np
+rain-505,rain_station,Takukot,Narayani,44.0,36011.0,28.0823248,84.7042663,1268.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-37,rain_station,Bahun Tiplung,Kamala,20.0,20009.0,27.18,86.16,1417.0,2026-06-03T00:00:05Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-420,rain_station,Duwachaur,Koshi,24.0,23009.0,27.857188,85.566385,1481.0,2026-10-30T07:00:08Z,0.0,1.2,,,,,,,NORMAL,hydrology.gov.np
 rain-194,rain_station,Rani Jaruwa Nursery,Babai,65.0,58003.0,28.33735833,81.33784167,145.0,2022-06-21T12:15:55Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-629,rain_station,Hilsa (Yari),Karnali,59.0,66004.0,30.1108142,81.4328589,3726.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-360,rain_station,Dingboche,,11.0,11003.0,27.888693,86.824134,4339.0,2024-04-17T00:00:24Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-495,rain_station,Dhangadhi(Attariya),,67.0,71007.0,28.81272889,80.55995111,184.0,2026-03-16T06:30:12Z,0.0,2.0,,,,,,,NORMAL,hydrology.gov.np
+rain-492,rain_station,Hurikot,Karnali,57.0,62003.0,29.115955,82.601823,2684.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-639,rain_station,Chautara,Koshi,24.0,23004.0,27.75378333,85.73207778,1552.0,2026-10-30T07:00:07Z,0.4,28.4,,,,,,,NORMAL,hydrology.gov.np
-rain-629,rain_station,Hilsa (Yari),Karnali,59.0,66004.0,30.1108142,81.4328589,3726.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-335,rain_station,Ratamata,Babai,52.0,56002.0,27.96667,82.61667,457.0,2025-09-04T00:00:24Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-492,rain_station,Hurikot,Karnali,57.0,62003.0,29.115955,82.601823,2684.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-546,rain_station,Ramoli Bairiya,Bagmati,32.0,32002.0,27.01584722,85.38070833,152.0,2026-03-16T06:30:21Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-148,rain_station,Karmaiya,Bagmati,19.0,19001.0,27.133046,85.484083,139.0,2026-01-11T00:15:17Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-463,rain_station,Dhodhana,Balan-Khado,15.0,16010.0,26.787155,86.481108,158.0,2025-04-28T06:00:10Z,0.0,12.4,,,,,,,NORMAL,hydrology.gov.np
-rain-100,rain_station,Gothikanda,Karnali,64.0,59003.0,28.64111111,81.60666667,,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-307,rain_station,Ilam Tea State_AWS,Kankai,3.0,3004.0,26.9095,87.9231,,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-100,rain_station,Gothikanda,Karnali,64.0,59003.0,28.64111111,81.60666667,,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-307,rain_station,Ilam Tea State_AWS,Kankai,3.0,3004.0,26.9095,87.9231,,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-126,rain_station,Dailekh_AWS,Karnali,63.0,60009.0,28.838,81.71,1374.0,2026-10-19T00:00:07Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-648,rain_station,Thaprek,,43.0,38010.0,28.09111667,84.17326111,1131.0,2026-12-05T06:45:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-207,rain_station,Kunathari,Karnali,64.0,59001.0,28.712,81.505,,2020-07-30T11:05:13Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-36,rain_station,Kalidamar,Karnali,64.0,59002.0,28.42094722,81.72940833,635.0,2021-07-15T00:00:42Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-406,rain_station,Gajuri,Narayani,26.0,30003.0,27.803136,84.878054,430.0,2026-08-21T01:30:08Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-514,rain_station,Jayaramghat,,12.0,13004.0,27.174318,86.475623,455.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-199,rain_station,Kathmandu_AWOS_02,,31.0,31002.0,27.41126,85.21091,,2020-11-18T13:15:20Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-441,rain_station,Hattisude,Lalbakaiya,31.0,31002.0,27.333088,85.203011,302.0,2025-04-28T06:00:12Z,0.0,2.0,,,,,,,NORMAL,hydrology.gov.np
 rain-223,rain_station,Rami Danda,,62.0,61001.0,28.935,82.24,1880.0,2023-10-28T00:00:35Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-514,rain_station,Jayaramghat,,12.0,13004.0,27.174318,86.475623,455.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-293,rain_station,Jomsom TPB,Narayani,48.0,42003.0,28.784025,83.729894,,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-293,rain_station,Jomsom TPB,Narayani,48.0,42003.0,28.784025,83.729894,,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-69,rain_station,Hanspur,West Rapti,53.0,52008.0,27.95425389,82.87882194,742.0,2025-07-13T00:15:15Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-64,rain_station,Arughat (rainfall),Narayani,26.0,30013.0,28.043503,84.812925,518.0,2021-10-10T00:15:46Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-416,rain_station,Juphal Airport,Karnali,57.0,62007.0,28.986586,82.818543,2475.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-46,rain_station,Badigad at Rudrabeni,Narayani,41.0,46011.0,27.972,83.4669,511.0,2022-11-19T00:00:19Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-189,rain_station,Bahrabise,Koshi,24.0,23002.0,27.78763,85.901199,,2021-09-03T00:00:48Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-416,rain_station,Juphal Airport,Karnali,57.0,62007.0,28.986586,82.818543,2475.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-239,rain_station,Danda Gaon,,62.0,61001.0,28.8801,82.2934,1646.0,2023-10-12T00:00:19Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-595,rain_station,West Rapti at Kusum Rainfall,West Rapti,66.0,57008.0,28.0075,82.093889,199.0,2026-12-05T06:45:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-28,rain_station,Besishahar,Narayani,45.0,37001.0,28.233056,84.383056,720.0,2021-09-18T05:15:45Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-32,rain_station,Goath Gaon,,62.0,61001.0,28.969,82.25,2024.0,2023-09-07T00:15:19Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-48,rain_station,Nigali Bhaktapur,Mohana,67.0,71003.0,28.97,80.73,,2021-03-10T18:15:50Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-68,rain_station,Chisapanigadi,Narayani,31.0,31003.0,27.55,85.133333,,2021-09-18T05:15:45Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-128,rain_station,Ilam Tea Estate,Kankai,3.0,3004.0,26.90963889,87.92308333,1208.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-128,rain_station,Ilam Tea Estate,Kankai,3.0,3004.0,26.90963889,87.92308333,1208.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-31,rain_station,Chisapani Bazar,Kamala,17.0,17007.0,26.93022222,86.14513889,127.0,2021-09-13T12:15:44Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-555,rain_station,Jyamirkhali,,55.0,55006.0,28.30773,81.99387,,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-67,rain_station,Charchhare,Narayani,35.0,35005.0,27.4232,84.3037,171.0,2021-09-18T05:15:45Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-224,rain_station,"Rajuwara, Pyuthan",,53.0,52002.0,28.264042,83.032528,,2022-01-09T00:00:44Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-555,rain_station,Jyamirkhali,,55.0,55006.0,28.30773,81.99387,,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-408,rain_station,Jagat (Setibas),Narayani,44.0,36004.0,28.36666667,84.9,1334.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-216,rain_station,Ambapur,Babai,52.0,56010.0,28.00851,82.27189,586.0,2021-09-19T00:30:47Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-60,rain_station,Jagatipur,Karnali,62.0,61002.0,28.65721889,82.15637806,1386.0,2026-12-05T06:30:12Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-408,rain_station,Jagat (Setibas),Narayani,44.0,36004.0,28.36666667,84.9,1334.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-23,rain_station,Nepalgunj,West Rapti,66.0,57007.0,28.100278,81.668056,145.0,2021-07-17T00:00:42Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-60,rain_station,Jagatipur,Karnali,62.0,61002.0,28.65721889,82.15637806,1386.0,2026-12-05T06:45:09Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-14,rain_station,Padhampur,Babai,52.0,56001.0,28.188545,82.135467,656.0,2021-09-17T00:30:49Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-545,rain_station,Phopli,Jhimruk,53.0,52006.0,28.18596111,82.87462222,1641.0,2026-11-09T00:00:13Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-364,rain_station,Siruwa,Koshi,11.0,11004.0,27.55564194,86.37232778,1614.0,2026-11-18T00:15:15Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-206,rain_station,Kapilvastu,,38.0,50003.0,27.75,83.05,174.0,2022-01-07T00:00:45Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-55,rain_station,Gorkha (Birenchowk),Narayani,44.0,36007.0,27.97138889,84.58944444,724.0,2021-09-13T12:15:44Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-71,rain_station,Godavari,Bagmati,28.0,25002.0,27.593056,85.378889,,2021-09-17T04:30:47Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-411,rain_station,Jomsom Airport,Narayani,48.0,42003.0,28.779846,83.72083,2722.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-610,rain_station,Bhaktapur,Bagmati,29.0,26001.0,27.67668056,85.42396944,1315.0,2026-07-11T00:00:06Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-13,rain_station,Babarmahal (DHM Office),Bagmati,27.0,27006.0,27.692778,85.326111,,2021-09-16T07:30:48Z,0.0,0.92,,,,,,,NORMAL,hydrology.gov.np
 rain-435,rain_station,Dhunge,Koshi,24.0,23005.0,27.9493782,85.5056545,2500.0,2026-10-30T07:00:08Z,0.2,19.6,,,,,,,NORMAL,hydrology.gov.np
 rain-164,rain_station,Lukla Valley,,11.0,11003.0,27.671792,86.714017,2233.0,2021-04-14T18:15:42Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-411,rain_station,Jomsom Airport,Narayani,48.0,42003.0,28.779846,83.72083,2722.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-342,rain_station,Riewkhola (Bankatta),Narayani,35.0,35099.0,27.503344,84.278768,105.0,2023-07-06T00:00:39Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-221,rain_station,Govindabasti,Narayani,35.0,35005.0,27.4174,84.4509,227.0,2021-09-18T05:15:46Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-374,rain_station,Kabreneta,Karnali,55.0,55004.0,28.528895,82.28757889,1143.0,2026-12-05T06:45:10Z,,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-321,rain_station,Okhaldhunga,,13.0,12007.0,27.3082,86.5042,1725.0,2022-07-30T00:00:50Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-374,rain_station,Kabreneta,Karnali,55.0,55004.0,28.528895,82.28757889,1143.0,2026-12-05T06:30:12Z,,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-196,rain_station,Luwamjyula,Babai,55.0,55010.0,28.3,82.28333333,885.0,2020-08-07T18:35:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-200,rain_station,Kalyanpur,Narayani,35.0,35005.0,27.4578,84.3431,147.0,2021-09-15T00:30:44Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-65,rain_station,"Kankai, Mainachuli",Kankai,4.0,4015.0,26.686394,87.874507,,2021-09-13T12:15:44Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
@@ -213,23 +213,23 @@ rain-436,rain_station,Nepaltar,,14.0,14008.0,26.912817,86.540004,1175.0,2024-03-
 rain-29,rain_station,Sunkoshi at Pachuwarghat,Koshi,30.0,24013.0,27.5537,85.7487,514.0,2023-01-30T00:00:53Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-538,rain_station,KALUKHETI,Seti,71.0,68008.0,29.44736,81.16838,1447.0,2026-03-16T06:30:16Z,0.0,13.8,,,,,,,NORMAL,hydrology.gov.np
 rain-277,rain_station,Kalaiya,Narayani,33.0,33006.0,27.0354,85.0012,100.0,2026-03-16T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-413,rain_station,Leguwa Ghat,Koshi,7.0,7005.0,27.15338889,87.28919444,446.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-413,rain_station,Leguwa Ghat,Koshi,7.0,7005.0,27.15338889,87.28919444,446.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-245,rain_station,Thori,,34.0,34014.0,27.36333333,84.57861111,243.0,2021-11-15T04:45:43Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-615,rain_station,Chepuwa,,10.0,9001.0,27.75331194,87.41234,2039.0,2026-10-10T00:00:07Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-255,rain_station,Chitti-Lamjung,,45.0,37001.0,28.205577,84.43742,1080.0,2022-09-22T02:15:28Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-135,rain_station,Kanyam Tea Estate,Mechi,3.0,3010.0,26.86805556,88.07833333,1570.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-308,rain_station,Kanyam Tea State,Mechi,3.0,3010.0,26.868,88.078,1573.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-444,rain_station,Kapan,Bagmati,27.0,27001.0,27.7405709,85.363756,1385.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-135,rain_station,Kanyam Tea Estate,Mechi,3.0,3010.0,26.86805556,88.07833333,1570.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-308,rain_station,Kanyam Tea State,Mechi,3.0,3010.0,26.868,88.078,1573.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-12,rain_station,Jiri,Koshi,22.0,22005.0,27.63044722,86.23211389,1950.0,2021-06-25T15:30:41Z,0.0,96.8,,,,,,,NORMAL,hydrology.gov.np
 rain-3,rain_station,Barphalyang,Biring,3.0,3008.0,26.76777778,87.98611111,420.0,2021-09-16T09:00:46Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-444,rain_station,Kapan,Bagmati,27.0,27001.0,27.7405709,85.363756,1385.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-338,rain_station,"Jumleti, Pokhara",,46.0,40004.0,28.284297943,83.9853439,,2024-02-19T00:00:24Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-191,rain_station,Garuda,,32.0,32007.0,26.952526,85.315795,,2023-03-02T19:30:32Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-455,rain_station,Katari,Kamala,14.0,14003.0,26.948151,86.3035108,195.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-598,rain_station,Katarniya - Dhakaila,,65.0,58003.0,28.346629,81.474895,175.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-19,rain_station,Pahada Mulsan,,62.0,61001.0,29.0,82.209,2300.0,2023-10-12T00:00:32Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-43,rain_station,Thulo Bheri at Rimna,Karnali,542.0,54005.0,28.683,82.2666,,2024-02-28T00:15:34Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-30,rain_station,Tharmare,,55.0,55001.0,28.452255,82.27985306,1338.0,2022-01-02T00:00:47Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-242,rain_station,Jeetpur,Kankai,3.0,3002.0,26.879517,87.820265,1391.0,2021-09-13T12:15:44Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-455,rain_station,Katari,Kamala,14.0,14003.0,26.948151,86.3035108,195.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-598,rain_station,Katarniya - Dhakaila,,65.0,58003.0,28.346629,81.474895,175.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-485,rain_station,"Rangapur, Tandi Bazar",,34.0,34011.0,27.196176,84.815472,131.0,2026-03-10T00:15:18Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-240,rain_station,Jajarkot,Karnali,62.0,61002.0,28.69860389,82.200792,1240.0,2021-05-23T00:15:49Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-11,rain_station,Lele,Bagmati,28.0,25002.0,27.577778,85.353056,,2021-09-17T04:30:47Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
@@ -244,61 +244,61 @@ rain-61,rain_station,Dhakeri,West Rapti,66.0,57008.0,28.15715389,81.76614389,153
 rain-253,rain_station,Bhorleni,Bagmati,20.0,20004.0,27.368,85.4753,,2022-01-02T00:00:46Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-258,rain_station,Narayani Field Office,Narayani,35.0,35001.0,27.677386,84.434556,,2021-07-03T11:45:47Z,0.0,29.4,,,,,,,NORMAL,hydrology.gov.np
 rain-252,rain_station,Salyan Bazar,Babai,55.0,55009.0,28.38210306,82.14225111,1557.0,2021-05-16T23:57:43Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-372,rain_station,Keur Gaun,Babai,54.0,53006.0,28.4229,82.36280556,2145.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-412,rain_station,Khadbari,Koshi,10.0,9005.0,27.3868,87.2064,1080.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-372,rain_station,Keur Gaun,Babai,54.0,53006.0,28.4229,82.36280556,2145.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-412,rain_station,Khadbari,Koshi,10.0,9005.0,27.3868,87.2064,1080.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-571,rain_station,Khairini Tar,,43.0,38010.0,28.02695833,84.08660278,515.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-306,rain_station,Danda,Narayani,481.0,76007.0,27.625647,84.090786,,2026-07-16T00:00:07Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-571,rain_station,Khairini Tar,,43.0,38010.0,28.02695833,84.08660278,515.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-138,rain_station,Khajura (Nepalganj),West Rapti,66.0,57003.0,28.11368333,81.59030556,129.0,2026-12-05T06:45:10Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-17,rain_station,Rosi Khola at Panauti,Koshi,30.0,24010.0,27.575,85.499,,2025-06-17T00:00:21Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-138,rain_station,Khajura (Nepalganj),West Rapti,66.0,57003.0,28.11368333,81.59030556,129.0,2026-12-05T06:30:13Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-484,rain_station,Rajuwa,Lalbakaiya,33.0,33010.0,27.215511,85.260076,232.0,2025-07-09T15:00:23Z,105.2,342.4,,,,,,,NORMAL,hydrology.gov.np
-rain-518,rain_station,Mari,,53.0,52005.0,28.076667,82.798889,545.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-518,rain_station,Mari,,53.0,52005.0,28.076667,82.798889,545.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-320,rain_station,MulGhat,Koshi,7.0,7003.0,26.93175,87.31969,286.0,2026-06-20T00:00:12Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-643,rain_station,Kuhun,,49.0,43005.0,28.397641,83.482435,1864.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-643,rain_station,Kuhun,,49.0,43005.0,28.397641,83.482435,1864.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-117,rain_station,Daman,Narayani,31.0,31010.0,27.604389,85.091965,2265.0,2026-10-21T17:15:07Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-269,rain_station,Phattepur,Koshi,16.0,15014.0,26.730538,86.934812,101.0,2024-08-18T00:15:36Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-142,rain_station,Liwang,West Rapti,54.0,53004.0,28.308792,82.632953,1281.0,2026-09-20T00:00:14Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-210,rain_station,Parasi,Narayani,482.0,48004.0,27.51925,83.66218333,112.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-468,rain_station,Gobre,Koshi,24.0,23010.0,27.861111,85.671111,,2026-10-30T07:00:09Z,0.0,28.8,,,,,,,NORMAL,hydrology.gov.np
+rain-210,rain_station,Parasi,Narayani,482.0,48004.0,27.51925,83.66218333,112.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-470,rain_station,Melamchi-Ghyang,Koshi,24.0,23005.0,28.019277,85.525195,,2026-10-30T07:00:12Z,0.6,29.8,,,,,,,NORMAL,hydrology.gov.np
+rain-541,rain_station,Kumra Gaun,,65.0,58003.0,28.349545,81.31208111,144.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-27,rain_station,Babai at Chepang,Babai,65.0,58002.0,28.3565601,81.7135456,308.0,2023-06-12T00:15:11Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-541,rain_station,Kumra Gaun,,65.0,58003.0,28.349545,81.31208111,144.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-517,rain_station,Lamidanda,,12.0,13008.0,27.252839,86.668792,1214.0,2026-12-05T06:30:13Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-40,rain_station,Narayani at Devghat,Narayani,481.0,76005.0,27.71,84.43,,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-517,rain_station,Lamidanda,,12.0,13008.0,27.252839,86.668792,1214.0,2026-12-05T06:45:11Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-40,rain_station,Narayani at Devghat,Narayani,481.0,76005.0,27.71,84.43,,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-438,rain_station,Chure Mai,Balan-Khado,14.0,14007.0,26.802167,86.583547,188.0,2026-03-16T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-236,rain_station,Machhuwaghat,Koshi,7.0,7004.0,26.93805556,87.15472222,192.0,2026-12-05T06:45:11Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-624,rain_station,OHM-Kohalpur,Kirin Nala,66.0,57005.0,28.203502,81.684343,184.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-336,rain_station,Rikhu,Koshi,22.0,22003.0,27.884167,86.234444,2088.0,2024-07-22T00:00:43Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-236,rain_station,Machhuwaghat,Koshi,7.0,7004.0,26.93805556,87.15472222,192.0,2026-12-05T06:30:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-624,rain_station,OHM-Kohalpur,Kirin Nala,66.0,57005.0,28.203502,81.684343,184.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-299,rain_station,Haraincha,Keshaliya,5.0,5015.0,26.61000889,87.37074778,93.0,2026-11-05T00:00:22Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-165,rain_station,Sindhuli Madhi,Koshi,20.0,20005.0,27.228056,85.905,556.0,2025-07-16T13:30:25Z,72.0,1716.4,,,,,,,NORMAL,hydrology.gov.np
 rain-129,rain_station,Hetauda N.F.I.,Narayani,31.0,31004.0,27.420213,85.025209,452.0,2026-10-21T17:15:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-309,rain_station,Mai Pokhari,Kankai,3.0,3004.0,27.00523,87.92863,2119.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-54,rain_station,Maina Gaun (D.Bas),Karnali,62.0,61001.0,28.961315,82.268888,1913.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-309,rain_station,Mai Pokhari,Kankai,3.0,3004.0,27.00523,87.92863,2119.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-54,rain_station,Maina Gaun (D.Bas),Karnali,62.0,61001.0,28.961315,82.268888,1913.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-632,rain_station,Mainar,,38.0,50008.0,27.6973602,82.8788215,150.0,2026-12-05T06:45:11Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-404,rain_station,Garuda,Bagmati,32.0,32007.0,26.952526,85.315795,,2026-03-16T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-632,rain_station,Mainar,,38.0,50008.0,27.6973602,82.8788215,150.0,2026-12-05T06:30:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-633,rain_station,Rangai,,38.0,50003.0,27.709565,82.99595,146.0,2026-12-05T00:00:14Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-312,rain_station,Lele_Hydro,Bagmati,28.0,25002.0,27.575595,85.355124,,2026-07-29T01:00:12Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-176,rain_station,Gurjakhani,Narayani,49.0,43003.0,28.58179,83.239843,2638.0,2026-10-21T17:15:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-623,rain_station,Muga,,7.0,7006.0,27.0500025,87.24444444,1457.0,2026-12-05T06:45:12Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-443,rain_station,"Kalyanpur, Saptari",Balan-Khado,16.0,15010.0,26.6538749,86.6153207,147.0,2026-03-16T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-623,rain_station,Muga,,7.0,7006.0,27.0500025,87.24444444,1457.0,2026-12-05T06:30:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-383,rain_station,Muna,Narayani,49.0,43003.0,28.504058,83.319387,1970.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-383,rain_station,Muna,Narayani,49.0,43003.0,28.504058,83.319387,1970.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-401,rain_station,Pokhara_AWOS_22,,46.0,40004.0,28.204141,83.986244,812.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-445,rain_station,Mudali Parsa,Basin From Siwalik Zone,34.0,34008.0,27.075939,84.712588,112.0,2026-03-16T06:30:19Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-401,rain_station,Pokhara_AWOS_22,,46.0,40004.0,28.204141,83.986244,812.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-483,rain_station,Murkuchi Bazar,Koshi,14.0,14004.0,26.896269,86.61385,414.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-147,rain_station,Nagarkot_AWS,Bagmati,30.0,24001.0,27.691733,85.52039,2142.0,2026-12-05T06:30:14Z,,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-280,rain_station,Narayani Field Office,Narayani,35.0,35001.0,27.677386,84.434556,216.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-483,rain_station,Murkuchi Bazar,Koshi,14.0,14004.0,26.896269,86.61385,414.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-147,rain_station,Nagarkot_AWS,Bagmati,30.0,24001.0,27.691733,85.52039,2142.0,2026-12-05T06:45:12Z,,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-280,rain_station,Narayani Field Office,Narayani,35.0,35001.0,27.677386,84.434556,216.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-272,rain_station,Pattharkot (East),Lokhandeni,19.0,19017.0,27.09985278,85.65964167,189.0,2026-03-16T06:30:21Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-447,rain_station,Ratanpuri,Lalbakaiya,33.0,33010.0,27.279978,85.078061,282.0,2026-03-16T06:30:22Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-127,rain_station,Dhunibesi,Narayani,26.0,30002.0,27.722878,85.164311,991.0,2026-10-21T17:15:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-539,rain_station,Kallagoth (Krishnapur),Mahakali,75.0,72005.0,28.861957,80.4404371,189.0,2026-12-05T06:30:12Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-539,rain_station,Kallagoth (Krishnapur),Mahakali,75.0,72005.0,28.861957,80.4404371,189.0,2026-12-05T06:45:10Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-290,rain_station,Chisapani Bazar,Kamala,17.0,17007.0,26.93022222,86.14513889,127.0,2025-10-20T00:15:11Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-159,rain_station,Nepalgunj airport,West Rapti,66.0,57007.0,28.10339,81.672146,158.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-159,rain_station,Nepalgunj airport,West Rapti,66.0,57007.0,28.10339,81.672146,158.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-627,rain_station,Mangri,Karnali,58.0,65003.0,29.58904306,82.30580306,2257.0,2026-11-25T00:00:11Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-167,rain_station,Rampur_AWS,Narayani,35.0,35001.0,27.654593,84.34852,185.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-442,rain_station,Kalapani,Rato,18.0,18003.0,27.070204,85.937818,392.0,2025-04-28T06:00:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-167,rain_station,Rampur_AWS,Narayani,35.0,35001.0,27.654593,84.34852,185.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-658,rain_station,Bahun Tiplung,Kamala,20.0,20009.0,27.18,86.16,1417.0,2026-10-08T05:45:10Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-481,rain_station,Gauradaha,Kankai,4.0,4007.0,26.570813,87.715333,,2026-11-04T00:00:08Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-99,rain_station,Dedh Gaun,Narayani,481.0,76003.0,27.85150833,84.07735,379.0,2026-08-21T01:30:07Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-603,rain_station,Nepalgunj(Reg.Off.),Rapti,66.0,57007.0,28.05199444,81.62283889,141.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-603,rain_station,Nepalgunj(Reg.Off.),Rapti,66.0,57007.0,28.05199444,81.62283889,141.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-81,rain_station,Dhap (Thangpal),Koshi,24.0,23010.0,27.91245194,85.633379,1284.0,2024-06-14T00:15:18Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-59,rain_station,Olena (OIRANO),Mahakali,70.0,67001.0,29.410882,81.423033,1116.0,2025-11-27T23:45:21Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-166,rain_station,Parwanipur,Narayani,33.0,33005.0,27.07894,84.9327,87.0,2025-10-23T00:00:23Z,,,,,,,,,NORMAL,hydrology.gov.np
@@ -308,7 +308,7 @@ rain-174,rain_station,Tikapur,Mohana,67.0,71013.0,28.536556,81.115034,149.0,2025
 rain-237,rain_station,Sermathang,,24.0,23005.0,27.944506,85.595156,2528.0,2024-06-16T00:00:41Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-58,rain_station,Sikta,West Rapti,66.0,57008.0,28.02986111,81.97491667,161.0,2025-12-26T03:45:25Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-628,rain_station,Kaigaun,Karnali,57.0,62003.0,29.11607222,82.60156667,2683.0,2026-11-27T00:00:11Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-283,rain_station,Panchamul,Narayani,42.0,39001.0,28.13558056,83.77019722,1575.0,2026-12-05T06:30:15Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-283,rain_station,Panchamul,Narayani,42.0,39001.0,28.13558056,83.77019722,1575.0,2026-12-05T06:45:12Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-218,rain_station,Gharti Gaon,,62.0,61001.0,28.9322,82.2994,1914.0,2023-09-14T00:15:19Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-156,rain_station,Phidim (Panchther),Koshi,2.0,2006.0,27.14367389,87.765595,1157.0,2025-10-14T00:00:23Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-123,rain_station,Bijuwatar,West Rapti,53.0,52007.0,28.097286,82.857698,778.0,2024-10-01T00:00:22Z,,,,,,,,,NORMAL,hydrology.gov.np
@@ -316,639 +316,639 @@ rain-448,rain_station,Sundarpur,Koshi,14.0,14002.0,26.764039,86.878376,121.0,202
 rain-230,rain_station,Bajura,Karnali,70.0,67001.0,29.45611111,81.47944444,1550.0,2025-11-25T04:15:08Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-377,rain_station,Arun at Turkeghat,Koshi,10.0,9005.0,27.311975,87.1892,,2025-07-03T00:00:08Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-301,rain_station,BudhanilKantha,Bagmati,27.0,27001.0,27.764588,85.352159,,2025-09-01T00:15:10Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-233,rain_station,Pekarnas,Koshi,11.0,11006.0,27.44321694,86.568568,1945.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-103,rain_station,Bhojpur,Koshi,9.0,10003.0,27.174578,87.039478,1569.0,2025-09-24T01:15:09Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-233,rain_station,Pekarnas,Koshi,11.0,11006.0,27.44321694,86.568568,1945.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-548,rain_station,Rulbang (Juwang),,54.0,53007.0,28.30602222,82.76488889,1046.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-322,rain_station,Rajaiya (rainfall station),Narayani,31.0,31004.0,27.43276,84.99817,,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-89,rain_station,Rambhapur,Babai,65.0,58003.0,28.36353889,81.41428333,150.0,2026-12-05T06:30:15Z,0.0,0.4,,,,,,,NORMAL,hydrology.gov.np
+rain-548,rain_station,Rulbang (Juwang),,54.0,53007.0,28.30602222,82.76488889,1046.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-322,rain_station,Rajaiya (rainfall station),Narayani,31.0,31004.0,27.43276,84.99817,,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-89,rain_station,Rambhapur,Babai,65.0,58003.0,28.36353889,81.41428333,150.0,2026-12-05T06:45:13Z,0.0,0.4,,,,,,,NORMAL,hydrology.gov.np
+rain-549,rain_station,SUGALI (SUTAR),Seti,69.0,69008.0,29.17980694,81.37293889,1668.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-400,rain_station,Jinakhu,,20.0,20001.0,27.07,86.25,794.0,2023-10-04T00:00:28Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-549,rain_station,SUGALI (SUTAR),Seti,69.0,69008.0,29.17980694,81.37293889,1668.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-429,rain_station,Karnali Chisapani_ AWS DoED,,67.0,71011.0,28.647092,81.28483,220.0,2024-08-15T13:30:28Z,0.0,470.2,,,,,,,NORMAL,hydrology.gov.np
 rain-47,rain_station,Ranibas (rainfall),Kamala,20.0,20005.0,27.07,86.03,314.0,2025-05-20T00:15:19Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-173,rain_station,Udaypurgadhi,Kamala,14.0,14008.0,26.93903,86.52109,1170.0,2024-08-08T00:00:48Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-298,rain_station,Tumlingtar_Hydro,Koshi,10.0,9005.0,27.31861,87.1972,394.0,2023-10-10T00:00:42Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-662,rain_station,Kapurkot_JICS_AWS,,55.0,55007.0,28.22738889,82.35377778,1550.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-662,rain_station,Kapurkot_JICS_AWS,,55.0,55007.0,28.22738889,82.35377778,1550.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-547,rain_station,Rangsing,,40.0,51006.0,27.8032059,82.7839589,,2026-12-05T06:45:13Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-121,rain_station,Dipayal (Doti),Karnali,68.0,70004.0,29.26209694,80.93690083,563.0,2026-03-16T06:30:12Z,0.0,7.4,,,,,,,NORMAL,hydrology.gov.np
+rain-631,rain_station,Sankhu-DHM,,27.0,27009.0,27.749462,85.4649086,1805.0,2026-12-05T06:45:13Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-440,rain_station,Golbazar,Kamala,15.0,16007.0,26.835899,86.347441,176.0,2026-03-16T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-547,rain_station,Rangsing,,40.0,51006.0,27.8032059,82.7839589,,2026-12-05T06:30:15Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-631,rain_station,Sankhu-DHM,,27.0,27009.0,27.749462,85.4649086,1805.0,2026-12-05T06:30:16Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-454,rain_station,Sandhikharka,Narayani,40.0,51005.0,27.96402222,83.12056944,1030.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-241,rain_station,Seulibang,West Rapti,53.0,52006.0,28.31149167,82.94999444,1685.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-550,rain_station,Shreekang,Narayani,51.0,44007.0,28.12732222,83.63470833,731.0,2026-12-05T06:45:13Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-41,rain_station,Surkhet at Ratanangla,Karnali,64.0,59003.0,28.6749737,81.6388245,2150.0,2026-12-02T00:00:13Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-454,rain_station,Sandhikharka,Narayani,40.0,51005.0,27.96402222,83.12056944,1030.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-471,rain_station,Dhulikhel,Koshi,30.0,24005.0,27.6159205,85.5654519,1552.0,2026-10-30T07:00:08Z,0.0,27.2,,,,,,,NORMAL,hydrology.gov.np
-rain-241,rain_station,Seulibang,West Rapti,53.0,52006.0,28.31149167,82.94999444,1685.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-550,rain_station,Shreekang,Narayani,51.0,44007.0,28.12732222,83.63470833,731.0,2026-12-05T06:30:16Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-249,rain_station,Shyano Shree Chepang,Babai,65.0,58099.0,28.3500003,81.69999,291.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-249,rain_station,Shyano Shree Chepang,Babai,65.0,58099.0,28.3500003,81.69999,291.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-634,rain_station,Simalpani,,40.0,51006.0,27.8101433,83.15425,1258.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-175,rain_station,Simikot Airport,Karnali,59.0,66006.0,29.97166667,81.81611111,2997.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-313,rain_station,SindhuliGadi,Bagmati,20.0,20005.0,27.266667,85.946667,,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-368,rain_station,Sukhabare,Babai,52.0,56005.0,28.015945,82.390795,586.0,2026-12-05T06:45:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-577,rain_station,Sidhara,,40.0,51006.0,27.7945,82.82838333,371.0,2026-11-11T00:00:14Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-634,rain_station,Simalpani,,40.0,51006.0,27.8101433,83.15425,1258.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-175,rain_station,Simikot Airport,Karnali,59.0,66006.0,29.97166667,81.81611111,2997.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-399,rain_station,MachhapuchhreBaseCamp_Snow,Narayani,46.0,40001.0,28.523915,83.909121,3700.0,2025-04-28T00:00:16Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-313,rain_station,SindhuliGadi,Bagmati,20.0,20005.0,27.266667,85.946667,,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-368,rain_station,Sukhabare,Babai,52.0,56005.0,28.015945,82.390795,586.0,2026-12-05T06:30:16Z,0.0,0.4,,,,,,,NORMAL,hydrology.gov.np
+rain-358,rain_station,Arghakhanchi,West Rapti,40.0,51006.0,27.885,83.1397,1575.0,2026-12-05T06:45:04Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-287,rain_station,Dhap Dam AWS,Bagmati,27.0,27004.0,27.807245,85.455791,,2025-11-01T00:15:12Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-573,rain_station,Lungthung,Koshi,1.0,1005.0,27.5473119,87.79385889,1410.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-423,rain_station,Bedding Rainfall,Koshi,22.0,22004.0,27.9031714,86.372887,3709.0,2025-10-21T00:15:09Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-358,rain_station,Arghakhanchi,West Rapti,40.0,51006.0,27.885,83.1397,1575.0,2026-12-05T06:30:07Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-551,rain_station,THALARA,Mahakali,71.0,68003.0,29.56154,81.07092,2360.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-619,rain_station,Khokana,Bagmati,28.0,25004.0,27.64377222,85.29671667,1309.0,2026-10-30T07:00:11Z,0.0,32.4,,,,,,,NORMAL,hydrology.gov.np
-rain-573,rain_station,Lungthung,Koshi,1.0,1005.0,27.5473119,87.79385889,1410.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-551,rain_station,THALARA,Mahakali,71.0,68003.0,29.56154,81.07092,2360.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-609,rain_station,BHAJANI,Mahakali,67.0,71002.0,28.48984389,80.96954306,132.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-609,rain_station,BHAJANI,Mahakali,67.0,71002.0,28.48984389,80.96954306,132.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-183,rain_station,Surkhet Airport (Birendranagar),Karnali,64.0,59003.0,28.58786944,81.63516111,683.0,2026-12-05T06:45:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-214,rain_station,Syangja,Narayani,42.0,39010.0,28.098775,83.872177,871.0,2026-12-05T06:45:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-469,rain_station,Manekharka,Koshi,24.0,23010.0,27.934514,85.652091,,2026-10-18T00:00:13Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-52,rain_station,West Rapti at Kusum Rainfall,West Rapti,66.0,57008.0,28.0075,82.093889,199.0,2026-02-27T00:02:51Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-183,rain_station,Surkhet Airport (Birendranagar),Karnali,64.0,59003.0,28.58786944,81.63516111,683.0,2026-12-05T06:30:16Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-76,rain_station,Nayabasti (Dang),Babai,52.0,56001.0,28.201323,82.13939389,685.0,2026-02-27T00:16:59Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-214,rain_station,Syangja,Narayani,42.0,39010.0,28.098775,83.872177,871.0,2026-12-05T06:30:17Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-265,rain_station,Syangboche Airport,Koshi,11.0,11003.0,27.814942,86.713376,3831.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-499,rain_station,Taal,,47.0,41003.0,28.468728,84.377768,2246.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-593,rain_station,Tashi Gaun,,10.0,9007.0,27.62667,87.230404,2100.0,2026-12-01T14:15:13Z,0.0,5.68,,,,,,,NORMAL,hydrology.gov.np
-rain-265,rain_station,Syangboche Airport,Koshi,11.0,11003.0,27.814942,86.713376,3831.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-499,rain_station,Taal,,47.0,41003.0,28.468728,84.377768,2246.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-349,rain_station,Melung,Koshi,22.0,22007.0,27.513304,86.058485,1536.0,2026-10-30T07:00:12Z,0.6,30.2,,,,,,,NORMAL,hydrology.gov.np
 rain-178,rain_station,Panchkhal,Koshi,30.0,24011.0,27.6451338,85.620881,857.0,2026-10-21T17:15:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-635,rain_station,Baidauli,,38.0,50010.0,27.47552,83.003225,112.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-579,rain_station,Tapethok,,1.0,1005.0,27.4897222,87.7747222,1423.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-186,rain_station,Tarahara,Keshaliya,6.0,6010.0,26.698692,87.278648,120.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-645,rain_station,Tarakhola,,50.0,45010.0,28.329027,83.383159,1934.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-635,rain_station,Baidauli,,38.0,50010.0,27.47552,83.003225,112.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-579,rain_station,Tapethok,,1.0,1005.0,27.4897222,87.7747222,1423.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-186,rain_station,Tarahara,Keshaliya,6.0,6010.0,26.698692,87.278648,120.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-645,rain_station,Tarakhola,,50.0,45010.0,28.329027,83.383159,1934.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-352,rain_station,Sulichour (Sarichour),West Rapti,54.0,53008.0,28.24721944,82.72918611,845.0,2026-10-08T00:00:17Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-75,rain_station,Barmajhiya,Koshi,16.0,15009.0,26.621054,86.902994,118.0,2026-03-16T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-580,rain_station,Taratal,Rapti,65.0,58006.0,28.307825,81.27586389,141.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-170,rain_station,Taulihawa_AWS,Banganga,38.0,50004.0,27.555167,83.051806,105.0,2026-12-05T06:30:17Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-580,rain_station,Taratal,Rapti,65.0,58006.0,28.307825,81.27586389,141.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-170,rain_station,Taulihawa_AWS,Banganga,38.0,50004.0,27.555167,83.051806,105.0,2026-12-05T06:45:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-131,rain_station,Darchula New,Mahakali,72.0,75005.0,29.84287806,80.53884806,887.0,2026-03-16T06:30:11Z,0.0,13.6,,,,,,,NORMAL,hydrology.gov.np
+rain-510,rain_station,Baksila,,12.0,13006.0,27.325593,86.822868,1710.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-655,rain_station,Lumpthi,Mahakali,72.0,75001.0,29.78255194,80.82215806,1653.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-556,rain_station,Pangboche,,11.0,11003.0,27.858237,86.798397,4002.0,2026-11-02T00:00:11Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-381,rain_station,Dhandbas,,65.0,58099.0,28.565278,81.4025,,2026-06-26T00:15:07Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-160,rain_station,Salyan Bazaar_AWS,Babai,55.0,55009.0,28.38210306,82.14225111,1557.0,2026-08-07T00:15:14Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-510,rain_station,Baksila,,12.0,13006.0,27.325593,86.822868,1710.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-655,rain_station,Lumpthi,Mahakali,72.0,75001.0,29.78255194,80.82215806,1653.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-582,rain_station,Yangjakot,,46.0,40003.0,28.25591111,84.09998056,1478.0,2026-12-05T06:30:18Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-582,rain_station,Yangjakot,,46.0,40003.0,28.25591111,84.09998056,1478.0,2026-12-05T06:45:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-384,rain_station,Pipalchaur,Karnali,542.0,54001.0,28.73006611,82.2864,783.0,2026-08-14T00:15:15Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-124,rain_station,Ghorai (Dang),Babai,52.0,56005.0,28.03719889,82.484156,663.0,2026-09-17T04:30:08Z,50.0,71.2,,,,,,,NORMAL,hydrology.gov.np
 rain-130,rain_station,Janakpur Airport,Rato,17.0,17010.0,26.709665,85.917228,76.0,2026-03-16T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-294,rain_station,Jogbudha,Mahakali,74.0,73007.0,29.12785778,80.34740778,379.0,2026-03-16T06:30:15Z,0.0,8.2,,,,,,,NORMAL,hydrology.gov.np
 rain-644,rain_station,Madi Kalyanpur,Narayani,35.0,35005.0,27.4589827,84.3431641,202.0,2026-10-30T07:00:12Z,0.2,10.0,,,,,,,NORMAL,hydrology.gov.np
-rain-365,rain_station,Baldyanggadi,Tinau,39.0,47005.0,27.8075,83.31313889,1640.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-365,rain_station,Baldyanggadi,Tinau,39.0,47005.0,27.8075,83.31313889,1640.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-500,rain_station,Godavari,Bagmati,28.0,25002.0,27.59291667,85.37883333,1527.0,2026-10-30T07:00:09Z,0.0,26.8,,,,,,,NORMAL,hydrology.gov.np
 rain-143,rain_station,Lahan,Balan-Khado,15.0,16010.0,26.732702,86.477648,110.0,2026-03-16T06:30:18Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-487,rain_station,Rupani Bazar,Balan-Khado,16.0,15015.0,26.649884,86.711885,159.0,2026-09-25T08:30:15Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-453,rain_station,Baliya,Mohana,67.0,71011.0,28.62827889,81.14278111,167.0,2026-12-05T06:45:05Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-369,rain_station,Musikot,Karnali,41.0,46009.0,28.16998056,83.26802778,1353.0,2026-08-21T01:30:12Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-453,rain_station,Baliya,Mohana,67.0,71011.0,28.62827889,81.14278111,167.0,2026-12-05T06:30:08Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-618,rain_station,Kabre,Koshi,22.0,22001.0,27.639322,86.142067,1755.0,2026-10-30T07:00:10Z,0.2,25.2,,,,,,,NORMAL,hydrology.gov.np
 rain-111,rain_station,Hariharpur Gadhi Valley,Bagmati,20.0,20004.0,27.294469,85.456563,250.0,2026-06-06T07:00:09Z,,697.6,,,,,,,NORMAL,hydrology.gov.np
-rain-560,rain_station,Banfikot,,542.0,54002.0,28.707587,82.499599,1868.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-465,rain_station,Banskharka,Koshi,24.0,23010.0,27.895454,85.598545,,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-560,rain_station,Banfikot,,542.0,54002.0,28.707587,82.499599,1868.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-465,rain_station,Banskharka,Koshi,24.0,23010.0,27.895454,85.598545,,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-446,rain_station,"Parwanipur, Sarlahi",Lokhandeni,19.0,19017.0,27.087594,85.721265,260.0,2026-03-16T06:30:21Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-622,rain_station,Meghauli,Narayani,35.0,35001.0,27.58048333,84.22422222,157.0,2026-10-30T07:00:12Z,1.4,5.4,,,,,,,NORMAL,hydrology.gov.np
-rain-524,rain_station,Bargadaha,,65.0,58008.0,28.42588611,81.33803611,166.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-83,rain_station,Barpak,Narayani,44.0,36011.0,28.200747,84.744354,1889.0,2026-12-05T06:30:08Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-596,rain_station,RF at Tusarepani (Sainamaina),,37.0,49011.0,27.7551468,83.3160475,689.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-524,rain_station,Bargadaha,,65.0,58008.0,28.42588611,81.33803611,166.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-83,rain_station,Barpak,Narayani,44.0,36011.0,28.200747,84.744354,1889.0,2026-12-05T06:45:06Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-596,rain_station,RF at Tusarepani (Sainamaina),,37.0,49011.0,27.7551468,83.3160475,689.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-554,rain_station,AWS at Parsia,Mahakali,75.0,72006.0,28.7737055,80.3880847,170.0,2026-03-16T06:30:06Z,0.0,1.8,,,,,,,NORMAL,hydrology.gov.np
 rain-334,rain_station,Rampur Kalimati,Karnali,55.0,55006.0,28.28226694,82.05767389,696.0,2026-08-18T00:00:14Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-169,rain_station,Tansen_AWS,Gandaki,39.0,47009.0,27.8621931,83.5376502,1177.0,2026-08-05T00:15:16Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-523,rain_station,Bangga Camp,Seti/Karnali,69.0,69003.0,28.96464889,81.14979306,1180.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-523,rain_station,Bangga Camp,Seti/Karnali,69.0,69003.0,28.96464889,81.14979306,1180.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-509,rain_station,Beding,,22.0,22004.0,27.903076,86.372202,3704.0,2026-11-11T00:00:05Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-525,rain_station,Belbhar,Rapti,66.0,57003.0,28.067825,81.58405556,134.0,2026-12-05T06:30:08Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-638,rain_station,Bega,Narayani,49.0,43006.0,28.44271389,83.576185,1682.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-638,rain_station,Bega,Narayani,49.0,43006.0,28.44271389,83.576185,1682.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-525,rain_station,Belbhar,Rapti,66.0,57003.0,28.067825,81.58405556,134.0,2026-12-05T06:45:06Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-212,rain_station,Pansayakhola,Narayani,25.0,28005.0,28.02851111,85.10623056,1982.0,2026-10-09T00:00:14Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-494,rain_station,Sankhu,,27.0,27009.0,27.7413055,85.4741733,1411.0,2026-10-30T07:00:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-74,rain_station,Beljhundi (Manikapur),Babai,52.0,56010.0,28.100273,82.363667,641.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-382,rain_station,Bobang,Narayani,50.0,45004.0,28.397338,83.084485,1722.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-74,rain_station,Beljhundi (Manikapur),Babai,52.0,56010.0,28.100273,82.363667,641.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-382,rain_station,Bobang,Narayani,50.0,45004.0,28.397338,83.084485,1722.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-476,rain_station,Panipokhari,Bagmati,27.0,27006.0,27.72863611,85.32415,1329.0,2026-10-30T07:00:13Z,0.2,21.2,,,,,,,NORMAL,hydrology.gov.np
 rain-450,rain_station,Bachila,Mohana,67.0,71011.0,28.6807977,81.1027322,,2026-03-16T06:30:07Z,0.0,7.8,,,,,,,NORMAL,hydrology.gov.np
-rain-511,rain_station,Beni Bazar,,49.0,43002.0,28.34222222,83.56277778,837.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-511,rain_station,Beni Bazar,,49.0,43002.0,28.34222222,83.56277778,837.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-152,rain_station,Pakhribas,Koshi,7.0,7006.0,27.046316,87.292473,1720.0,2026-12-05T06:45:12Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-569,rain_station,Hattilung,Jhumsa,39.0,47002.0,27.72169444,83.62022222,1127.0,2026-09-25T00:15:11Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-152,rain_station,Pakhribas,Koshi,7.0,7006.0,27.046316,87.292473,1720.0,2026-12-05T06:30:15Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-51,rain_station,Karnali at Asaraghat,Karnali,69.0,69010.0,28.9528,81.4417,629.0,2026-08-06T00:15:10Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-459,rain_station,Bhagwanpur,Banganga,38.0,50002.0,27.66993611,82.79119167,148.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-659,rain_station,Ramaroshan,,69.0,69008.0,29.225442,81.459547,2323.0,2026-10-19T00:00:15Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-459,rain_station,Bhagwanpur,Banganga,38.0,50002.0,27.66993611,82.79119167,148.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-118,rain_station,Bhairahawa (Agric),Tinau,37.0,49009.0,27.5310288,83.4583003,112.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-118,rain_station,Bhairahawa (Agric),Tinau,37.0,49009.0,27.5310288,83.4583003,112.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-162,rain_station,Salleri (Phaplu),Koshi,11.0,11007.0,27.5123304,86.5870178,2535.0,2026-10-21T17:15:15Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-86,rain_station,Banganga,Banganga,38.0,50001.0,27.69329444,83.16125556,140.0,2026-12-05T06:30:08Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-261,rain_station,Bhairahawa_AWOS_10,Tinau,37.0,49008.0,27.505331,83.398854,110.0,2026-12-05T06:30:08Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-373,rain_station,Bharse,Narayani,41.0,46012.0,28.07040278,83.43769722,1626.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-86,rain_station,Banganga,Banganga,38.0,50001.0,27.69329444,83.16125556,140.0,2026-12-05T06:45:05Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-261,rain_station,Bhairahawa_AWOS_10,Tinau,37.0,49008.0,27.505331,83.398854,110.0,2026-12-05T06:45:06Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-373,rain_station,Bharse,Narayani,41.0,46012.0,28.07040278,83.43769722,1626.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-150,rain_station,Nuwakot,Narayani,25.0,28002.0,27.914975,85.16463889,966.0,2026-08-22T02:30:13Z,,16.4,,,,,,,NORMAL,hydrology.gov.np
-rain-347,rain_station,Bijuwar Tar,West Rapti,53.0,52007.0,28.10354722,82.85201667,835.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-347,rain_station,Bijuwar Tar,West Rapti,53.0,52007.0,28.10354722,82.85201667,835.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-282,rain_station,Shaktikhor,Narayani,35.0,35003.0,27.72113611,84.58525556,333.0,2026-10-30T07:00:14Z,0.0,12.8,,,,,,,NORMAL,hydrology.gov.np
 rain-376,rain_station,Jalpa,Narayani,39.0,47004.0,27.80605556,83.72636111,1512.0,2026-06-20T00:00:09Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-460,rain_station,Birgunj,Narayani,34.0,34003.0,27.0232,84.8782,67.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-653,rain_station,Binayak,Mahakali,73.0,74005.0,29.45006111,80.29327806,465.0,2026-11-27T00:00:07Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-460,rain_station,Birgunj,Narayani,34.0,34003.0,27.0232,84.8782,67.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-472,rain_station,Jhuwani,Narayani,35.0,35007.0,27.5909,84.5223,177.0,2026-10-30T07:00:10Z,0.0,7.4,,,,,,,NORMAL,hydrology.gov.np
 rain-654,rain_station,Sapta,Seti,70.0,67008.0,29.40330694,81.71892611,1099.0,2026-09-13T00:00:15Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-646,rain_station,Tatopani,Karnali,60.0,63007.0,29.23346389,82.06635833,2288.0,2026-08-28T00:00:16Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-630,rain_station,Roshi,,30.0,24012.0,27.50615278,85.60069167,1138.0,2026-10-30T07:00:14Z,0.6,53.2,,,,,,,NORMAL,hydrology.gov.np
-rain-110,rain_station,Bardaghat,Narayani,482.0,48001.0,27.557175,83.78595556,126.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-557,rain_station,Budianp,,67.0,71012.0,28.751555,81.101385,616.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-136,rain_station,Ghorepani,Narayani,49.0,43001.0,28.401421,83.695571,2987.0,2026-12-05T06:30:11Z,0.0,0.455,,,,,,,NORMAL,hydrology.gov.np
+rain-110,rain_station,Bardaghat,Narayani,482.0,48001.0,27.557175,83.78595556,126.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-557,rain_station,Budianp,,67.0,71012.0,28.751555,81.101385,616.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-136,rain_station,Ghorepani,Narayani,49.0,43001.0,28.401421,83.695571,2987.0,2026-12-05T06:45:08Z,0.0,0.455,,,,,,,NORMAL,hydrology.gov.np
 rain-211,rain_station,Shilinge,Narayani,31.0,31009.0,27.6351,84.7415,802.0,2026-10-30T07:00:14Z,,13.0,,,,,,,NORMAL,hydrology.gov.np
 rain-330,rain_station,Jyamirebari,Narayani,46.0,40002.0,28.40266667,83.98291389,1525.0,2026-08-22T02:30:10Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-84,rain_station,Santipur Belauri,Mahakali,75.0,72002.0,28.698575,80.37540389,164.0,2026-12-05T06:30:16Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-84,rain_station,Santipur Belauri,Mahakali,75.0,72002.0,28.698575,80.37540389,164.0,2026-12-05T06:45:13Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-489,rain_station,Sisne (Arjundhara),Mechi,4.0,4001.0,26.731641,88.001003,205.0,2026-08-19T09:15:25Z,,33.6,,,,,,,NORMAL,hydrology.gov.np
 rain-611,rain_station,Bhimgithhe,Narayani,50.0,45001.0,28.27652778,83.17863889,1008.0,2026-12-02T00:00:06Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-425,rain_station,Luwamjula Bazar,Babai,55.0,55010.0,28.29675889,82.25800611,895.0,2026-09-27T00:00:14Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-599,rain_station,Buddhanilakantha,Bagmati,27.0,27001.0,27.7646552,85.3522048,1378.0,2026-10-30T07:00:07Z,0.4,23.4,,,,,,,NORMAL,hydrology.gov.np
-rain-302,rain_station,Chaurbandale,Mahakali,74.0,73002.0,29.157537,80.464178,1308.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-612,rain_station,Bhorletar,Narayani,45.0,37005.0,28.14305278,84.23061944,469.0,2026-12-05T06:30:08Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-562,rain_station,Chainpur (East),Koshi,10.0,9002.0,27.2988207,87.3205755,1223.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-305,rain_station,Barphalyang,Mechi,3.0,3008.0,26.76777778,87.98611111,420.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-526,rain_station,Besishahar,Narayani,45.0,37001.0,28.22,84.38333,775.0,2026-12-05T06:30:08Z,0.2,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-302,rain_station,Chaurbandale,Mahakali,74.0,73002.0,29.157537,80.464178,1308.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-612,rain_station,Bhorletar,Narayani,45.0,37005.0,28.14305278,84.23061944,469.0,2026-12-05T06:45:06Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-562,rain_station,Chainpur (East),Koshi,10.0,9002.0,27.2988207,87.3205755,1223.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-305,rain_station,Barphalyang,Mechi,3.0,3008.0,26.76777778,87.98611111,420.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-526,rain_station,Besishahar,Narayani,45.0,37001.0,28.22,84.38333,775.0,2026-12-05T06:45:06Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-157,rain_station,Rajbiraj Airport,Churiya,16.0,15004.0,26.51053,86.73561,79.0,2026-06-22T00:00:10Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-418,rain_station,Bhotang,Koshi,24.0,23010.0,27.965573,85.6468599,1872.0,2026-10-30T07:00:07Z,0.4,21.8,,,,,,,NORMAL,hydrology.gov.np
-rain-397,rain_station,Chautha,Karnali,60.0,63004.0,29.43111111,82.10744444,2785.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-527,rain_station,Chame,Narayani,47.0,41001.0,28.54986,84.237088,2755.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-397,rain_station,Chautha,Karnali,60.0,63004.0,29.43111111,82.10744444,2785.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-527,rain_station,Chame,Narayani,47.0,41001.0,28.54986,84.237088,2755.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-133,rain_station,Kakani,Narayani,25.0,28004.0,27.8112882,85.2674061,2002.0,2026-10-21T17:15:10Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-168,rain_station,Taplejung,Koshi,1.0,1006.0,27.35861111,87.67,1744.0,2026-07-04T00:00:16Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-613,rain_station,Bhume East Rukum,,541.0,77001.0,28.53199,82.727065,2608.0,2026-08-24T00:00:06Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-665,rain_station,Chisapani (Syangja),,42.0,39007.0,28.01891667,83.96333333,1002.0,2026-12-05T06:45:07Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-328,rain_station,Chisapanigadi,Narayani,31.0,31003.0,27.55,85.133333,,2026-12-05T06:45:07Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-295,rain_station,"Kankai, Mainachuli",Kankai,4.0,4015.0,26.686394,87.874507,,2026-06-20T00:00:10Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-665,rain_station,Chisapani (Syangja),,42.0,39007.0,28.01891667,83.96333333,1002.0,2026-12-05T06:30:09Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-328,rain_station,Chisapanigadi,Narayani,31.0,31003.0,27.55,85.133333,,2026-12-05T06:30:09Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-563,rain_station,Chapakot,,42.0,39005.0,27.89994444,83.84586111,617.0,2026-12-05T06:45:06Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-24,rain_station,Tamakoshi at Busti,Koshi,22.0,22002.0,27.6361,86.0846,772.0,2026-12-04T00:00:15Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-563,rain_station,Chapakot,,42.0,39005.0,27.89994444,83.84586111,617.0,2026-12-05T06:30:09Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-53,rain_station,Khanikhola,Karnali,64.0,59009.0,28.52185889,81.90630083,1335.0,2026-08-10T07:15:11Z,0.0,31.0,,,,,,,NORMAL,hydrology.gov.np
-rain-346,rain_station,Bhorleni,Bagmati,20.0,20004.0,27.368,85.4753,,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-409,rain_station,Chomrong,Narayani,46.0,40001.0,28.417167,83.816487,2326.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-346,rain_station,Bhorleni,Bagmati,20.0,20004.0,27.368,85.4753,,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-409,rain_station,Chomrong,Narayani,46.0,40001.0,28.417167,83.816487,2326.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-177,rain_station,Tamghas_AWS,Narayani,41.0,46010.0,28.054775,83.245711,1547.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-512,rain_station,Bhaise,,12.0,13008.0,27.294968,86.730952,770.0,2026-10-31T00:00:06Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-177,rain_station,Tamghas_AWS,Narayani,41.0,46010.0,28.054775,83.245711,1547.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-640,rain_station,Chumchet,Narayani,44.0,36004.0,28.477088,84.970015,2468.0,2026-12-05T06:30:09Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-640,rain_station,Chumchet,Narayani,44.0,36004.0,28.477088,84.970015,2468.0,2026-12-05T06:45:07Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-430,rain_station,Baunepati,Koshi,24.0,23009.0,27.7922,85.5715,774.0,2026-10-30T07:00:06Z,0.2,33.4,,,,,,,NORMAL,hydrology.gov.np
 rain-267,rain_station,Kirtipur,Bagmati,27.0,27007.0,27.681669,85.289743,1311.0,2026-10-30T07:00:11Z,0.0,25.8,,,,,,,NORMAL,hydrology.gov.np
 rain-109,rain_station,Khopasi(Panauti),Koshi,30.0,24010.0,27.57225278,85.52855278,1442.0,2026-10-30T07:00:11Z,0.0,42.2,,,,,,,NORMAL,hydrology.gov.np
+rain-528,rain_station,Damauli,,43.0,38005.0,27.973675,84.26509167,347.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-77,rain_station,Tatopani (Ratopani),Narayani,49.0,43001.0,28.47749278,83.64041583,1161.0,2026-09-29T00:00:17Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-270,rain_station,Damak,Kankai,4.0,4006.0,26.6944,87.6886,163.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-528,rain_station,Damauli,,43.0,38005.0,27.973675,84.26509167,347.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-78,rain_station,Danda Gaun.,Karnali,63.0,60001.0,28.95138889,81.47861111,1148.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-616,rain_station,Dandaswara,,42.0,39010.0,28.08492222,83.92200833,1316.0,2026-12-05T06:30:09Z,0.2,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-270,rain_station,Damak,Kankai,4.0,4006.0,26.6944,87.6886,163.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-78,rain_station,Danda Gaun.,Karnali,63.0,60001.0,28.95138889,81.47861111,1148.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-616,rain_station,Dandaswara,,42.0,39010.0,28.08492222,83.92200833,1316.0,2026-12-05T06:45:07Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-490,rain_station,Panchase,,51.0,44003.0,28.22896944,83.79723333,2492.0,2026-10-11T00:00:15Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-625,rain_station,Thamachit,Narayani,23.0,29004.0,28.18352222,85.30183889,1770.0,2026-10-30T07:00:15Z,,5.6,,,,,,,NORMAL,hydrology.gov.np
-rain-491,rain_station,DanpheLek,Karnali,60.0,63004.0,29.35813611,82.15957222,3522.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-102,rain_station,Darbang,Narayani,49.0,43004.0,28.41354,83.385413,1160.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-398,rain_station,Deurali Nawalpur,Narayani,481.0,76001.0,27.679912,83.778701,238.0,2026-12-05T06:30:09Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-102,rain_station,Darbang,Narayani,49.0,43004.0,28.41354,83.385413,1160.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-491,rain_station,DanpheLek,Karnali,60.0,63004.0,29.35813611,82.15957222,3522.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-398,rain_station,Deurali Nawalpur,Narayani,481.0,76001.0,27.679912,83.778701,238.0,2026-12-05T06:45:07Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-540,rain_station,Kotjhari,Bheri,542.0,54003.0,28.65843,82.23406,1142.0,2026-08-29T00:15:12Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-626,rain_station,Thokarpa,Koshi,24.0,23011.0,27.68766278,85.77861194,1565.0,2026-10-30T07:00:15Z,0.6,31.4,,,,,,,NORMAL,hydrology.gov.np
+rain-329,rain_station,Dhakeri,West Rapti,66.0,57008.0,28.15715389,81.76614389,153.0,2026-12-05T06:45:07Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-120,rain_station,Dhangadhi airport,Mohana,67.0,71004.0,28.75333,80.58444,187.0,2026-11-27T10:15:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-329,rain_station,Dhakeri,West Rapti,66.0,57008.0,28.15715389,81.76614389,153.0,2026-12-05T06:30:09Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-318,rain_station,Charchhare,Narayani,35.0,35005.0,27.4232,84.3037,171.0,2026-10-08T05:45:11Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-119,rain_station,Dhankuta,Koshi,7.0,7003.0,26.98321944,87.34595556,1192.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-101,rain_station,Dharan_Bazar,Koshi,6.0,6005.0,26.791851,87.297375,314.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-542,rain_station,Kushma,Narayani,51.0,44003.0,28.22493611,83.67691889,900.0,2026-10-08T05:45:16Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-119,rain_station,Dhankuta,Koshi,7.0,7003.0,26.98321944,87.34595556,1192.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-594,rain_station,Nile / Tsum Valley,,44.0,36004.0,28.53,85.0955,3100.0,2026-05-13T00:15:11Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-95,rain_station,Nepalthok,Koshi,20.0,20008.0,27.419825,85.84864444,690.0,2026-10-30T07:00:13Z,1.0,40.8,,,,,,,NORMAL,hydrology.gov.np
-rain-101,rain_station,Dharan_Bazar,Koshi,6.0,6005.0,26.791851,87.297375,314.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-393,rain_station,Lalmatiya,West Rapti,52.0,56008.0,27.84243056,82.72612222,287.0,2026-08-19T00:15:11Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-585,rain_station,Dillichaur,Karnali,60.0,63005.0,29.305833,82.276314,2438.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-585,rain_station,Dillichaur,Karnali,60.0,63005.0,29.305833,82.276314,2438.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-587,rain_station,Nyak/Ekle Bhatti,,44.0,36004.0,28.409,84.895,1600.0,2026-06-25T00:00:13Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-477,rain_station,Tikathali,Bagmati,28.0,25005.0,27.659325,85.36970833,1305.0,2026-10-05T00:00:30Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-504,rain_station,AWS at Dalli,,62.0,61007.0,28.788655,82.298604,882.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-558,rain_station,Dingla,,9.0,10008.0,27.35279,87.14629,1169.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-504,rain_station,AWS at Dalli,,62.0,61007.0,28.788655,82.298604,882.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-558,rain_station,Dingla,,9.0,10008.0,27.35279,87.14629,1169.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-310,rain_station,Soktim Tea State,Kankai,3.0,3005.0,26.8133,87.9025,,2026-10-29T00:00:13Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-355,rain_station,Tulsi,Rato,17.0,17013.0,27.01295556,85.92089722,271.0,2026-10-29T00:00:14Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-522,rain_station,Agimir,,41.0,46003.0,28.164155,83.113275,1493.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-522,rain_station,Agimir,,41.0,46003.0,28.164155,83.113275,1493.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-592,rain_station,Pusma Camp,Karnali,64.0,59004.0,28.875515,81.23272611,953.0,2026-11-25T00:00:12Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-379,rain_station,Dovan,Koshi,1.0,1001.0,27.36369,87.619915,700.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-439,rain_station,Dudhauli,Kamala,20.0,20001.0,26.987184,86.267263,203.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-63,rain_station,Dudh Koshi at Rabuwabazar,Koshi,12.0,13008.0,27.26,86.65,460.0,2026-11-13T00:00:10Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-379,rain_station,Dovan,Koshi,1.0,1001.0,27.36369,87.619915,700.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-439,rain_station,Dudhauli,Kamala,20.0,20001.0,26.987184,86.267263,203.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-531,rain_station,Dunai,Bheri/Karnali,57.0,62007.0,28.95065,82.89604722,2098.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-566,rain_station,Faleni,,45.0,37002.0,28.25596667,84.47929722,1278.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-122,rain_station,Aiselukhark,Koshi,12.0,13001.0,27.35833,86.74861,2082.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-62,rain_station,Gaighat,Koshi,14.0,14007.0,26.801269,86.69916778,179.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-324,rain_station,Ambapur,Babai,52.0,56010.0,28.0099833,82.275406,599.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-132,rain_station,Gaira,Mahakali,68.0,70005.0,29.159,80.599,1871.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-531,rain_station,Dunai,Bheri/Karnali,57.0,62007.0,28.95065,82.89604722,2098.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-566,rain_station,Faleni,,45.0,37002.0,28.25596667,84.47929722,1278.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-122,rain_station,Aiselukhark,Koshi,12.0,13001.0,27.35833,86.74861,2082.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-62,rain_station,Gaighat,Koshi,14.0,14007.0,26.801269,86.69916778,179.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-324,rain_station,Ambapur,Babai,52.0,56010.0,28.0099833,82.275406,599.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-132,rain_station,Gaira,Mahakali,68.0,70005.0,29.159,80.599,1871.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-496,rain_station,Gamadi Shree Nagar,Karnali,58.0,65001.0,29.55030556,82.15427778,2113.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-44,rain_station,Saptakoshi at Chatara (old),Koshi,6.0,6001.0,26.855192,87.152283,,2026-06-25T06:00:14Z,0.8,45.6,,,,,,,NORMAL,hydrology.gov.np
-rain-496,rain_station,Gamadi Shree Nagar,Karnali,58.0,65001.0,29.55030556,82.15427778,2113.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-179,rain_station,Anarmani Birta,Kankai,4.0,4004.0,26.638026,87.999321,122.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-367,rain_station,Gangadi,West Rapti,52.0,56007.0,27.885477,82.334604,216.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-467,rain_station,Garbha Durbar,Karnali,67.0,71003.0,28.890679,80.761787,,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-274,rain_station,Gaur,Bagmati,32.0,32016.0,26.7671,85.31303333,77.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-179,rain_station,Anarmani Birta,Kankai,4.0,4004.0,26.638026,87.999321,122.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-367,rain_station,Gangadi,West Rapti,52.0,56007.0,27.885477,82.334604,216.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-467,rain_station,Garbha Durbar,Karnali,67.0,71003.0,28.890679,80.761787,,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-274,rain_station,Gaur,Bagmati,32.0,32016.0,26.7671,85.31303333,77.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-389,rain_station,Archale,Narayani,39.0,47003.0,27.78261111,83.85761111,1005.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-185,rain_station,Gharedhunga,Narayani,45.0,37003.0,28.14750556,84.58002778,1088.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-567,rain_station,Gilung,,45.0,37004.0,28.21813889,84.24153889,1430.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-661,rain_station,Godavari_JICS_AWS,,28.0,25002.0,27.59179,85.37996,1634.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-434,rain_station,Mandan,Koshi,30.0,24008.0,27.6939,85.6358,1358.0,2026-10-30T07:00:12Z,0.4,28.2,,,,,,,NORMAL,hydrology.gov.np
-rain-389,rain_station,Archale,Narayani,39.0,47003.0,27.78261111,83.85761111,1005.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-185,rain_station,Gharedhunga,Narayani,45.0,37003.0,28.14750556,84.58002778,1088.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-567,rain_station,Gilung,,45.0,37004.0,28.21813889,84.24153889,1430.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-661,rain_station,Godavari_JICS_AWS,,28.0,25002.0,27.59179,85.37996,1634.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-559,rain_station,Arun at Turkeghat,Koshi,10.0,9005.0,27.311975,87.1892,,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-339,rain_station,Arughat (rainfall),Narayani,26.0,30013.0,28.043503,84.812925,518.0,2026-10-13T00:00:06Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-559,rain_station,Arun at Turkeghat,Koshi,10.0,9005.0,27.311975,87.1892,,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-390,rain_station,Atraulitar,,43.0,38007.0,27.87053778,83.983424,349.0,2026-12-05T06:30:07Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-564,rain_station,Chatara,KOSHI,6.0,6001.0,26.8204205,87.1592174,134.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-507,rain_station,BHAGAWANPUR,Rapti,66.0,57006.0,27.94748333,81.78569444,137.0,2026-12-05T06:30:07Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-311,rain_station,Godavari_TPB,Bagmati,28.0,25002.0,27.593056,85.378889,,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-407,rain_station,Goga (Tilche),Narayani,47.0,41003.0,28.543058,84.3791286,2264.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-606,rain_station,Badigad at Rudrabeni,Narayani,41.0,46011.0,27.972,83.4669,511.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-390,rain_station,Atraulitar,,43.0,38007.0,27.87053778,83.983424,349.0,2026-12-05T06:45:05Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-564,rain_station,Chatara,KOSHI,6.0,6001.0,26.8204205,87.1592174,134.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-507,rain_station,BHAGAWANPUR,Rapti,66.0,57006.0,27.94748333,81.78569444,137.0,2026-12-05T06:45:05Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-311,rain_station,Godavari_TPB,Bagmati,28.0,25002.0,27.593056,85.378889,,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-407,rain_station,Goga (Tilche),Narayani,47.0,41003.0,28.543058,84.3791286,2264.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-606,rain_station,Badigad at Rudrabeni,Narayani,41.0,46011.0,27.972,83.4669,511.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-533,rain_station,Gokuleshwar,Seti,72.0,75009.0,29.67805556,80.56194444,761.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-300,rain_station,Babarmahal (DHM Office),Bagmati,27.0,27006.0,27.693,85.326,,2026-12-04T00:00:05Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-533,rain_station,Gokuleshwar,Seti,72.0,75009.0,29.67805556,80.56194444,761.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-325,rain_station,Bagasoti,West Rapti,52.0,56008.0,27.876389,82.803056,,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-112,rain_station,Baglung,Narayani,50.0,45002.0,28.26363611,83.60032222,964.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-464,rain_station,Bahrabise,Koshi,24.0,23002.0,27.78868083,85.89998583,884.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-325,rain_station,Bagasoti,West Rapti,52.0,56008.0,27.876389,82.803056,,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-112,rain_station,Baglung,Narayani,50.0,45002.0,28.26363611,83.60032222,964.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-464,rain_station,Bahrabise,Koshi,24.0,23002.0,27.78868083,85.89998583,884.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-473,rain_station,Markhu Gaun,Narayani,31.0,31005.0,27.619,85.1496,1535.0,2026-08-24T05:00:13Z,87.8,91.2,,,,,,,NORMAL,hydrology.gov.np
+rain-478,rain_station,Bahundangi,Mechi,4.0,4014.0,26.789121,88.155149,474.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-284,rain_station,Terhathum,Koshi,8.0,8005.0,27.12304,87.53619,1525.0,2026-10-08T00:00:18Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-478,rain_station,Bahundangi,Mechi,4.0,4014.0,26.789121,88.155149,474.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-288,rain_station,Gorkha Agromet,Narayani,44.0,36007.0,27.971,84.5916,720.0,2026-12-05T06:30:11Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-568,rain_station,Gothi,Karnali,59.0,66005.0,29.77827806,81.952645,1680.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-479,rain_station,Bahuni,Keshaliya,5.0,5001.0,26.590157,87.447708,121.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-461,rain_station,Hanman Nagar (Bhamka),Mahakali,75.0,72001.0,28.96643389,80.28619194,213.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-583,rain_station,Hanspur,West Rapti,53.0,52008.0,27.95425389,82.87882194,742.0,2026-12-05T06:30:11Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-553,rain_station,Himali Gaun,Koshi,3.0,3010.0,26.88652778,88.02738889,1654.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-508,rain_station,Baijapur,Rapti,66.0,57008.0,28.01836389,81.89851944,150.0,2026-12-05T06:30:07Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-501,rain_station,Baitadi (Gothalapani),Mahakali,73.0,74001.0,29.55743694,80.41317389,1352.0,2026-12-05T06:30:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-288,rain_station,Gorkha Agromet,Narayani,44.0,36007.0,27.971,84.5916,720.0,2026-12-05T06:45:08Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-568,rain_station,Gothi,Karnali,59.0,66005.0,29.77827806,81.952645,1680.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-479,rain_station,Bahuni,Keshaliya,5.0,5001.0,26.590157,87.447708,121.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-461,rain_station,Hanman Nagar (Bhamka),Mahakali,75.0,72001.0,28.96643389,80.28619194,213.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-583,rain_station,Hanspur,West Rapti,53.0,52008.0,27.95425389,82.87882194,742.0,2026-12-05T06:45:09Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-553,rain_station,Himali Gaun,Koshi,3.0,3010.0,26.88652778,88.02738889,1654.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-508,rain_station,Baijapur,Rapti,66.0,57008.0,28.01836389,81.89851944,150.0,2026-12-05T06:45:05Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-501,rain_station,Baitadi (Gothalapani),Mahakali,73.0,74001.0,29.55743694,80.41317389,1352.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-474,rain_station,Naikap,Bagmati,27.0,27002.0,27.70094167,85.255475,1477.0,2026-10-30T07:00:12Z,0.2,12.2,,,,,,,NORMAL,hydrology.gov.np
+rain-114,rain_station,Bandipur,Narayani,43.0,38002.0,27.94183333,84.40637778,991.0,2026-12-05T06:45:05Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-607,rain_station,Itram (Surkhet Regional Office),Karnali,64.0,59003.0,28.60223611,81.62429167,720.0,2026-12-05T06:45:09Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-432,rain_station,Nawalpur,Koshi,24.0,23006.0,27.8127,85.6242,1653.0,2026-10-30T07:00:13Z,0.0,22.4,,,,,,,NORMAL,hydrology.gov.np
+rain-536,rain_station,JHINGRANA,Seti,68.0,70007.0,29.34106083,81.045105,2249.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-519,rain_station,Noshyampati,Koshi,24.0,23007.0,28.0098886,85.7292141,3660.0,2026-10-30T07:00:13Z,0.6,28.4,,,,,,,NORMAL,hydrology.gov.np
-rain-114,rain_station,Bandipur,Narayani,43.0,38002.0,27.94183333,84.40637778,991.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-607,rain_station,Itram (Surkhet Regional Office),Karnali,64.0,59003.0,28.60223611,81.62429167,720.0,2026-12-05T06:30:11Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-536,rain_station,JHINGRANA,Seti,68.0,70007.0,29.34106083,81.045105,2249.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-316,rain_station,Besishahar (Khudi Bazar),Narayani,45.0,37001.0,28.233056,84.383056,720.0,2026-12-05T06:45:06Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-137,rain_station,Jajarkot,Karnali,62.0,61002.0,28.6989756,82.2001231,1236.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-537,rain_station,Jalkundi,Rapti,52.0,56006.0,27.96101611,82.22837306,204.0,2026-12-05T06:45:09Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-475,rain_station,Nala,Koshi,30.0,24001.0,27.6609,85.5162,1506.0,2026-10-30T07:00:12Z,0.0,31.0,,,,,,,NORMAL,hydrology.gov.np
-rain-316,rain_station,Besishahar (Khudi Bazar),Narayani,45.0,37001.0,28.233056,84.383056,720.0,2026-12-05T06:30:08Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-137,rain_station,Jajarkot,Karnali,62.0,61002.0,28.6989756,82.2001231,1236.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-537,rain_station,Jalkundi,Rapti,52.0,56006.0,27.96101611,82.22837306,204.0,2026-12-05T06:30:12Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-502,rain_station,Jamu (Tikuwa Kuna),Karnali,64.0,59008.0,28.78096944,81.33074444,243.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-396,rain_station,Bijaypur (Raskot),Karnali,61.0,64007.0,29.2495,81.63913889,1822.0,2026-12-05T06:30:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-502,rain_station,Jamu (Tikuwa Kuna),Karnali,64.0,59008.0,28.78096944,81.33074444,243.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-396,rain_station,Bijaypur (Raskot),Karnali,61.0,64007.0,29.2495,81.63913889,1822.0,2026-12-05T06:45:06Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-107,rain_station,Biratnagar_Airport,Keshaliya,5.0,5002.0,26.483642,87.256456,75.0,2026-09-25T08:30:07Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-561,rain_station,Bhujung,Narayani,45.0,37004.0,28.30964722,84.26600278,1690.0,2026-12-03T00:15:07Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-520,rain_station,Nurpugaun,Koshi,24.0,23005.0,27.9550949,85.5591195,1728.0,2026-10-30T07:00:13Z,0.0,18.6,,,,,,,NORMAL,hydrology.gov.np
-rain-134,rain_station,Jumla Airport,Karnali,60.0,63001.0,29.27396667,82.19415,2384.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-395,rain_station,Budiganga at Chitreghat,Karnali,69.0,69005.0,29.15,81.208,227.0,2026-10-01T00:15:07Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-617,rain_station,"Jungar,Rolpa",,54.0,53010.0,28.3303113,82.4461913,1994.0,2026-12-05T06:30:12Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-391,rain_station,Karkineta,Narayani,51.0,44007.0,28.17726667,83.74819722,1642.0,2026-12-05T06:30:12Z,0.0,0.4,,,,,,,NORMAL,hydrology.gov.np
-rain-636,rain_station,Karnali at Asaraghat,Karnali,69.0,69010.0,28.9528,81.4417,629.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-565,rain_station,Daugha,Kaligandaki,41.0,46002.0,27.9365,83.33811667,960.0,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-451,rain_station,Daulatpur,Karnali,65.0,58007.0,28.4719979,81.1472843,,2026-12-05T06:30:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-163,rain_station,Khanchikot,Narayani,40.0,51005.0,27.92205556,83.12980556,1801.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-134,rain_station,Jumla Airport,Karnali,60.0,63001.0,29.27396667,82.19415,2384.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-617,rain_station,"Jungar,Rolpa",,54.0,53010.0,28.3303113,82.4461913,1994.0,2026-12-05T06:45:10Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-391,rain_station,Karkineta,Narayani,51.0,44007.0,28.17726667,83.74819722,1642.0,2026-12-05T06:45:10Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-636,rain_station,Karnali at Asaraghat,Karnali,69.0,69010.0,28.9528,81.4417,629.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-565,rain_station,Daugha,Kaligandaki,41.0,46002.0,27.9365,83.33811667,960.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-451,rain_station,Daulatpur,Karnali,65.0,58007.0,28.4719979,81.1472843,,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-163,rain_station,Khanchikot,Narayani,40.0,51005.0,27.92205556,83.12980556,1801.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-530,rain_station,Dipal Gaun,Karnali,60.0,63002.0,29.26385556,82.22301111,2422.0,2026-06-28T04:45:08Z,,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-452,rain_station,Dodhara,Mahakali,75.0,72007.0,28.88823778,80.08828278,175.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-642,rain_station,Khaptad,Seti,68.0,70099.0,29.38804889,81.14630111,3068.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-375,rain_station,Khotang Bazar,Koshi,12.0,13007.0,27.029247,86.843298,1305.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-452,rain_station,Dodhara,Mahakali,75.0,72007.0,28.88823778,80.08828278,175.0,2026-12-05T06:45:07Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-600,rain_station,Dolal Ghat,Koshi,30.0,24003.0,27.63882194,85.70498083,659.0,2026-10-30T07:00:08Z,0.6,31.8,,,,,,,NORMAL,hydrology.gov.np
-rain-361,rain_station,"Gaduwa (Gadhawa), Dang",,52.0,56004.0,27.8153817,82.5388583,,2026-12-05T06:30:10Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-348,rain_station,Gaibande,Mahakali (Rangoon-Puntura),74.0,73007.0,29.086833,80.341074,529.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-90,rain_station,Galkot,Narayani,50.0,45005.0,28.21869167,83.41881111,1162.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-268,rain_station,Gausala,Rato,18.0,18006.0,26.916451,85.781769,200.0,2026-12-05T06:30:10Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-590,rain_station,Gela,Karnali,61.0,64003.0,29.09644444,81.70052778,1732.0,2026-12-05T06:30:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-366,rain_station,Koilabas,West Rapti,52.0,56004.0,27.69233306,82.52512694,200.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-357,rain_station,Kolagaun at Jorayal,Karnali (Thuligad),68.0,70005.0,29.120099,80.709455,1368.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-642,rain_station,Khaptad,Seti,68.0,70099.0,29.38804889,81.14630111,3068.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-375,rain_station,Khotang Bazar,Koshi,12.0,13007.0,27.029247,86.843298,1305.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-361,rain_station,"Gaduwa (Gadhawa), Dang",,52.0,56004.0,27.8153817,82.5388583,,2026-12-05T06:45:08Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-348,rain_station,Gaibande,Mahakali (Rangoon-Puntura),74.0,73007.0,29.086833,80.341074,529.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-90,rain_station,Galkot,Narayani,50.0,45005.0,28.21869167,83.41881111,1162.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-268,rain_station,Gausala,Rato,18.0,18006.0,26.916451,85.781769,200.0,2026-12-05T06:45:08Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-590,rain_station,Gela,Karnali,61.0,64003.0,29.09644444,81.70052778,1732.0,2026-12-05T06:45:08Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-366,rain_station,Koilabas,West Rapti,52.0,56004.0,27.69233306,82.52512694,200.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-357,rain_station,Kolagaun at Jorayal,Karnali (Thuligad),68.0,70005.0,29.120099,80.709455,1368.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-319,rain_station,Govindabasti,Narayani,35.0,35005.0,27.4174,84.4509,227.0,2026-10-30T07:00:09Z,0.4,9.8,,,,,,,NORMAL,hydrology.gov.np
-rain-140,rain_station,Gulariya,Babai,65.0,58005.0,28.21278611,81.34521111,126.0,2026-12-05T06:30:11Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-608,rain_station,Kolhuwa (Sitapur),Narayani,481.0,76008.0,27.5577,84.032497,156.0,2026-12-05T06:30:13Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-140,rain_station,Gulariya,Babai,65.0,58005.0,28.21278611,81.34521111,126.0,2026-12-05T06:45:09Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-608,rain_station,Kolhuwa (Sitapur),Narayani,481.0,76008.0,27.5577,84.032497,156.0,2026-12-05T06:45:10Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-151,rain_station,Num,Koshi,10.0,9007.0,27.55534778,87.285198,1494.0,2026-08-08T00:15:13Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-572,rain_station,Kotagaun,,43.0,38006.0,27.75816667,84.33299167,355.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-263,rain_station,Humde Airport,Narayani,47.0,41004.0,28.639877,84.0889,3388.0,2026-12-05T06:30:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-493,rain_station,Kyangjing,Narayani,23.0,29001.0,28.2109776,85.5671679,3850.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-331,rain_station,Lamabagar,Koshi,22.0,22003.0,27.905278,86.20528,1987.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-332,rain_station,Lamahi,West Rapti,52.0,56006.0,27.87055556,82.53666667,243.0,2026-12-05T06:30:13Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-278,rain_station,Lamapatan,Narayani,46.0,40004.0,28.177433,84.003929,,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-572,rain_station,Kotagaun,,43.0,38006.0,27.75816667,84.33299167,355.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-263,rain_station,Humde Airport,Narayani,47.0,41004.0,28.639877,84.0889,3388.0,2026-12-05T06:45:09Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-493,rain_station,Kyangjing,Narayani,23.0,29001.0,28.2109776,85.5671679,3850.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-331,rain_station,Lamabagar,Koshi,22.0,22003.0,27.905278,86.20528,1987.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-332,rain_station,Lamahi,West Rapti,52.0,56006.0,27.87055556,82.53666667,243.0,2026-12-05T06:45:11Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-278,rain_station,Lamapatan,Narayani,46.0,40004.0,28.177433,84.003929,,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-72,rain_station,Lumbini,Tinau,37.0,49099.0,27.47027778,83.27611111,95.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-410,rain_station,Jiri_TPB,Koshi,22.0,22005.0,27.63044722,86.23211389,1950.0,2026-09-09T00:00:10Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-144,rain_station,Lumle,Narayani,46.0,40001.0,28.29653889,83.81791111,1738.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-141,rain_station,Jiri,Koshi,22.0,22005.0,27.63044722,86.23211389,1877.0,2026-10-21T17:15:10Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-72,rain_station,Lumbini,Tinau,37.0,49099.0,27.47027778,83.27611111,95.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-144,rain_station,Lumle,Narayani,46.0,40001.0,28.29653889,83.81791111,1738.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-570,rain_station,Kamala river at Portaha,,17.0,17007.0,26.875,86.12,,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-297,rain_station,Kalyanpur,Narayani,35.0,35005.0,27.4578,84.3431,147.0,2026-07-19T00:15:09Z,,,,,,,,,NORMAL,hydrology.gov.np
+rain-570,rain_station,Kamala river at Portaha,,17.0,17007.0,26.875,86.12,,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-154,rain_station,Kankai,Kankai,4.0,4015.0,26.657925,87.861519,125.0,2026-07-14T00:15:10Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-388,rain_station,Malunga,Narayani,42.0,39006.0,27.930261,83.650153,764.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-87,rain_station,Mane Bhanjyang,Koshi,13.0,12005.0,27.21473,86.44436,1540.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-158,rain_station,Mangalsen_AWS,Karnali,69.0,69005.0,29.1347,81.25705,1445.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-385,rain_station,Katti,Karnali,63.0,60002.0,28.78022222,81.82144444,1224.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-286,rain_station,Kechana,Mechi,4.0,4011.0,26.39616667,88.00375,71.0,2026-12-05T06:30:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-146,rain_station,Manma_AWS,Karnali,61.0,64002.0,29.141411,81.615126,1858.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-543,rain_station,Manpur,Rapti,65.0,58001.0,28.18556111,81.48008889,132.0,2026-12-05T06:30:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-388,rain_station,Malunga,Narayani,42.0,39006.0,27.930261,83.650153,764.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-87,rain_station,Mane Bhanjyang,Koshi,13.0,12005.0,27.21473,86.44436,1540.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-158,rain_station,Mangalsen_AWS,Karnali,69.0,69005.0,29.1347,81.25705,1445.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-385,rain_station,Katti,Karnali,63.0,60002.0,28.78022222,81.82144444,1224.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-286,rain_station,Kechana,Mechi,4.0,4011.0,26.39616667,88.00375,71.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-146,rain_station,Manma_AWS,Karnali,61.0,64002.0,29.141411,81.615126,1858.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-543,rain_station,Manpur,Rapti,65.0,58001.0,28.18556111,81.48008889,132.0,2026-12-05T06:45:11Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-139,rain_station,Khudi Bazar,Narayani,45.0,37006.0,28.28220833,84.35640278,838.0,2026-12-05T06:45:10Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-149,rain_station,Khumaltar,Bagmati,28.0,25004.0,27.651677,85.325693,1334.0,2026-10-21T17:15:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-139,rain_station,Khudi Bazar,Narayani,45.0,37006.0,28.28220833,84.35640278,838.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-264,rain_station,Marin Khola at Kusuntar,Bagmati,20.0,20005.0,27.2695335,85.8733013,399.0,2026-12-05T06:30:14Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-88,rain_station,Memeng Jagat,Koshi,2.0,2001.0,27.185503,87.92978694,1590.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-392,rain_station,Kunchha,Narayani,45.0,37008.0,28.12677778,84.34494167,820.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-578,rain_station,Kurle Ghat,,12.0,13004.0,27.1363889,86.4294444,362.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-497,rain_station,Nagma,Karnali,61.0,64009.0,29.20060556,81.91056944,2050.0,2026-12-05T06:30:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-574,rain_station,Namrung,,44.0,36004.0,28.546893,84.765275,2609.0,2026-12-05T06:30:14Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-264,rain_station,Marin Khola at Kusuntar,Bagmati,20.0,20005.0,27.2695335,85.8733013,399.0,2026-12-05T06:45:12Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-88,rain_station,Memeng Jagat,Koshi,2.0,2001.0,27.185503,87.92978694,1590.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-392,rain_station,Kunchha,Narayani,45.0,37008.0,28.12677778,84.34494167,820.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-578,rain_station,Kurle Ghat,,12.0,13004.0,27.1363889,86.4294444,362.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-497,rain_station,Nagma,Karnali,61.0,64009.0,29.20060556,81.91056944,2050.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-574,rain_station,Namrung,,44.0,36004.0,28.546893,84.765275,2609.0,2026-12-05T06:45:12Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-98,rain_station,Letang,Keshaliya,5.0,5010.0,26.73416667,87.50166667,256.0,2026-12-05T06:45:11Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-462,rain_station,Libang Gaun,West Rapti,54.0,53004.0,28.30619722,82.63231389,1314.0,2026-11-26T00:00:13Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-98,rain_station,Letang,Keshaliya,5.0,5010.0,26.73416667,87.50166667,256.0,2026-12-05T06:30:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-544,rain_station,Naubasta,Rapti,66.0,57001.0,28.2287043,81.6528283,161.0,2026-12-05T06:30:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-544,rain_station,Naubasta,Rapti,66.0,57001.0,28.2287043,81.6528283,161.0,2026-12-05T06:45:12Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-663,rain_station,Nawalpur_JICS_AWS,,19.0,19017.0,27.062012,85.594406,157.0,2026-12-05T00:00:13Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-620,rain_station,Malepatan (Pokhara),Narayani,46.0,40004.0,28.21849444,83.9742,859.0,2026-12-05T06:30:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-620,rain_station,Malepatan (Pokhara),Narayani,46.0,40004.0,28.21849444,83.9742,859.0,2026-12-05T06:45:11Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-82,rain_station,Makwanpur Gadhi,Narayani,31.0,31007.0,27.4162,85.1562,1050.0,2026-10-30T07:00:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-172,rain_station,Okhaldhunga,Koshi,13.0,12007.0,27.30812083,86.504225,1731.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-415,rain_station,Olangchunggola,,1.0,1005.0,27.683751,87.775466,3217.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-621,rain_station,Marchabar,,37.0,49005.0,27.46761111,83.382775,104.0,2026-12-05T06:30:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-664,rain_station,Pokhara Airport,,46.0,40004.0,28.20018333,83.97952222,804.0,2026-12-05T06:30:15Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-172,rain_station,Okhaldhunga,Koshi,13.0,12007.0,27.30812083,86.504225,1731.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-415,rain_station,Olangchunggola,,1.0,1005.0,27.683751,87.775466,3217.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-621,rain_station,Marchabar,,37.0,49005.0,27.46761111,83.382775,104.0,2026-12-05T06:45:12Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-456,rain_station,Manusmara,Lokhandeni,19.0,19003.0,26.92800556,85.44511389,90.0,2026-11-17T00:15:12Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-155,rain_station,Pokhara_AWOS_04,Narayani,46.0,40004.0,28.195441,83.978212,812.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-405,rain_station,Rajapur,Karnali,65.0,58007.0,28.43402778,81.09758333,133.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-664,rain_station,Pokhara Airport,,46.0,40004.0,28.20018333,83.97952222,804.0,2026-12-05T06:45:12Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-155,rain_station,Pokhara_AWOS_04,Narayani,46.0,40004.0,28.195441,83.978212,812.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-601,rain_station,Nagarjun,Bagmati,27.0,27010.0,27.75787778,85.27715833,1393.0,2026-10-30T07:00:12Z,0.2,19.8,,,,,,,NORMAL,hydrology.gov.np
 rain-171,rain_station,Musikot(Rukum-West),Karnali,542.0,54004.0,28.618975,82.462491,1412.0,2026-10-12T00:00:15Z,,,,,,,,,NORMAL,hydrology.gov.np
 rain-667,rain_station,Rakam,Bheri,64.0,59009.0,28.52453583,82.02147194,565.0,2026-11-22T00:15:13Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-602,rain_station,Nayabasti (Dang),Babai,52.0,56001.0,28.201323,82.13939389,685.0,2026-12-05T06:30:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-486,rain_station,RaniChuri,Kamala,20.0,20005.0,27.189199,86.015065,648.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-503,rain_station,Ranimatta,Karnali,64.0,59003.0,28.690605,81.629503,2157.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-79,rain_station,Ridi,Narayani,41.0,46011.0,27.93856667,83.44315278,494.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-498,rain_station,Oli Gaun (Patkani),Seti/Karnali,69.0,69005.0,29.155945,81.28313389,989.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-333,rain_station,Padhampur,Babai,52.0,56001.0,28.188545,82.135467,656.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-597,rain_station,Sakfara,,5.0,5010.0,26.7850195,87.4542283,860.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-275,rain_station,Sakhar at Tanahun,Narayani,43.0,38001.0,27.86741111,84.54938056,288.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-350,rain_station,"Rajuwara, Pyuthan",West Rapti,53.0,52002.0,28.264042,83.032528,,2026-12-05T06:30:15Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-341,rain_station,Rake,Kankai,2.0,2002.0,27.027,87.796,2158.0,2026-12-05T06:30:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-588,rain_station,Samagaon,,44.0,36004.0,28.586041,84.640817,3530.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-378,rain_station,Sanischare,Mechi,4.0,4001.0,26.684103,87.986409,168.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-405,rain_station,Rajapur,Karnali,65.0,58007.0,28.43402778,81.09758333,133.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-602,rain_station,Nayabasti (Dang),Babai,52.0,56001.0,28.201323,82.13939389,685.0,2026-12-05T06:45:12Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-486,rain_station,RaniChuri,Kamala,20.0,20005.0,27.189199,86.015065,648.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-503,rain_station,Ranimatta,Karnali,64.0,59003.0,28.690605,81.629503,2157.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-79,rain_station,Ridi,Narayani,41.0,46011.0,27.93856667,83.44315278,494.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-498,rain_station,Oli Gaun (Patkani),Seti/Karnali,69.0,69005.0,29.155945,81.28313389,989.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-333,rain_station,Padhampur,Babai,52.0,56001.0,28.188545,82.135467,656.0,2026-12-05T06:45:12Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-597,rain_station,Sakfara,,5.0,5010.0,26.7850195,87.4542283,860.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-275,rain_station,Sakhar at Tanahun,Narayani,43.0,38001.0,27.86741111,84.54938056,288.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-350,rain_station,"Rajuwara, Pyuthan",West Rapti,53.0,52002.0,28.264042,83.032528,,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-341,rain_station,Rake,Kankai,2.0,2002.0,27.027,87.796,2158.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-588,rain_station,Samagaon,,44.0,36004.0,28.586041,84.640817,3530.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-378,rain_station,Sanischare,Mechi,4.0,4001.0,26.684103,87.986409,168.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-666,rain_station,Shey Phoksundo Lake,,57.0,62006.0,29.171655,82.935205,3685.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-604,rain_station,Sangachok,Koshi,24.0,23004.0,27.6838541,85.7065205,1195.0,2026-10-30T07:00:14Z,0.2,31.6,,,,,,,NORMAL,hydrology.gov.np
-rain-666,rain_station,Shey Phoksundo Lake,,57.0,62006.0,29.171655,82.935205,3685.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-370,rain_station,Rukumkot,,541.0,77003.0,28.61280306,82.62066389,1568.0,2026-07-13T00:00:13Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-421,rain_station,Semari,Narayani,482.0,48003.0,27.468507,83.786475,110.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-351,rain_station,Siraha_Hydro,Kamala,15.0,16016.0,26.65,86.21,102.0,2026-12-05T06:30:16Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-421,rain_station,Semari,Narayani,482.0,48003.0,27.468507,83.786475,110.0,2026-12-05T06:45:13Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-345,rain_station,Singati,Koshi,22.0,22004.0,27.756831,86.193569,,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-351,rain_station,Siraha_Hydro,Kamala,15.0,16016.0,26.65,86.21,102.0,2026-12-05T06:45:14Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-488,rain_station,Sermathang,Koshi,24.0,23005.0,27.944506,85.595156,2528.0,2026-11-26T00:00:15Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-345,rain_station,Singati,Koshi,22.0,22004.0,27.756831,86.193569,,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-417,rain_station,Sikles,Narayani,46.0,40003.0,28.355852,84.102068,1967.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-161,rain_station,Simara Airport_AWS,Bagmati,33.0,33005.0,27.164258,84.980065,140.0,2026-12-05T06:30:16Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-314,rain_station,Sundarijal,Bagmati,27.0,27005.0,27.750066,85.431115,,2026-12-05T06:30:16Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-213,rain_station,Sundarpur,Mahakali,75.0,72004.0,28.938294,80.223685,204.0,2026-12-05T06:30:16Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-417,rain_station,Sikles,Narayani,46.0,40003.0,28.355852,84.102068,1967.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-161,rain_station,Simara Airport_AWS,Bagmati,33.0,33005.0,27.164258,84.980065,140.0,2026-12-05T06:45:14Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-314,rain_station,Sundarijal,Bagmati,27.0,27005.0,27.750066,85.431115,,2026-12-05T06:45:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-213,rain_station,Sundarpur,Mahakali,75.0,72004.0,28.938294,80.223685,204.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-605,rain_station,Sundarijal (Mulkharka),"sundarijal, mulkharka",27.0,27004.0,27.77261944,85.42778611,1658.0,2026-10-30T07:00:15Z,0.2,22.2,,,,,,,NORMAL,hydrology.gov.np
-rain-73,rain_station,Suryapura,Tinau,37.0,49003.0,27.58838333,83.31013333,114.0,2026-12-05T06:30:17Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-353,rain_station,Swargdwari,West Rapti,53.0,52009.0,28.12844194,82.70130306,1232.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-85,rain_station,Syamgha,Narayani,43.0,38005.0,28.04078056,84.22912222,372.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-73,rain_station,Suryapura,Tinau,37.0,49003.0,27.58838333,83.31013333,114.0,2026-12-05T06:45:14Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
+rain-353,rain_station,Swargdwari,West Rapti,53.0,52009.0,28.12844194,82.70130306,1232.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-85,rain_station,Syamgha,Narayani,43.0,38005.0,28.04078056,84.22912222,372.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-125,rain_station,Talcha,Karnali,58.0,65001.0,29.522221,82.145146,2750.0,2026-10-30T17:45:15Z,18.546,110.609,,,,,,,NORMAL,hydrology.gov.np
-rain-584,rain_station,Tamor River at Majhitar,Koshi,2.0,2003.0,27.1586,87.7116,436.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-584,rain_station,Tamor River at Majhitar,Koshi,2.0,2003.0,27.1586,87.7116,436.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-433,rain_station,Tarke Ghyang,Koshi,24.0,23005.0,27.999318,85.554444,2596.0,2026-10-30T07:00:15Z,0.4,28.6,,,,,,,NORMAL,hydrology.gov.np
-rain-449,rain_station,Tathali,Bagmati,29.0,26002.0,27.670843,85.48107,1364.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-343,rain_station,Thakmarpha,Narayani,48.0,42003.0,28.740909,83.7,2655.0,2026-12-05T06:30:17Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-354,rain_station,Tharmare,Karnali,55.0,55001.0,28.452255,82.27985306,1338.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-449,rain_station,Tathali,Bagmati,29.0,26002.0,27.670843,85.48107,1364.0,2026-12-05T06:45:14Z,,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-343,rain_station,Thakmarpha,Narayani,48.0,42003.0,28.740909,83.7,2655.0,2026-12-05T06:45:14Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-354,rain_station,Tharmare,Karnali,55.0,55001.0,28.452255,82.27985306,1338.0,2026-12-05T06:45:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-652,rain_station,Tilicho,,47.0,41004.0,28.678896,83.865968,4919.0,2026-11-05T08:30:16Z,2.35,27.32,,,,,,,NORMAL,hydrology.gov.np
+rain-419,rain_station,Tilottama,Tinau,37.0,49016.0,27.6528538,83.4833441,146.0,2026-12-05T06:45:15Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
 rain-296,rain_station,Trishuli at Betrawati,Narayani,25.0,28002.0,27.97,85.18,,2026-08-28T00:00:17Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-419,rain_station,Tilottama,Tinau,37.0,49016.0,27.6528538,83.4833441,146.0,2026-12-05T06:30:17Z,0.0,0.2,,,,,,,NORMAL,hydrology.gov.np
-rain-380,rain_station,Tribeni (Dhankuta),Koshi,7.0,7004.0,26.91424278,87.15986,146.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-649,rain_station,Tribeni (Nawalpur),,481.0,76001.0,27.45344167,83.93234444,118.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-650,rain_station,Tribeni (Parbat),Narayani,51.0,44006.0,28.036457,83.654817,713.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-380,rain_station,Tribeni (Dhankuta),Koshi,7.0,7004.0,26.91424278,87.15986,146.0,2026-12-05T06:45:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-649,rain_station,Tribeni (Nawalpur),,481.0,76001.0,27.45344167,83.93234444,118.0,2026-12-05T06:45:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-650,rain_station,Tribeni (Parbat),Narayani,51.0,44006.0,28.036457,83.654817,713.0,2026-12-05T06:45:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-323,rain_station,Trishuli at Kali Khola (Rainfall),Narayani,43.0,38001.0,27.8333,84.55,147.0,2026-12-05T06:45:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
 rain-225,rain_station,West Seti at Dipayal,Karnali,68.0,70004.0,29.246477,80.925143,617.0,2026-10-01T00:00:23Z,,,,,,,,,NORMAL,hydrology.gov.np
-rain-323,rain_station,Trishuli at Kali Khola (Rainfall),Narayani,43.0,38001.0,27.8333,84.55,147.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-94,rain_station,Tumlingtar,Koshi,10.0,9005.0,27.30127778,87.20433333,477.0,2026-12-05T06:30:17Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
-rain-457,rain_station,Udayapur Gadhi,Kamala,14.0,14008.0,26.91295278,86.53967778,469.0,2026-12-05T06:30:18Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-94,rain_station,Tumlingtar,Koshi,10.0,9005.0,27.30127778,87.20433333,477.0,2026-12-05T06:45:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+rain-457,rain_station,Udayapur Gadhi,Kamala,14.0,14008.0,26.91295278,86.53967778,469.0,2026-12-05T06:45:15Z,0.0,0.0,,,,,,,NORMAL,hydrology.gov.np
+river-282,river_station,Banara River at EW Highway,Mahakali,75.0,72009.0,28.8886706,80.3954179,221.0,,,,0.996,2.8,3.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-201,river_station,Pasaha Khola at Maheshpur,Basin From Siwalik Zone or Southern Block 2B,33.0,33006.0,27.025129,85.043521,89.0,,,,89.911,91.5,92.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-162,river_station,Marin River at Bagmati Dovan,Bagmati,20.0,20004.0,27.225,85.5091,,,,,,4.5,5.1,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-127,river_station,Kali Gandaki at Modi Beni,Narayani,51.0,44003.0,28.203,83.67065,695.0,2022-06-15T21:08:21Z,,,,7.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-283,river_station,Doda River at Nandgaun,Mahakali,75.0,72006.0,28.7599,80.39376,201.0,,,,1.371,4.2,4.7,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-134,river_station,Raughat Khola at Raughat,Narayani,49.0,43002.0,28.376,83.567,893.0,,,,4.10299968719,5.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-282,river_station,Banara River at EW Highway,Mahakali,75.0,72009.0,28.8886706,80.3954179,221.0,,,,0.995,2.8,3.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-126,river_station,Jalkundi,West Rapti,52.0,56007.0,27.947222,82.225,218.0,2022-06-15T21:08:20Z,,,,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-283,river_station,Doda River at Nandgaun,Mahakali,75.0,72006.0,28.7599,80.39376,201.0,,,,1.37,4.2,4.7,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-131,river_station,Mari at Nayagaon,West Rapti,53.0,52005.0,28.076667,82.798889,,2022-06-15T21:08:30Z,,,,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-27,river_station,Riew khola (Bankatta),Narayani,35.0,35099.0,27.503344,84.278768,105.0,,,,1.77329969406,3.4,3.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-6,river_station,Humla Karnali at Lalighat,Karnali,61.0,64004.0,29.151,81.5817,183.0,,,,1.59400081635,7.5,8.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-14,river_station,Kokhajor Khola at Hariharpur Gadi,Bagmati,20.0,20004.0,27.371,85.47399,3892.0,,,,1.90799951553,4.3,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-251,river_station,Kothi river at Lavani,Tinau,38.0,50009.0,27.499586,83.2289809,,,,,1.37946987152,6.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-238,river_station,Rawa Khola at Simle Dovan DS,Koshi,12.0,13001.0,27.320958,86.763448,,,,,2.55169963837,7.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-14,river_station,Kokhajor Khola at Hariharpur Gadi,Bagmati,20.0,20004.0,27.371,85.47399,3892.0,,,,1.90899944305,4.3,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-150,river_station,Babai at Ghuiyabari,Babai,55.0,55006.0,28.30388889,81.82583333,370.0,,,,1.87099981308,4.0,4.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-158,river_station,Innosent at Khokana,,28.0,25004.0,27.631838,85.293066,,,,,-99991.53125,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-251,river_station,Kothi river at Lavani,Tinau,38.0,50009.0,27.499586,83.2289809,,,,,1.37874698639,6.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-26,river_station,Rapti River at Kusum (Velocity),West Rapti,66.0,57008.0,28.007,82.095,199.0,,,,0.0,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-146,river_station,Trishuli at Kali Khola (Rainfall),Narayani,43.0,38001.0,27.8333,84.55,147.0,,,,,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-238,river_station,Rawa Khola at Simle Dovan DS,Koshi,12.0,13001.0,27.320958,86.763448,,,,,2.55169963837,7.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-275,river_station,Banganga at Bhagwanpur,Banganga,38.0,50004.0,27.5763519,83.0472644,,,,,1.64,5.0,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-151,river_station,HS at Imja Lake Downstream,Koshi,11.0,11003.0,27.899686,86.900661,4952.0,,,,8.0,3.0,4.0,,,,ABOVE DANGER LEVEL,hydrology.gov.np
 river-231,river_station,Kiran Nala River(296),Karnali,66.0,57004.0,28.098,81.565,141.0,,,,6.03159999847,6.0,7.0,,,,ABOVE WARNING LEVEL,hydrology.gov.np
 river-154,river_station,Kamala River at Titriya,Kamala,17.0,17007.0,26.895948,86.22266,182.0,,,,3.636,4.2,4.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-157,river_station,"Machheli Khola at Sotyas, Kailali",Machheli,67.0,71007.0,28.93111111,80.53194444,,2022-06-15T21:08:27Z,,,,4.0,4.9,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-132,river_station,Singati,Koshi,22.0,22004.0,27.756831,86.193569,,2022-06-15T21:08:31Z,,,,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-221,river_station,Khado River at East West Highway,Balan-Khado,16.0,15013.0,26.626486,86.726257,111.0,,,,111.506,113.2,113.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-168,river_station,Kuwadi River at Rigin(209),Karnali,70.0,67006.0,29.604,81.759,1345.0,,,,2.64829993248,5.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-102,river_station,Mahakali at Parigaon,Mahakali,74.0,73007.0,29.1723,80.2606,310.0,,,,3.4470000267,6.8,8.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-221,river_station,Khado River at East West Highway,Balan-Khado,16.0,15013.0,26.626486,86.726257,111.0,,,,111.498,113.2,113.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-179,river_station,Sakayal Gad at Dadaban,Karnali,74.0,73005.0,29.308,80.703,539.0,,,,0.634,3.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-168,river_station,Kuwadi River at Rigin(209),Karnali,70.0,67006.0,29.604,81.759,1345.0,,,,2.64899992943,5.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-125,river_station,Indrawati at Melamchi,Koshi,24.0,23009.0,27.8286,85.57694,813.0,,,,1.958,4.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-284,river_station,Likma River at EW Highway,Karnali,67.0,71005.0,28.7288083,80.8212694,193.0,,,,0.563,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-18,river_station,MaiKhola at Chisapani,Kankai,3.0,3005.0,26.833324,87.89934,,,,,2.5,5.5,4.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-226,river_station,Pathariya River,Mohana,67.0,71013.0,28.501,81.049,284.0,,,,0.832,4.5,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-54,river_station,Rangoon Khola at Kainepani,Mahakali,74.0,73007.0,29.130931,80.415089,,,,,1.09999990463,3.0,3.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-179,river_station,Sakayal Gad at Dadaban,Karnali,74.0,73005.0,29.308,80.703,539.0,,,,0.634,3.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-102,river_station,Mahakali at Parigaon,Mahakali,74.0,73007.0,29.1723,80.2606,310.0,,,,3.44199991226,6.8,8.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-18,river_station,MaiKhola at Chisapani,Kankai,3.0,3005.0,26.833324,87.89934,,,,,2.5030002594,5.5,4.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-226,river_station,Pathariya River,Mohana,67.0,71013.0,28.501,81.049,284.0,,,,0.829,4.5,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-53,river_station,Modi Khola at Jhaprebagar( Nayapul),Narayani,51.0,44003.0,28.216,83.686,717.0,,,,1.98099994659,4.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-41,river_station,Bagmati River at Bhorleni,Bagmati,20.0,20004.0,27.36,85.47,,,,,2.504,5.2,6.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-54,river_station,Rangoon Khola at Kainepani,Mahakali,74.0,73007.0,29.130931,80.415089,,,,,1.08699989319,3.0,3.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-41,river_station,Bagmati River at Bhorleni,Bagmati,20.0,20004.0,27.36,85.47,,,,,2.5,5.2,6.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-155,river_station,Indrawati at Dolalghat,Koshi,24.0,23004.0,27.644984,85.706327,636.0,,,,5.19999980927,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-46,river_station,Imja River at Dingboche,Koshi,11.0,11003.0,27.895069,86.838542,4375.0,,,,0.201,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-110,river_station,Bheri at Jamu,Karnali,64.0,59008.0,28.77008,81.352052,,,,,2.86499977112,5.0,5.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-72,river_station,Imja River at Pangboche,Koshi,11.0,11003.0,27.8595819,86.7959486,3936.0,,,,1.03399944305,4.0,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-10,river_station,Kamala River at Belsot,Kamala,14.0,14003.0,26.912863,86.24833,,,,,1.62699985504,5.0,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-165,river_station,Kamala at Ranibas,Kamala,20.0,20005.0,27.079444,86.028333,,,,,1.52099990845,3.5,4.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-46,river_station,Imja River at Dingboche,Koshi,11.0,11003.0,27.895069,86.838542,4375.0,,,,0.202,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-72,river_station,Imja River at Pangboche,Koshi,11.0,11003.0,27.8595819,86.7959486,3936.0,,,,1.0389995575,4.0,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-10,river_station,Kamala River at Belsot,Kamala,14.0,14003.0,26.912863,86.24833,,,,,1.61999988556,5.0,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-142,river_station,Kamala River at Ranibas,Kamala,20.0,20005.0,27.07,86.03,314.0,,,,,3.9,4.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-120,river_station,Aadhi Khola at Borlangpul,Narayani,42.0,39010.0,28.072732,83.811066,227.0,,,,,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-156,river_station,Arung Khola at Batasa,Narayani,481.0,76008.0,27.695,83.954,,,,,7.05399990082,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-113,river_station,Ramaghat Khola at Dailekh (PulBazar),Karnali,63.0,60011.0,28.937728,81.521359,,,,,0.358999729156,3.0,4.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-199,river_station,Kamala River at Mai sthan,Kamala,20.0,20005.0,27.166405,85.90232,448.0,,,,449.123,451.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-129,river_station,"Dwang Khola (Chiti, Lamjung)",Narayani,45.0,37001.0,28.18888,84.4236,,,,,0.457000255585,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-165,river_station,Kamala at Ranibas,Kamala,20.0,20005.0,27.079444,86.028333,,,,,1.52099990845,3.5,4.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-204,river_station,Lal Bakiya Khola at Katahriya,Basin From Siwalik Zone,32.0,32015.0,26.98584,85.231314,88.0,,,,90.18,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-266,river_station,Kandha River at Mudhabazar,Mohana,67.0,71001.0,28.66261,81.02406,143.0,,,,1.03890037537,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-205,river_station,Ratu River at Lalghad,Ratu,18.0,18003.0,26.983797,85.910493,216.0,,,,216.925,218.0,218.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-272,river_station,Jhimruk Khola at Pyuthan,West Rapti,53.0,52007.0,28.084454,82.828611,755.0,,,,2.25449991226,4.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-202,river_station,Dudhaura Khola at Gadimai,Basin From Siwalik Zone or Southern Block 2B,33.0,33005.0,27.154046,85.000865,121.0,,,,122.053,122.8,123.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-272,river_station,Jhimruk Khola at Pyuthan,West Rapti,53.0,52007.0,28.084454,82.828611,755.0,,,,2.2564997673,4.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-202,river_station,Dudhaura Khola at Gadimai,Basin From Siwalik Zone or Southern Block 2B,33.0,33005.0,27.154046,85.000865,121.0,,,,122.051,122.8,123.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-12,river_station,Kandra River at Pahalmanpur,Mohana,67.0,71006.0,28.698414,80.904985,143.0,,,,1.4390001297,4.5,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-48,river_station,KhimtiKhola at Rasnalu,Koshi,21.0,21002.0,27.576,86.2,,,,,2.4249997139,5.5,6.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-190,river_station,Khodku Khola at Jharuwarasi,Bagmati,28.0,25002.0,27.62023374,85.344716,1332.0,,,,1332.918,1333.9,1334.4,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-101,river_station,Seti at Jyamirebari,Narayani,46.0,40002.0,28.39341,83.977405,,,,,1.6266002655,5.0,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-159,river_station,Madi river at Benipatan,Narayani,43.0,38005.0,27.970405,84.266532,323.0,,,,0.52560043335,5.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-111,river_station,Intake at Kalaiya Taal (Nulsing Gad),Karnali,62.0,61001.0,28.8701,82.2929,1350.0,,,,2.69099998474,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-96,river_station,Mahakali at Darchula (Dattu),mahakali,72.0,75005.0,29.796,80.4215,678.0,,,,0.967000007629,5.8,6.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-187,river_station,Mahakali at Dodhara Chandani (4 Lane Bridge),Mahakali,75.0,72007.0,28.945463,80.103442,,,,,2.481,6.5,7.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-48,river_station,KhimtiKhola at Rasnalu,Koshi,21.0,21002.0,27.576,86.2,,,,,2.41699981689,5.5,6.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-190,river_station,Khodku Khola at Jharuwarasi,Bagmati,28.0,25002.0,27.62023374,85.344716,1332.0,,,,1332.918,1333.9,1334.4,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-159,river_station,Madi river at Benipatan,Narayani,43.0,38005.0,27.970405,84.266532,323.0,,,,0.516200065613,5.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-96,river_station,Mahakali at Darchula (Dattu),mahakali,72.0,75005.0,29.796,80.4215,678.0,,,,0.923999786377,5.8,6.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-187,river_station,Mahakali at Dodhara Chandani (4 Lane Bridge),Mahakali,75.0,72007.0,28.945463,80.103442,,,,,2.486,6.5,7.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-62,river_station,Tamakoshi at Gongar/Jagat,Koshi,22.0,22003.0,27.820186,86.226,,,,,7.47200012207,4.5,,,,,ABOVE WARNING LEVEL,hydrology.gov.np
+river-205,river_station,Ratu River at Lalghad,Ratu,18.0,18003.0,26.983797,85.910493,216.0,,,,216.924,218.0,218.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-128,river_station,Kali Gandaki at Purtighat,Narayani,51.0,44001.0,28.0452,83.56068,,,,,10.5009994507,16.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-119,river_station,Mohana River at Malakheti,Mohana,75.0,72005.0,28.830786,80.51858,,,,,1.517,3.0,3.6,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-243,river_station,Chahaka Khola at Sagarmatha HW,Balan-Khado,16.0,15016.0,26.783459,86.574356,150.0,,,,150.733,152.2,152.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-119,river_station,Mohana River at Malakheti,Mohana,75.0,72005.0,28.830786,80.51858,,,,,1.516,3.0,3.6,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-77,river_station,Sapta Koshi at Chatara (new),Koshi,6.0,6001.0,26.86666,87.15833,,,,,2.17199993134,6.0,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-94,river_station,Nakkhu at Bungmati,Bagmati,28.0,25004.0,27.650902,85.312493,,,,,0.001,2.3,3.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-117,river_station,Nagmati River at Sundarijal,Bagmati,27.0,27004.0,27.775278,85.438611,,,,,0.463600158691,5.0,5.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-25,river_station,Narayani at Devghat,Narayani,481.0,76005.0,27.71,84.43,,,,,3.23499965668,7.3,9.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-225,river_station,Naugra Gad,Mahakali,72.0,75009.0,29.694,80.613,,,,,0.42290019989,2.75,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-153,river_station,Humla Karnali at Jaur (Sarkegad),Karnali,59.0,66005.0,29.779998,81.948703,,,,,2.04500007629,5.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-185,river_station,Nikash Khola HS,Karnali,64.0,59003.0,28.544321,81.597442,614.0,,,,0.63840007782,3.3,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-2,river_station,Aurahikhola at Godana,Karnali,65.0,58008.0,28.4485859,81.280054,,,,,100006.28125,3.0,3.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-264,river_station,Pathariya River at Janakinagar,Mohana Basin,67.0,71009.0,28.582077,81.064201,177.0,,,,1.46819972992,4.5,5.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-186,river_station,Gandi Gad HS,Karnali,68.0,70004.0,29.1944,81.0271,,,,,2.31569957733,3.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-232,river_station,Salinadi Sankhu Telemetry,Bagmati,27.0,27009.0,27.74412,85.47802,,,,,0.753,2.0,3.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-79,river_station,Phalakhu Khola at Betrawati,Narayani,23.0,29005.0,27.974259,85.185829,630.0,,,,1.93330049515,2.6,3.1,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-25,river_station,Narayani at Devghat,Narayani,481.0,76005.0,27.71,84.43,,,,,3.23199939728,7.3,9.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-225,river_station,Naugra Gad,Mahakali,72.0,75009.0,29.694,80.613,,,,,0.418200492859,2.75,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-185,river_station,Nikash Khola HS,Karnali,64.0,59003.0,28.544321,81.597442,614.0,,,,0.638000011444,3.3,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-264,river_station,Pathariya River at Janakinagar,Mohana Basin,67.0,71009.0,28.582077,81.064201,177.0,,,,1.46490001678,4.5,5.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-232,river_station,Salinadi Sankhu Telemetry,Bagmati,27.0,27009.0,27.74412,85.47802,,,,,0.753,2.0,3.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-234,river_station,Babai at Matera-Tulsipur,Babai,52.0,56010.0,28.03487,82.30392,575.0,,,,0.805600166321,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-236,river_station,Driga Khola at Tinpatan Bridge,Kamala,20.0,20009.0,27.1636,86.0116,,,,,439.474,440.5,441.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-84,river_station,Jhimruk at Bagdula,West Rapti,53.0,52007.0,28.119845,82.882328,,,,,0.000999927520752,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-44,river_station,Duduwa River(364),West Rapti,66.0,57005.0,28.202405,81.697579,162.0,,,,0.125,5.5,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-213,river_station,Ninda khola at East West Highway,Mechi,4.0,4014.0,26.660345,88.107933,120.0,,,,123.848,125.0,122.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-44,river_station,Duduwa River(364),West Rapti,66.0,57005.0,28.202405,81.697579,162.0,,,,0.124000549316,5.5,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-75,river_station,Jagdulla River at Hurikot,Karnali,57.0,62003.0,29.118509,82.604892,2674.0,,,,0.197000026703,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-269,river_station,Radha river at EW High Way,,75.0,72001.0,28.933925,80.294645,226.0,,,,100008.507812,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-252,river_station,Rangsing Khola at Tinkunne,West Rapti,40.0,51006.0,27.8021273,82.7863605,250.0,,,,0.414000511169,3.7,4.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-163,river_station,Rara Daha at Sen,Karnali,58.0,65001.0,29.529,82.066,2986.0,,,,0.690599918365,2.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-144,river_station,Rawa Khola at Gaikhure,Koshi,12.0,13008.0,27.27194,86.67333,403.0,,,,0.734000205994,3.2,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-55,river_station,Ridi Khola at Satmure,Narayani,41.0,46002.0,27.951219,83.387685,,,,,1.89000034332,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-258,river_station,Rolwaling River at Beding,Koshi,22.0,22004.0,27.893089,86.384075,3799.0,,,,1.32120037079,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-163,river_station,Rara Daha at Sen,Karnali,58.0,65001.0,29.529,82.066,2986.0,,,,0.690099954605,2.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-247,river_station,Rara Daha at Nizar-outlet,Karnali,58.0,65001.0,29.538,82.064,3000.0,,,,0.543999910355,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-144,river_station,Rawa Khola at Gaikhure,Koshi,12.0,13008.0,27.27194,86.67333,403.0,,,,0.734000205994,3.2,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-55,river_station,Ridi Khola at Satmure,Narayani,41.0,46002.0,27.951219,83.387685,,,,,1.89200019836,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-215,river_station,Chishyang Khola at East West Highway,Keshaliya,5.0,5001.0,26.658855,87.488945,143.0,,,,146.53,145.7,146.5,,,,ABOVE DANGER LEVEL,hydrology.gov.np
 river-229,river_station,Chham Gad,Karnali,65.0,58099.0,28.5555,81.3956,,,,,2.12310028076,3.27,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-97,river_station,Bagmati River at Gaurighat,Bagmati,27.0,27006.0,27.713,85.3497,,,,,0.438000202179,2.1,2.7,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-4,river_station,Bagmati River at Khokana,Bagmati,28.0,25004.0,27.632222,85.293333,1255.0,,,,0.768,3.5,4.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-220,river_station,Khado River at Bishariya,Balan-Khado,16.0,15012.0,26.510811,86.782523,73.0,,,,74.134,75.2,75.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-224,river_station,Sunkosi River at Kamphughat,Koshi,14.0,14007.0,26.873,86.819,,,,,14.6778001785,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-4,river_station,Bagmati River at Khokana,Bagmati,28.0,25004.0,27.632222,85.293333,1255.0,,,,0.761,3.5,4.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-68,river_station,Ankhu Khola at Ankhu Bagar,Narayani,26.0,30013.0,28.000431,84.889347,,,,,3.46299982071,5.2,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-38,river_station,Tamakoshi at Singati,Koshi,22.0,22004.0,27.756831,86.193569,,,,,5.23299980164,945.0,946.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-97,river_station,Bagmati River at Gaurighat,Bagmati,27.0,27006.0,27.713,85.3497,,,,,0.44000005722,2.1,2.7,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-265,river_station,Jogbudha at Mayapuri,Mahakali,75.0,72007.0,28.927377,80.070136,1.0,,,,1.864,3.5,4.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-265,river_station,Jogbudha at Mayapuri,Mahakali,75.0,72007.0,28.927377,80.070136,1.0,,,,1.852,3.5,4.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-99,river_station,Kali Gandaki at Kalipul Beni,Narayani,51.0,44002.0,28.34696,83.568292,667.0,,,,100008.5625,5.0,,,,,ABOVE WARNING LEVEL,hydrology.gov.np
-river-122,river_station,Rolwaling River at Bedding,Koshi,22.0,22004.0,27.9,86.37,3724.0,,,,0.84,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-208,river_station,Budhi Khola at East West Highway,Keshaliya,6.0,6010.0,26.659565,87.28643,102.0,,,,104.76,104.0,105.0,,,,ABOVE WARNING LEVEL,hydrology.gov.np
 river-161,river_station,Deumai Khola at Aangdang,Kankai,3.0,3007.0,26.913684,87.767529,,,,,2.28970003128,3.2,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-57,river_station,Sano Bheri at Simlighat,Karnali,542.0,54005.0,28.65638889,82.34694444,,,,,1.08899974823,6.0,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-90,river_station,Bagmati River at Rai Gaon,Bagmati,31.0,31001.0,27.1981894,85.4927953,69.0,,,,2.492,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-122,river_station,Rolwaling River at Bedding,Koshi,22.0,22004.0,27.9,86.37,3724.0,,,,0.84,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-57,river_station,Sano Bheri at Simlighat,Karnali,542.0,54005.0,28.65638889,82.34694444,,,,,1.09799957275,6.0,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-61,river_station,Tamakoshi at Busti,Koshi,22.0,22002.0,27.6361,86.0846,772.0,,,,0.509000778198,5.5,6.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-106,river_station,Narayani River at Narayanghat Bridge,Narayani,35.0,35001.0,27.69971,84.41894,,,,,7.62700033188,11.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-81,river_station,PuwaKhola at Sajbate,Kankai,3.0,3004.0,26.912816,87.909616,,,,,5.35699987411,3.5,,,,,ABOVE WARNING LEVEL,hydrology.gov.np
+river-88,river_station,Arun River at Simle,Koshi,7.0,7004.0,26.9233,87.1552,137.0,,,,1.9531993866,10.0,11.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-169,river_station,Arun River at Kimathanka,Koshi,10.0,9001.0,27.78,87.45,,,,,3.533,4.8,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-138,river_station,West Rapti at Kusum Rainfall,West Rapti,66.0,57008.0,28.0075,82.093889,199.0,,,,2.58149957657,5.0,5.4,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-88,river_station,Arun River at Simle,Koshi,7.0,7004.0,26.9233,87.1552,137.0,,,,1.94639968872,10.0,11.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-176,river_station,Indrawati at Yangri,Koshi,24.0,23010.0,27.972477,85.634731,,,,,2.00489997864,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-59,river_station,Seti at Gha Chowk,Narayani,46.0,40002.0,28.301,83.94299,1064.0,,,,0.381000518799,4.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-33,river_station,Tamor River at Taplejung,Koshi,1.0,1004.0,27.37861,87.63388,683.0,,,,1.10999965668,5.5,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-281,river_station,Trishuli at Galchi,Narayani,26.0,30004.0,27.802328,85.00305,378.0,,,,358.738891602,367.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-176,river_station,Indrawati at Yangri,Koshi,24.0,23010.0,27.972477,85.634731,,,,,2.00489997864,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-59,river_station,Seti at Gha Chowk,Narayani,46.0,40002.0,28.301,83.94299,1064.0,,,,0.381000518799,4.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-228,river_station,Triyuga Khola at Gaighat,Koshi,14.0,14007.0,26.78396,86.693926,86.0,,,,147.129,149.3,149.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-245,river_station,Gagan/ Churia Bridge EW HW,Kamala,15.0,16006.0,26.784702,86.352242,134.0,,,,133.546,135.5,136.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-37,river_station,Arun at Turkeghat,Koshi,10.0,9005.0,27.311975,87.1892,,,,,1.68350028992,6.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-37,river_station,Arun at Turkeghat,Koshi,10.0,9005.0,27.311975,87.1892,,,,,1.68179988861,6.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-93,river_station,Modi Khola at Annapurna,Narayani,46.0,40001.0,28.508327,83.905059,,,,,0.236999988556,4.7,5.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-1,river_station,Andhi Khola at Borlang pool,Narayani,42.0,39010.0,28.07284,83.811417,227.0,,,,2.39610004425,3.4,3.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-39,river_station,Arun River at Uwa Gau,Koshi,10.0,9007.0,27.601389,87.346389,1000.0,,,,2.08099937439,7.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-39,river_station,Arun River at Uwa Gau,Koshi,10.0,9007.0,27.601389,87.346389,1000.0,,,,2.07699966431,7.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-69,river_station,Bagmati River at Padheradovan,Bagmati,19.0,19001.0,27.1,85.466667,,,,,16.8899993896,6.0,6.8,,,,ABOVE DANGER LEVEL,hydrology.gov.np
-river-121,river_station,Babai at Bhada Bridge,Babai,65.0,58005.0,28.188822,81.36565,157.0,,,,2.90299940109,7.0,8.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-271,river_station,Bagmati at Samanpur,Bagmati,32.0,32006.0,26.977,85.393,,,,,84.63,89.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-276,river_station,Banganga at Pawara,Banganga,40.0,51006.0,27.7628497,83.201588,,,,,1.106,3.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-277,river_station,Bel Nadi at Buddhabhumi,Banganga,38.0,50003.0,27.6082829,82.9593431,,,,,0.89,4.8,5.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-121,river_station,Babai at Bhada Bridge,Babai,65.0,58005.0,28.188822,81.36565,157.0,,,,2.90499973297,7.0,8.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-271,river_station,Bagmati at Samanpur,Bagmati,32.0,32006.0,26.977,85.393,,,,,84.632,89.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-43,river_station,Bishnumati Khola at Gongabu Buspark,Bagmati,27.0,27006.0,27.735277,85.30722,,,,,6.18650007248,2.0,2.6,,,,ABOVE DANGER LEVEL,hydrology.gov.np
-river-183,river_station,Bandi Gad HS,Karnali,70.0,67009.0,29.2956,81.4019,,,,,1.24756479263,2.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-170,river_station,Bhote Koshi at Kodari,Koshi,24.0,23003.0,27.94,85.946,,,,,20.348,4.0,,,,,ABOVE WARNING LEVEL,hydrology.gov.np
+river-276,river_station,Banganga at Pawara,Banganga,40.0,51006.0,27.7628497,83.201588,,,,,1.102,3.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-277,river_station,Bel Nadi at Buddhabhumi,Banganga,38.0,50003.0,27.6082829,82.9593431,,,,,0.894,4.8,5.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-45,river_station,Chepe Khola at Garambesi,Narayani,45.0,37007.0,28.0628,84.487,461.0,,,,1.44899988174,3.2,3.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-279,river_station,Banganga at Bargadhaghat,Banganga,38.0,50006.0,27.5458019,82.9882974,115.0,,,,1.738,5.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-115,river_station,Chingar River at Simlekhet(274),Karnali,64.0,59007.0,28.568,81.768,679.0,,,,1.25040006638,2.8,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-183,river_station,Bandi Gad HS,Karnali,70.0,67009.0,29.2956,81.4019,,,,,1.24756479263,2.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-115,river_station,Chingar River at Simlekhet(274),Karnali,64.0,59007.0,28.568,81.768,679.0,,,,1.2501001358,2.8,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-78,river_station,Daaram Khola at Wamitaksar,Narayani,41.0,46009.0,28.18981,83.279398,700.0,,,,0.994000434875,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-262,river_station,Humla Karnali at Simikot,Karnali,59.0,66006.0,29.943636,81.848762,2084.0,,,,1.6421995163,4.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-170,river_station,Bhote Koshi at Kodari,Koshi,24.0,23003.0,27.94,85.946,,,,,20.348,4.0,,,,,ABOVE WARNING LEVEL,hydrology.gov.np
+river-279,river_station,Banganga at Bargadhaghat,Banganga,38.0,50006.0,27.5458019,82.9882974,115.0,,,,1.738,5.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-262,river_station,Humla Karnali at Simikot,Karnali,59.0,66006.0,29.943636,81.848762,2084.0,,,,1.6610994339,4.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-3,river_station,Babai at Chepang,Babai,65.0,58002.0,28.3565601,81.7135456,308.0,,,,2.05800056458,5.5,6.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-248,river_station,Chadaha Khola at Belghari,Kamala,20.0,20009.0,27.138,86.024,,,,,395.097,398.5,399.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-3,river_station,Babai at Chepang,Babai,65.0,58002.0,28.3565601,81.7135456,308.0,,,,2.0640001297,5.5,6.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-95,river_station,Chamelia at Karkale Gaun,Mahakali,73.0,74002.0,29.668,80.56,685.0,,,,1.96000003815,4.8,5.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-112,river_station,Daraudi Khola at Naya Sangu,Narayani,44.0,36007.0,28.042071,84.629066,,,,,1.34200000763,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-95,river_station,Chamelia at Karkale Gaun,Mahakali,73.0,74002.0,29.668,80.56,685.0,,,,1.96899986267,4.8,5.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-112,river_station,Daraudi Khola at Naya Sangu,Narayani,44.0,36007.0,28.042071,84.629066,,,,,1.34300041199,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-188,river_station,Dhobi Khola at Chabahil,Bagmati,27.0,27006.0,27.721801,85.344395,1299.0,,,,1299.272,1301.0,1301.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-253,river_station,Chandre Gad,,73.0,74010.0,29.5134824,80.5782862,,,,,1.08650016785,3.2,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-259,river_station,Langtang River at Ghodatalbela,,23.0,29001.0,28.199275,85.45808,3022.0,,,,1.93120002747,3.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-145,river_station,Badigad at Rudrabeni,Narayani,41.0,46011.0,27.972,83.4669,511.0,,,,0.860000014305,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-189,river_station,Dhobi Khola at Kapan,Bagmati,27.0,27001.0,27.74356779,85.351314,1316.0,,,,1316.452,1317.8,1318.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-189,river_station,Dhobi Khola at Kapan,Bagmati,27.0,27001.0,27.74356779,85.351314,1316.0,,,,1316.453,1317.8,1318.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-239,river_station,Dhungad River (258),Karnali,73.0,74009.0,29.382413,80.769669,700.0,,,,1.58861780167,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-235,river_station,Doda (Machheli) River at East West Highway,Mahakali,75.0,72005.0,28.852886,80.433658,162.0,,,,1.982,3.4,3.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-98,river_station,Dordi Khola at Sherabeshi( Ambote bazar),Narayani,45.0,37002.0,28.20302,84.45229,671.0,,,,1.16339969635,4.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-148,river_station,Dumre Khola at Kalimati,Tinau,39.0,47009.0,27.796588,83.533467,,,,,1.13500022888,4.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-70,river_station,East Rapti at Rajaiya,Narayani,31.0,31004.0,27.44,84.97,,,,,0.708999633789,3.3,3.7,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-103,river_station,Likhu Khola at Sangutar,Koshi,21.0,21006.0,27.350586,86.218347,518.0,,,,9.46199989319,4.5,5.5,,,,ABOVE DANGER LEVEL,hydrology.gov.np
 river-89,river_station,Dudh Koshi at Rabuwabazar,Koshi,12.0,13008.0,27.26,86.65,460.0,,,,2.68700027466,6.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-98,river_station,Dordi Khola at Sherabeshi( Ambote bazar),Narayani,45.0,37002.0,28.20302,84.45229,671.0,,,,1.16529989243,4.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-148,river_station,Dumre Khola at Kalimati,Tinau,39.0,47009.0,27.796588,83.533467,,,,,1.13739967346,4.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-70,river_station,East Rapti at Rajaiya,Narayani,31.0,31004.0,27.44,84.97,,,,,0.708999633789,3.3,3.7,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-5,river_station,Bagmati River at Sundarijal,Bagmati,27.0,27004.0,27.774022,85.425821,,,,,0.704999923706,2.3,2.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-268,river_station,Garuda HS,,32.0,32007.0,26.945607,85.309674,,,,,1.6890001297,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-40,river_station,Bagmati River at Sundarijal Bridge,Bagmati,27.0,27004.0,27.755222,85.421528,,,,,0.565999746323,2.5,3.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-180,river_station,Ghuruwa River at Kharetti,Mohana,67.0,71010.0,28.61,80.749,152.0,,,,0.331,3.6,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-196,river_station,Godawari Khola at Thaiba,Bagmati,28.0,25002.0,27.623968,85.353719,1345.0,,,,1343.93,1345.8,1346.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-280,river_station,Ghap HS,,44.0,36004.0,28.53,84.828,2089.0,,,,1.55919933319,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-5,river_station,Bagmati River at Sundarijal,Bagmati,27.0,27004.0,27.774022,85.425821,,,,,0.704999923706,2.3,2.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-268,river_station,Garuda HS,,32.0,32007.0,26.945607,85.309674,,,,,1.68869972229,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-280,river_station,Ghap HS,,44.0,36004.0,28.53,84.828,2089.0,,,,1.54860019684,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-180,river_station,Ghuruwa River at Kharetti,Mohana,67.0,71010.0,28.61,80.749,152.0,,,,0.346,3.6,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-196,river_station,Godawari Khola at Thaiba,Bagmati,28.0,25002.0,27.623968,85.353719,1345.0,,,,1343.934,1345.8,1346.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-278,river_station,Gudung at EW Highway,Banganga,38.0,50003.0,27.658067,82.9957647,,,,,1.573,5.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-197,river_station,Hanumante Khola at Jagati,Bagmati,29.0,26001.0,27.668698,85.431669,1307.0,,,,1307.475,1309.3,1309.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-198,river_station,Hanumante Khola at Kausaltar,Bagmati,29.0,26003.0,27.672794,85.365522,1289.0,,,,1289.183,1292.3,1292.7,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-71,river_station,Hinwa Khola at Pipletar,Koshi,10.0,9008.0,27.295,87.21499,328.0,,,,1.71440029144,4.6,4.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-198,river_station,Hanumante Khola at Kausaltar,Bagmati,29.0,26003.0,27.672794,85.365522,1289.0,,,,1289.184,1292.3,1292.7,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-71,river_station,Hinwa Khola at Pipletar,Koshi,10.0,9008.0,27.295,87.21499,328.0,,,,1.7109003067,4.6,4.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-152,river_station,Humla Karnali at Bihichhada,Karnali,59.0,66001.0,29.654137,81.883093,,,,,1.72599983215,4.6,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-240,river_station,Koili Nadi at Bangai,Banganga,38.0,50001.0,27.68,83.12,,,,,4.022,6.0,5.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-227,river_station,Jhinjhari River,West Rapti,66.0,57008.0,28.159,81.775,159.0,,,,1.97139978409,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-227,river_station,Jhinjhari River,West Rapti,66.0,57008.0,28.159,81.775,159.0,,,,1.97149991989,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-80,river_station,Kabeli Khola at Taplejung,Koshi,1.0,1009.0,27.2863,87.7233,545.0,,,,1.99900054932,6.5,7.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-192,river_station,Kakrighat River,Mahakali,74.0,73001.0,29.344,80.413,650.0,,,,1.585,5.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-193,river_station,Kalanga Gad,Karnali,71.0,68007.0,29.47,80.898,906.0,,,,1.536,3.3,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-192,river_station,Kakrighat River,Mahakali,74.0,73001.0,29.344,80.413,650.0,,,,1.593,5.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-47,river_station,Kali Gandaki at Tatopani (Ratopani),Narayani,49.0,43001.0,28.484,83.64699,,,,,5.25699996948,5.0,,,,,ABOVE WARNING LEVEL,hydrology.gov.np
-river-8,river_station,Kali Gandaki at Jomsom,Narayani,48.0,42003.0,28.7683583,83.7064396,,,,,2.1280002594,4.5,5.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-193,river_station,Kalanga Gad,Karnali,71.0,68007.0,29.47,80.898,906.0,,,,1.536,3.3,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-8,river_station,Kali Gandaki at Jomsom,Narayani,48.0,42003.0,28.7683583,83.7064396,,,,,2.11899995804,4.5,5.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-203,river_station,Lal Bakiya Khola at Nijghad,Lalbakaiya,33.0,33010.0,27.18042,85.170949,148.0,,,,150.085,151.0,152.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-254,river_station,Langur Khola,Karnali,71.0,68012.0,29.5,81.129,1158.0,,,,0.163529396057,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-254,river_station,Langur Khola,Karnali,71.0,68012.0,29.5,81.129,1158.0,,,,0.164370536804,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-9,river_station,Kaligandaki at Kumalgaon,Narayani,42.0,39005.0,27.883889,83.8,,,,,3.35599994659,7.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-76,river_station,Kali Gandaki at Kota Gaon,Narayani,43.0,38006.0,27.75,84.35,,,,,9.30300045013,10.1,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-237,river_station,Dudhkoshi at Jayaramghat Bridge,Koshi,13.0,12005.0,27.176729,86.473535,354.0,,,,2.7732000351,7.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-143,river_station,Tsho Rolpa Lake at Outlet,Koshi,22.0,22004.0,27.86915,86.462423,4460.0,,,,0.457,3.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-143,river_station,Tsho Rolpa Lake at Outlet,Koshi,22.0,22004.0,27.86915,86.462423,4460.0,,,,0.468,3.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-140,river_station,Balefi at Jalbire,Koshi,24.0,23004.0,27.8047,85.766,725.0,,,,3.55599975586,5.8,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-195,river_station,Balkhu Khola at Balambu,Bagmati,27.0,27002.0,27.692285,85.25073,1340.0,,,,1340.546,1342.5,1343.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-219,river_station,Balan Khola Bridge,Balan-Khado,16.0,15016.0,26.701193,86.511086,103.0,,,,102.695,105.0,106.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-195,river_station,Balkhu Khola at Balambu,Bagmati,27.0,27002.0,27.692285,85.25073,1340.0,,,,1340.545,1342.5,1343.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-82,river_station,Solu Khola at Salme,Koshi,11.0,11007.0,27.444704,86.572648,1692.0,,,,1.07299995422,3.8,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-42,river_station,Barun River at Syaksila,Koshi,10.0,9001.0,27.693564,87.363245,,,,,1.11139965057,4.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-64,river_station,Tamor River at Mulghat,Koshi,7.0,7003.0,26.9299,87.3173,203.0,,,,3.5269985199,6.5,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-206,river_station,Baruwa Bridge at Gaighat,Koshi,14.0,14007.0,26.815065,86.705307,187.0,,,,188.583,190.5,191.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-11,river_station,Kankai River at Mainachuli,Kankai,3.0,3005.0,26.709853,87.88055,161.0,,,,2.31029987335,3.8,4.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-250,river_station,Karai Khola at Gumantar,Karnali,64.0,59003.0,28.5739207,81.6671437,550.0,,,,0.545800209045,4.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-249,river_station,Bauligad River,Mahakali,71.0,68005.0,29.557,81.1964,1311.0,,,,0.474800109863,2.6,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-42,river_station,Barun River at Syaksila,Koshi,10.0,9001.0,27.693564,87.363245,,,,,1.11139965057,4.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-206,river_station,Baruwa Bridge at Gaighat,Koshi,14.0,14007.0,26.815065,86.705307,187.0,,,,188.569,190.5,191.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-11,river_station,Kankai River at Mainachuli,Kankai,3.0,3005.0,26.709853,87.88055,161.0,,,,2.30420017242,3.8,4.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-250,river_station,Karai Khola at Gumantar,Karnali,64.0,59003.0,28.5739207,81.6671437,550.0,,,,0.546199798584,4.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-123,river_station,Bheri at Samaijighat,Karnali,64.0,59002.0,28.5167,81.6667,,,,,4.71499919891,7.0,8.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-87,river_station,Karnali at Asaraghat,Karnali,69.0,69010.0,28.9528,81.4417,629.0,,,,2.84500026703,7.9,8.9,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-191,river_station,Karnali at Benighat,Karnali,64.0,59004.0,28.96,81.12,320.0,,,,100013.726562,9.0,10.0,,,,ABOVE DANGER LEVEL,hydrology.gov.np
-river-104,river_station,Karnali at Chisapani,Karnali,67.0,71012.0,28.65305556,81.28694444,,,,,3.66600036621,10.0,10.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-249,river_station,Bauligad River,Mahakali,71.0,68005.0,29.557,81.1964,1311.0,,,,0.469599723816,2.6,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-210,river_station,Keshaliya Khola at East West Highway,Keshaliya,5.0,5015.0,26.65885,87.317154,106.0,,,,107.0,107.4,108.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-87,river_station,Karnali at Asaraghat,Karnali,69.0,69010.0,28.9528,81.4417,629.0,,,,2.84300041199,7.9,8.9,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-104,river_station,Karnali at Chisapani,Karnali,67.0,71012.0,28.65305556,81.28694444,,,,,3.67000007629,10.0,10.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-223,river_station,Khatyad Khola,Karnali,58.0,65002.0,29.525219,81.797362,,,,,0.862199783325,2.2,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-13,river_station,Karnali at Chisapani Bridge,Karnali,67.0,71011.0,28.64118,81.28334,,,,,4.5110001564,9.8,10.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-177,river_station,Kateni River at Ratanpur,Karnali,67.0,71010.0,28.558,80.816,154.0,,,,2.12,6.0,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-173,river_station,Kharpu Khola HS,Karnali,59.0,66003.0,29.9433,81.8569,,,,,1.87840032578,4.2,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-210,river_station,Keshaliya Khola at East West Highway,Keshaliya,5.0,5015.0,26.65885,87.317154,106.0,,,,107.0,107.4,108.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-223,river_station,Khatyad Khola,Karnali,58.0,65002.0,29.525219,81.797362,,,,,0.862199783325,2.2,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-91,river_station,Bhote Koshi at Bahrabise,Koshi,24.0,23002.0,27.786773,85.899324,,,,,0.519000053406,3.1,3.6,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-74,river_station,Bhote Koshi at Shyaprubesi,Narayani,23.0,29001.0,28.17065,85.342554,1440.0,,,,3.80440044403,5.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-171,river_station,Bhotekoshi at Rasuwagadi,Narayani,23.0,29001.0,28.271297,85.377649,,,,,1.62,6.0,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-91,river_station,Bhote Koshi at Bahrabise,Koshi,24.0,23002.0,27.786773,85.899324,,,,,0.523000717163,3.1,3.6,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-246,river_station,Lal Bakiya Khola at Jureli Bazar,Lalbakaiya,31.0,31002.0,27.336303,85.194048,82.0,,,,272.17,273.2,273.6,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-274,river_station,Manusmara(Soti) River at Barathahawa,Bagmati,19.0,19003.0,26.989,85.467,-1.0,,,,91.334,94.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-49,river_station,Langtang Khola at Shyaprubesi,Narayani,23.0,29001.0,28.16222222,85.34611111,1484.0,,,,2.80900001526,3.75,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-246,river_station,Lal Bakiya Khola at Jureli Bazar,Lalbakaiya,31.0,31002.0,27.336303,85.194048,82.0,,,,272.17,273.2,273.6,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-274,river_station,Manusmara(Soti) River at Barathahawa,Bagmati,19.0,19003.0,26.989,85.467,-1.0,,,,91.343,94.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-133,river_station,Mugu Karnali at Dhain,Karnali,58.0,65004.0,29.614088,81.871769,,,,,7.14900016785,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-100,river_station,Budhi Gandaki at Aarughat,Narayani,44.0,36001.0,28.046,84.816,,,,,8.43140029907,4.5,5.0,,,,ABOVE DANGER LEVEL,hydrology.gov.np
-river-207,river_station,Biring River at East West Highway,Mechi,4.0,4013.0,26.64039,87.934586,112.0,,,,112.15,113.8,114.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-233,river_station,Budhi Khola at Geruwa Intake,Karnali,65.0,58004.0,28.5883,81.24846,196.0,,,,1.70389986038,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-166,river_station,Budhiganga River at Kakarsant,Karnali,69.0,69009.0,29.179,81.215,494.0,,,,1.95399951935,4.3,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-100,river_station,Budhi Gandaki at Aarughat,Narayani,44.0,36001.0,28.046,84.816,,,,,8.43140029907,4.5,5.0,,,,ABOVE DANGER LEVEL,hydrology.gov.np
+river-207,river_station,Biring River at East West Highway,Mechi,4.0,4013.0,26.64039,87.934586,112.0,,,,112.145,113.8,114.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-209,river_station,Budhikhola at Duhabi,Keshaliya,6.0,6006.0,26.598001,87.287292,81.0,,,,81.56,84.5,85.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-244,river_station,"Chadaha Khola at Sisau Bazar, Tinpatan",Kamala,20.0,20009.0,27.12,86.0802,,,,,396.828,398.0,398.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-86,river_station,Budiganga at Chitreghat,Karnali,69.0,69005.0,29.15,81.208,227.0,,,,6.40900039673,6.0,7.0,,,,ABOVE WARNING LEVEL,hydrology.gov.np
+river-166,river_station,Budhiganga River at Kakarsant,Karnali,69.0,69009.0,29.179,81.215,494.0,,,,1.95799922943,4.3,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-200,river_station,Chandi Khola at Chapur,Bagmati,32.0,32003.0,27.113396,85.371086,120.0,,,,121.3,122.0,123.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-267,river_station,Likhu Khola at Pattawari,Narayani,25.0,28006.0,27.895767,85.232256,555.0,,,,0.0428996086121,4.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-174,river_station,Chaudhar River at Daiji,Mahakali,75.0,72001.0,28.951,80.254,198.0,,,,0.807,3.2,3.7,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-200,river_station,Chandi Khola at Chapur,Bagmati,32.0,32003.0,27.113396,85.371086,120.0,,,,121.301,122.0,123.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-211,river_station,Lohandra Khola at East West Highway,Keshaliya,5.0,5001.0,26.661169,87.408989,123.0,,,,125.876,125.3,125.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-212,river_station,Lohandra Khola at Shisbeni,Keshaliya,5.0,5004.0,26.467707,87.359287,,,,,1.15218925476,4.5,5.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-73,river_station,Lohare Khola at Dailekh,Karnali,63.0,60009.0,28.815197,81.738498,701.0,,,,0.373000144958,3.6,4.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-16,river_station,Lothar Khola at Lothar,Narayani,31.0,31008.0,27.5877,84.7361,207.0,,,,1.2610001564,6.5,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-51,river_station,Lungri River at Khungri (327),West Rapti,54.0,53008.0,28.214136,82.695314,695.0,,,,2.51000022888,4.0,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-17,river_station,Madi River at Sisaghat,Narayani,45.0,37005.0,28.093,84.228,,,,,1.6779999733,3.6,4.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-211,river_station,Lohandra Khola at East West Highway,Keshaliya,5.0,5001.0,26.661169,87.408989,123.0,,,,125.888,125.3,125.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-130,river_station,Lohare Khola at Tallo Dungeshwor,Karnali,63.0,60005.0,28.784518,81.584198,,,,,9.52,4.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-241,river_station,Jamadi Gad,Mahakali,73.0,74003.0,29.64,80.5121,580.0,,,,1.39773225784,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-7,river_station,Jyagdi Khola at Dangsing,Narayani,42.0,39005.0,27.947452,83.874715,315.0,,,,1.33599996567,3.6,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-230,river_station,Kailash River,Karnali,69.0,69005.0,29.162,81.309,751.0,,,,1.68800020218,3.3,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-212,river_station,Lohandra Khola at Shisbeni,Keshaliya,5.0,5004.0,26.467707,87.359287,,,,,1.15279340744,4.5,5.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-73,river_station,Lohare Khola at Dailekh,Karnali,63.0,60009.0,28.815197,81.738498,701.0,,,,0.375,3.6,4.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-16,river_station,Lothar Khola at Lothar,Narayani,31.0,31008.0,27.5877,84.7361,207.0,,,,1.257999897,6.5,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-51,river_station,Lungri River at Khungri (327),West Rapti,54.0,53008.0,28.214136,82.695314,695.0,,,,2.50900030136,4.0,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-17,river_station,Madi River at Sisaghat,Narayani,45.0,37005.0,28.093,84.228,,,,,1.67300033569,3.6,4.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-241,river_station,Jamadi Gad,Mahakali,73.0,74003.0,29.64,80.5121,580.0,,,,1.39242839813,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-7,river_station,Jyagdi Khola at Dangsing,Narayani,42.0,39005.0,27.947452,83.874715,315.0,,,,1.33699989319,3.6,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-230,river_station,Kailash River,Karnali,69.0,69005.0,29.162,81.309,751.0,,,,1.6890001297,3.3,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-116,river_station,Manahari Khola at Manahari,Narayani,31.0,31009.0,27.548673,84.827716,305.0,,,,0.717999458313,4.3,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-19,river_station,Mankhola at Belgaun,Karnali,65.0,58002.0,28.220681,81.574758,166.0,,,,1.23099994659,5.0,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-21,river_station,Manohara Khola at Balkumari,Bagmati,27.0,27006.0,27.6775,85.3358,,,,,1.373,4.4,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-20,river_station,Mardi Khola at Lahachowk,Narayani,46.0,40002.0,28.301,83.918,1070.0,,,,1.9279999733,3.4,4.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-24,river_station,Myagdi at Mangalghat,Narayani,49.0,43002.0,28.341253,83.561792,,,,,0.697000026703,3.6,4.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-172,river_station,Mari at Nayagaun HS,West Rapti,53.0,52005.0,28.076667,82.798889,,,,,4.59040021896,4.5,4.8,,,,ABOVE WARNING LEVEL,hydrology.gov.np
+river-19,river_station,Mankhola at Belgaun,Karnali,65.0,58002.0,28.220681,81.574758,166.0,,,,1.23099994659,5.0,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-21,river_station,Manohara Khola at Balkumari,Bagmati,27.0,27006.0,27.6775,85.3358,,,,,1.371,4.4,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-20,river_station,Mardi Khola at Lahachowk,Narayani,46.0,40002.0,28.301,83.918,1070.0,,,,1.9279999733,3.4,4.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-24,river_station,Myagdi at Mangalghat,Narayani,49.0,43002.0,28.341253,83.561792,,,,,0.697999954224,3.6,4.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-23,river_station,Mewa Khola at Taplejung,Koshi,1.0,1003.0,27.3775,87.62666,689.0,,,,1.09399986267,5.0,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-50,river_station,Khudi Khola at Khudibazar,Narayani,45.0,37006.0,28.28022,84.35831,802.0,,,,0.534999847412,4.0,3.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-15,river_station,Khutia Khola at Mudibhar,Mohana,67.0,71003.0,28.876454,80.673521,,,,,1.70499992371,4.0,4.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-15,river_station,Khutia Khola at Mudibhar,Mohana,67.0,71003.0,28.876454,80.673521,,,,,1.70609951019,4.0,4.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-255,river_station,Nalgad at Raulakhet,Bheri,62.0,61001.0,28.961434,82.246942,1638.0,,,,0.292900085449,2.0,2.6,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-222,river_station,Ratu River at BP Highway,Ratu,18.0,18003.0,27.07,85.938,,,,,268.076,269.0,269.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-22,river_station,Marin Khola at Kusuntar,Bagmati,20.0,20005.0,27.2695335,85.8733013,399.0,,,,1.19799995422,5.1,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-263,river_station,Marsyangdi River at Dharapani,Narayani,47.0,41003.0,28.516186,84.358769,1844.0,,,,1.31570053101,4.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-149,river_station,Marsyangdi at Bhakundabesi,Narayani,45.0,37001.0,28.2031524,84.4014369,646.0,,,,2.96010065079,5.7,7.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-52,river_station,Marsyangdi at Bimalnagar,Narayani,43.0,38002.0,27.953594,84.424148,,,,,5.72099876404,10.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-270,river_station,Roshi Khola at Kavre,Koshi,,,,,852.0,,,,0.600699901581,3.0,4.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-56,river_station,Roshi Khola at Panauti,Koshi,30.0,24010.0,27.575,85.499,,,,,4.29,4.6,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-178,river_station,Rupali Gad at Rupal,Mahakali,74.0,73004.0,29.324,80.394,1267.0,,,,1.829,4.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-107,river_station,Sabhaya Khola at Tumlingtar,Koshi,10.0,9005.0,27.3024,87.2072,316.0,,,,1.00100040436,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-260,river_station,Sailigad River(259.1),,68.0,70001.0,29.359068,80.839582,770.0,,,,0.471982002258,2.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-22,river_station,Marin Khola at Kusuntar,Bagmati,20.0,20005.0,27.2695335,85.8733013,399.0,,,,1.19999980927,5.1,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-263,river_station,Marsyangdi River at Dharapani,Narayani,47.0,41003.0,28.516186,84.358769,1844.0,,,,1.3313999176,4.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-149,river_station,Marsyangdi at Bhakundabesi,Narayani,45.0,37001.0,28.2031524,84.4014369,646.0,,,,2.93860054016,5.7,7.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-52,river_station,Marsyangdi at Bimalnagar,Narayani,43.0,38002.0,27.953594,84.424148,,,,,5.71999931335,10.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-141,river_station,Melamchi at Nakote,Koshi,24.0,23005.0,28.010844,85.535356,,,,,3.52139949799,6.0,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-92,river_station,Seti Gandaki at Damauli,Narayani,43.0,38005.0,27.964496,84.263371,305.0,,,,1.798,5.3,6.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-58,river_station,Saptakoshi at Chatara (old),Koshi,6.0,6001.0,26.855192,87.152283,,,,,0.680000305176,6.0,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-214,river_station,Sardu Khola at Madan Bhandari Highway,Keshaliya,6.0,6001.0,26.729242,87.19529,101.0,,,,101.259,105.0,105.6,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-270,river_station,Roshi Khola at Kavre,Koshi,,,,,852.0,,,,0.607100009918,3.0,4.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-56,river_station,Roshi Khola at Panauti,Koshi,30.0,24010.0,27.575,85.499,,,,,4.289,4.6,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-178,river_station,Rupali Gad at Rupal,Mahakali,74.0,73004.0,29.324,80.394,1267.0,,,,1.829,4.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-107,river_station,Sabhaya Khola at Tumlingtar,Koshi,10.0,9005.0,27.3024,87.2072,316.0,,,,1.0,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-260,river_station,Sailigad River(259.1),,68.0,70001.0,29.359068,80.839582,770.0,,,,0.473630905151,2.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-92,river_station,Seti Gandaki at Damauli,Narayani,43.0,38005.0,27.964496,84.263371,305.0,,,,1.797,5.3,6.3,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-32,river_station,Sunkoshi River at Dolalghat,Koshi,30.0,24003.0,27.641,85.71,633.0,,,,0.987999916077,3.8,5.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-31,river_station,Sunkoshi River at Hampachuwar,Koshi,9.0,10004.0,26.9283,87.1425,155.0,,,,2.64480018616,10.6,11.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-60,river_station,Sunkoshi at Khurkot,Koshi,20.0,20003.0,27.337966,85.993744,477.0,,,,1.64159965515,7.5,8.6,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-65,river_station,Tadi Khola at Rautar,Narayani,25.0,28011.0,27.918694,85.311554,,,,,0.0643997192383,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-58,river_station,Saptakoshi at Chatara (old),Koshi,6.0,6001.0,26.855192,87.152283,,,,,0.680000305176,6.0,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-194,river_station,Sirsagad River,Mahakali,74.0,73007.0,29.169,80.329,598.0,,,,0.45,2.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-63,river_station,Tamor River at Majhitar,Koshi,2.0,2003.0,27.1586,87.7116,436.0,,,,4.72990036011,8.3,9.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-214,river_station,Sardu Khola at Madan Bhandari Highway,Keshaliya,6.0,6001.0,26.729242,87.19529,101.0,,,,101.257,105.0,105.6,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-31,river_station,Sunkoshi River at Hampachuwar,Koshi,9.0,10004.0,26.9283,87.1425,155.0,,,,2.64700031281,10.6,11.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-60,river_station,Sunkoshi at Khurkot,Koshi,20.0,20003.0,27.337966,85.993744,477.0,,,,1.64039993286,7.5,8.6,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-65,river_station,Tadi Khola at Rautar,Narayani,25.0,28011.0,27.918694,85.311554,,,,,0.0625,3.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-63,river_station,Tamor River at Majhitar,Koshi,2.0,2003.0,27.1586,87.7116,436.0,,,,4.7267999649,8.3,9.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-164,river_station,Saru Gad at Jajarkot,Karnali,64.0,59009.0,28.640678,82.030897,,,,,1.68699979782,4.1,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-108,river_station,Sarada Khola at Daredhunga,Babai,55.0,55006.0,28.294,82.028,667.0,,,,1.22799968719,4.5,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-181,river_station,Sihali River,Mahakali,75.0,72009.0,28.913,80.323,127.0,,,,0.425,3.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-181,river_station,Sihali River,Mahakali,75.0,72009.0,28.913,80.323,127.0,,,,0.419,3.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-83,river_station,Surnaya Gad at Gajur Gaon,Mahakali,73.0,74006.0,29.4877756,80.5667782,1275.0,,,,1.14799976349,4.5,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-28,river_station,Seti Khola at SetiBeni,Narayani,51.0,44001.0,28.0108296,83.6082701,554.0,,,,1.51910018921,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-216,river_station,Seuti Khola at Bihibare Bazar,Keshaliya,6.0,6012.0,26.704172,87.211555,105.0,,,,105.597,107.3,108.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-118,river_station,Seti River at Gopaghat,Karnali,68.0,70009.0,29.29813,80.81931,750.0,,,,9.66149997711,5.5,6.3,,,,ABOVE DANGER LEVEL,hydrology.gov.np
+river-28,river_station,Seti Khola at SetiBeni,Narayani,51.0,44001.0,28.0108296,83.6082701,554.0,,,,1.5093998909,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-242,river_station,Taru Gad,Karnali,71.0,68003.0,29.49002,81.05162,1027.0,,,,1.55049991608,2.75,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-273,river_station,HS at Babai East-West Highway (Bardiya National Park),Babai Basin,65.0,58099.0,28.425662,81.3946336,222.0,,,,5.16839981079,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-124,river_station,Imja Lake Outlet,Koshi,11.0,11003.0,27.899553,86.907325,5012.0,,,,0.460000038147,2.0,3.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-136,river_station,Tamor River at Triveni,Koshi,7.0,7007.0,26.9152,87.1638,161.0,,,,2.13259983063,9.0,10.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-218,river_station,Tawa bridge U/s Tawakhola,Kamala,14.0,14003.0,26.97419,86.44001,276.0,,,,276.249,278.5,279.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-273,river_station,HS at Babai East-West Highway (Bardiya National Park),Babai Basin,65.0,58099.0,28.425662,81.3946336,222.0,,,,5.1641998291,,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-124,river_station,Imja Lake Outlet,Koshi,11.0,11003.0,27.899553,86.907325,5012.0,,,,0.461999893188,2.0,3.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-136,river_station,Tamor River at Triveni,Koshi,7.0,7007.0,26.9152,87.1638,161.0,,,,2.13059997559,9.0,10.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-218,river_station,Tawa bridge U/s Tawakhola,Kamala,14.0,14003.0,26.97419,86.44001,276.0,,,,276.251,278.5,279.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-256,river_station,Thuli Bheri at Tripurakot,Bheri,57.0,62008.0,29.0172,82.7921,2000.0,,,,6.40129947662,3.56,3.76,,,,ABOVE DANGER LEVEL,hydrology.gov.np
-river-114,river_station,Sinja Khola at Diware,Karnali,61.0,64009.0,29.203031,81.90983,2058.0,,,,0.6890001297,4.5,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-182,river_station,Sunigad River,Karnali,71.0,68011.0,29.59,81.219,1405.0,,,,0.234,2.3,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-114,river_station,Sinja Khola at Diware,Karnali,61.0,64009.0,29.203031,81.90983,2058.0,,,,0.679000377655,4.5,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-182,river_station,Sunigad River,Karnali,71.0,68011.0,29.59,81.219,1405.0,,,,0.22,2.3,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-29,river_station,Sunkoshi at Pachuwarghat,Koshi,30.0,24013.0,27.5537,85.7487,514.0,,,,1.65999984741,5.3,6.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-30,river_station,Sunkoshi at Tokshelghat,Koshi,14.0,14003.0,27.17083333,86.40111111,,,,,0.662000656128,8.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-217,river_station,Sunsari Khola at EW Highway,Keshaliya,6.0,6009.0,26.604353,87.128845,77.0,,,,77.101,81.0,81.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-135,river_station,Tadi at Belkot,Narayani,25.0,28001.0,27.860094,85.134943,,,,,1.42599964142,4.5,5.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-175,river_station,West Rapti River at Raptisonari,West Rapti,66.0,57008.0,28.06376,81.844892,171.0,,,,2.22039985657,4.7,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-30,river_station,Sunkoshi at Tokshelghat,Koshi,14.0,14003.0,27.17083333,86.40111111,,,,,0.663000106812,8.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-261,river_station,Trishuli at Furke Khola(Malekhu),Narayani,26.0,30011.0,27.802439,84.844102,,,,,10.4819002151,7.0,8.0,,,,ABOVE DANGER LEVEL,hydrology.gov.np
-river-66,river_station,West Rapti at Bagasoti,West Rapti,52.0,56008.0,27.86795,82.79885,,,,,1.35599994659,5.5,6.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-36,river_station,West Rapti at Kusum RLS,West Rapti,66.0,57008.0,28.0075,82.093889,199.0,,,,1.44400024414,6.0,7.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-167,river_station,West Seti River at Chainpur,Karnali,71.0,68009.0,29.555,81.215,,,,,0.970499992371,5.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-139,river_station,West Seti at Banga,Karnali,69.0,69003.0,28.974343,81.116627,328.0,,,,2.34020042419,8.4,9.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-175,river_station,West Rapti River at Raptisonari,West Rapti,66.0,57008.0,28.06376,81.844892,171.0,,,,2.22360038757,4.7,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-66,river_station,West Rapti at Bagasoti,West Rapti,52.0,56008.0,27.86795,82.79885,,,,,1.35300064087,5.5,6.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-36,river_station,West Rapti at Kusum RLS,West Rapti,66.0,57008.0,28.0075,82.093889,199.0,,,,1.44100046158,6.0,7.8,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-85,river_station,West Seti at Dipayal,Karnali,68.0,70004.0,29.246477,80.925143,617.0,,,,5.90299987793,8.6,9.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-67,river_station,Trishuli River at Kali Khola,Narayani,43.0,38001.0,27.833,84.546,250.0,,,,2.32599830627,10.8,12.1,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-167,river_station,West Seti River at Chainpur,Karnali,71.0,68009.0,29.555,81.215,,,,,0.991300582886,5.0,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-139,river_station,West Seti at Banga,Karnali,69.0,69003.0,28.974343,81.116627,328.0,,,,2.33970069885,8.4,9.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-137,river_station,Trishuli at Betrawati,Narayani,25.0,28002.0,27.97,85.18,,,,,3.549,4.1,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-160,river_station,Thuli Gad at Khanayatal,Karnali,67.0,71012.0,28.93361111,80.90972222,309.0,,,,2.89150047302,5.5,6.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-67,river_station,Trishuli River at Kali Khola,Narayani,43.0,38001.0,27.833,84.546,250.0,,,,2.72599983215,10.8,12.1,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-257,river_station,Thuli Bheri at Trivenighat,Bheri,62.0,61007.0,28.99073,82.577203,,,,,3.33649969101,3.63,3.83,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-109,river_station,Thulo Bheri at Rimna,Karnali,542.0,54005.0,28.683,82.2666,,,,,2.04300022125,5.6,6.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-34,river_station,Tila Nadi at Serighat,Karnali,61.0,64002.0,29.132902,81.59658,778.0,,,,1.05200004578,5.4,6.4,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-184,river_station,Tila Nala at Raralihi Nagma,Karnali,60.0,63008.0,29.228,81.952,,,,,2.09299945831,4.5,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-147,river_station,Tinau at Butwal,Tinau,39.0,47010.0,27.74381,83.462251,,,,,2.11540031433,6.0,7.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
-river-105,river_station,Trishuli Khola at Dhunche,Narayani,23.0,29001.0,28.098163,85.318589,,,,,1.90599966049,3.2,,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-160,river_station,Thuli Gad at Khanayatal,Karnali,67.0,71012.0,28.93361111,80.90972222,309.0,,,,2.89150047302,5.5,6.5,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-109,river_station,Thulo Bheri at Rimna,Karnali,542.0,54005.0,28.683,82.2666,,,,,2.05399990082,5.6,6.2,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-34,river_station,Tila Nadi at Serighat,Karnali,61.0,64002.0,29.132902,81.59658,778.0,,,,1.04300117493,5.4,6.4,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-184,river_station,Tila Nala at Raralihi Nagma,Karnali,60.0,63008.0,29.228,81.952,,,,,2.09099960327,4.5,5.0,,,,BELOW WARNING LEVEL,hydrology.gov.np
+river-105,river_station,Trishuli Khola at Dhunche,Narayani,23.0,29001.0,28.098163,85.318589,,,,,1.90479946136,3.2,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 river-35,river_station,Trishuli River at Bhorle,Narayani,35.0,35001.0,27.82,84.45,200.0,,,,4.50199985504,9.5,,,,,BELOW WARNING LEVEL,hydrology.gov.np
 weather-76128,weather,Dadeldhura,,,,,,,,,0.0,,,,13.9,25.4,,Partly Cloudy,bipad_weather
 weather-76129,weather,Dipayal,,,,,,,,,0.0,,,,21.1,33.9,,Partly Cloudy,bipad_weather

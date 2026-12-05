@@ -48,8 +48,8 @@
 - [x] Write and run frontend component tests (`vitest`: 4/4 passed; `tsc -b && vite build`: succeeded)
 
 ## Milestone 7: Backup & Recovery, Docker Deployment & Final QA
-- [ ] Implement and test local project ZIP backup (`scripts/backup_project.ps1`)
-- [ ] Implement and test PostgreSQL `pg_dump` / `pg_restore` scripts
-- [ ] Create Dockerfiles and `docker-compose.yml`
-- [ ] Complete `docs/BACKUP_AND_RECOVERY.md`, `docs/DEPLOYMENT.md`, and final `README.md`
-- [ ] Execute full Final Quality Check and prepare internship portfolio notes
+- [x] Implement and verify local project ZIP backup & extraction restore test (`scripts/backup_project.ps1`)
+- [x] Implement and verify PostgreSQL `pg_dump` / `pg_restore` backup & SQL restore verification (`scripts/backup_db.ps1`, `scripts/restore_db.ps1`)
+- [x] Create Dockerfiles, `.dockerignore`, `nginx.conf`, and validated `docker-compose.yml` (`docker compose config` exit 0)
+- [x] Complete `docs/BACKUP_AND_RECOVERY.md`, `docs/DEPLOYMENT.md`, and final `README.md` with verified screenshots
+- [x] Execute full live browser QA across all 7 pages, final `pytest` + `vitest` + `vite build`, and prepare internship portfolio notes

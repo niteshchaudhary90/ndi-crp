@@ -61,8 +61,8 @@ export function AnalyticsPage() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <StatCard
           label="Selected Model"
-          value={modelInfo.selected_model}
-          subtext={`Version ${modelInfo.model_version} • Seed ${modelInfo.random_seed}`}
+          value={modelInfo.selected_model === "RandomForestClassifier" ? "Random Forest" : modelInfo.selected_model}
+          subtext={`${modelInfo.selected_model} • ${modelInfo.model_version} • Seed ${modelInfo.random_seed}`}
           accent="blue"
           icon={<Cpu className="h-5 w-5" />}
         />

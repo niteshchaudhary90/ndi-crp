@@ -66,7 +66,14 @@ def _compute_severity_tier(deaths: int, missing: int, injured: int, affected_fam
     return "Low"
 
 
-def _upsert_data_sources(session: Session, raw_dir: Path, inc_count: int, st_count: int) -> dict[str, int]:
+def _upsert_data_sources(
+    session: Session,
+    raw_dir: Path,
+    inc_count: int,
+    rain_count: int,
+    river_count: int,
+    weather_count: int,
+) -> dict[str, int]:
     """Ensure core provenance records exist and return source_code -> id map."""
     manifest_path = raw_dir / "bipad_retrieval_manifest.json"
     retrieved_at = datetime.now(timezone.utc)
@@ -92,8 +99,8 @@ def _upsert_data_sources(session: Session, raw_dir: Path, inc_count: int, st_cou
             "organization": "DHM & NDRRMA, Government of Nepal",
             "base_url": "https://bipadportal.gov.np/api/v1/rain-stations/",
             "license_info": "Public telemetry syndicated via BIPAD Portal from DHM hydrological stations.",
-            "coverage_notes": "667 rain gauge stations across Nepal river basins.",
-            "record_count": st_count,
+            "coverage_notes": "Rain gauge stations across Nepal river basins.",
+            "record_count": rain_count,
         },
         {
             "source_code": "bipad_river_stations",
@@ -101,8 +108,8 @@ def _upsert_data_sources(session: Session, raw_dir: Path, inc_count: int, st_cou
             "organization": "DHM & NDRRMA, Government of Nepal",
             "base_url": "https://bipadportal.gov.np/api/v1/river-stations/",
             "license_info": "Public hydrological telemetry syndicated via BIPAD Portal from DHM.",
-            "coverage_notes": "284 river water-level stations with warning/danger thresholds where available.",
-            "record_count": 284,
+            "coverage_notes": "River water-level stations with warning/danger thresholds where available.",
+            "record_count": river_count,
         },
         {
             "source_code": "bipad_weather_api",
@@ -111,7 +118,7 @@ def _upsert_data_sources(session: Session, raw_dir: Path, inc_count: int, st_cou
             "base_url": "https://bipadportal.gov.np/api/v1/weather/",
             "license_info": "Public portal weather feed.",
             "coverage_notes": "Latest summary weather observations for monitored stations.",
-            "record_count": 16,
+            "record_count": weather_count,
         },
     ]
 
@@ -155,7 +162,10 @@ def seed_database(
     inc_df = pd.read_csv(processed_dir / "incidents_cleaned.csv")
     st_df = pd.read_csv(processed_dir / "environmental_stations.csv")
 
-    source_ids = _upsert_data_sources(session, raw_dir, len(inc_df), len(st_df))
+    rain_cnt = int((st_df["measurement_type"] == "rain_station").sum()) if not st_df.empty else 0
+    river_cnt = int((st_df["measurement_type"] == "river_station").sum()) if not st_df.empty else 0
+    weather_cnt = int((st_df["measurement_type"] == "weather").sum()) if not st_df.empty else 0
+    source_ids = _upsert_data_sources(session, raw_dir, len(inc_df), rain_cnt, river_cnt, weather_cnt)
 
     # 1. Seed Districts
     existing_dist_ids = set(session.scalars(select(District.id)).all())

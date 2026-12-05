@@ -1,6 +1,6 @@
 # Data Validation Report (NDI-CRP)
 
-- **Generated At (UTC):** `2026-12-05T06:47:18.674439+00:00`
+- **Generated At (UTC):** `2026-12-05T06:51:43.631105+00:00`
 - **Districts Processed:** `77`
 - **Municipalities Processed:** `774`
 

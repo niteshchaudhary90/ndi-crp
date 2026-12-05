@@ -1,0 +1,12 @@
+.git
+.venv
+venv
+__pycache__
+.pytest_cache
+frontend/node_modules
+frontend/dist
+backups
+.env
+.env.*
+data/raw/*.json
+!data/raw/bipad_retrieval_manifest.json

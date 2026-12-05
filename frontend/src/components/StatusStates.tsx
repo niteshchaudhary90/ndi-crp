@@ -80,9 +80,9 @@ export function StatCard({
   return (
     <div className={`rounded-xl border border-slate-200 border-l-4 ${borderAccent.split(" ")[0]} bg-white p-5 shadow-sm`}>
       <div className="flex items-start justify-between">
-        <div>
+        <div className="min-w-0">
           <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">{label}</p>
-          <p className="mt-2 text-2xl font-bold text-slate-900">{value}</p>
+          <p className="mt-2 break-words text-xl font-bold text-slate-900 sm:text-2xl">{value}</p>
           {subtext && <p className="mt-1 text-xs text-slate-500">{subtext}</p>}
         </div>
         {icon && <div className={`rounded-lg bg-slate-50 p-2 ${borderAccent.split(" ")[1]}`}>{icon}</div>}

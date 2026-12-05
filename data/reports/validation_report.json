@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T06:47:18.674439+00:00",
+  "generated_at_utc": "2026-12-05T06:51:43.631105+00:00",
   "districts_count": 77,
   "municipalities_count": 774,
   "incidents": {
@@ -79,7 +79,7 @@
       "longitude": 17,
       "elevation_m": 219,
       "measured_at": 295,
-      "rainfall_1h_mm": 580,
+      "rainfall_1h_mm": 579,
       "rainfall_24h_mm": 510,
       "river_water_level_m": 692,
       "river_warning_level_m": 714,
