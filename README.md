@@ -1,9 +1,5 @@
 # Nepal Disaster Intelligence & Community Risk Platform (NDI-CRP)
 
-> **Educational & Analytical Disclaimer:** NDI-CRP is an educational and analytical decision-support prototype built for software engineering, data engineering, and machine learning research. It does **not** issue official emergency alerts, guaranteed future disaster predictions, or government-certified risk assessments. For authoritative alerts in Nepal, always consult [NDRRMA / BIPAD Portal](https://bipadportal.gov.np/) and the [Department of Hydrology and Meteorology (DHM)](https://www.dhm.gov.np/).
-
----
-
 ## Problem Statement & Objectives
 Nepal faces frequent floods, landslides, and extreme rainfall events—with **`88.68%` (`11,446 / 12,907`)** of historical incidents occurring during the June–September monsoon season. Although public portals publish incident logs and station feeds, students, planners, and researchers often lack a unified, cleaned, explainable analytical platform.
 
