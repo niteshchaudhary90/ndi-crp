@@ -20,11 +20,12 @@
 - [x] Verify automated ingestion & preprocessing unit tests (`pytest`: 5/5 passed)
 
 ## Milestone 3: Exploratory Data Analysis & Explainable ML Pipeline
-- [ ] Implement EDA script (`ml/eda.py`) and save figures to `reports/figures/`
-- [ ] Evaluate defensibility of supervised labels and document leakage strategy
-- [ ] Implement `ml/train.py` (Decision Tree & Random Forest comparison) and `ml/explain.py`
-- [ ] Save versioned model artifacts & evaluation report (`ml/artifacts/`)
-- [ ] Complete `docs/ML_METHODOLOGY.md` and `docs/LIMITATIONS.md`
+- [x] Implement EDA script (`ml/eda.py`) and save 5 figures to `reports/figures/`
+- [x] Evaluate defensibility of supervised labels and enforce strict temporal & spatial anti-leakage design
+- [x] Implement `ml/train.py` (Dummy vs Decision Tree vs Random Forest comparison) and `ml/explain.py`
+- [x] Save versioned model artifacts & evaluation report (`ml/artifacts/model_v1.0.0.joblib`, plots `06` & `07`)
+- [x] Complete `docs/ML_METHODOLOGY.md` and `docs/LIMITATIONS.md`
+- [x] Verify automated ML & anti-leakage unit tests (`pytest`: 8/8 passed)
 
 ## Milestone 4: PostgreSQL Database Schema, Migrations & Seeding
 - [ ] Design normalized SQLAlchemy ORM models (`districts`, `municipalities`, `disaster_incidents`, `environmental_measurements`, `model_predictions`, `data_sources`)

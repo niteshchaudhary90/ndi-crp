@@ -11,9 +11,10 @@
 4. **Temporal Lag & Missing Values:** Some historical fields (`cause`, `titleNe`, `elevation`, `humidity`, `estimatedLoss`) may contain null or zero-defaulted values.
 
 ## 3. Machine Learning Limitations
-- Any experimental classifier (Decision Tree / Random Forest) built in NDI-CRP reflects patterns within historical records only.
-- It does not capture real-time soil moisture, slope geotechnical stability, seismic precursors, dam releases, or real-time weather radar.
-- Model performance must be evaluated with spatial and/or temporal separation to prevent inflated metrics from correlated nearby observations.
+- The active `v1.0.0` Random Forest classifier is trained on `9,240` district-month panel records (`2017–2026`) and reflects **historical seasonal/district incident patterns**, achieving `71.46%` accuracy (`0.6126` Macro-F1) on unseen `2024–2026` temporal holdout.
+- The `Moderate (1–2 incidents)` intermediate tier has lower separability (`F1 = 0.3090`) than `Low` (`0.8440`) and `Elevated` (`0.6847`) due to reporting volume shifts across years and threshold boundary overlap.
+- The ML model does not capture real-time rainfall forecasts, soil moisture, slope geotechnical stability, seismic precursors, or dam releases.
+- Live/scenario rainfall and river water levels are handled by a separate deterministic rule-based threshold indicator rather than historical ML regression.
 
 ## 4. Infrastructure & Deployment Limitations (Current Environment)
 - Local workstation verification depends on having **Node.js**, **PostgreSQL**, and **Docker Desktop** installed alongside Python 3.12 and Git.

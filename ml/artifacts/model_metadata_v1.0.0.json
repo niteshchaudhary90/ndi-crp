@@ -1,0 +1,346 @@
+{
+  "model_version": "v1.0.0",
+  "trained_at_utc": "2026-12-05T06:55:26.879319+00:00",
+  "random_seed": 42,
+  "selected_model": "RandomForestClassifier",
+  "task_definition": "Experimental 3-class District-Month Historical Incident Activity Tier classification (Low=0, Moderate=1-2, Elevated=3+ reported incidents) using strictly lagged pre-month features.",
+  "class_labels": {
+    "0": "Low",
+    "1": "Moderate",
+    "2": "Elevated"
+  },
+  "features": {
+    "numeric": [
+      "month",
+      "is_monsoon",
+      "month_sin",
+      "month_cos",
+      "centroid_lat",
+      "centroid_lon",
+      "mean_elev",
+      "rain_stations",
+      "river_stations",
+      "prev_1m",
+      "prev_3m",
+      "prev_12m",
+      "prev_same_month_avg",
+      "prev_same_month_last_yr"
+    ],
+    "categorical": [
+      "province_name"
+    ]
+  },
+  "dataset_summary": {
+    "panel_rows_total": 9240,
+    "train_rows_2017_2023": 6468,
+    "test_rows_2024_2026": 2772,
+    "districts_covered": 77,
+    "class_distribution": {
+      "Low": 6543,
+      "Moderate": 1450,
+      "Elevated": 1247
+    }
+  },
+  "evaluation": {
+    "dummy_baseline": {
+      "model_name": "DummyMostFrequent",
+      "temporal_holdout": {
+        "accuracy": 0.5808,
+        "precision_macro": 0.1936,
+        "recall_macro": 0.3333,
+        "f1_macro": 0.2449,
+        "f1_weighted": 0.4268,
+        "confusion_matrix": [
+          [
+            1610,
+            0,
+            0
+          ],
+          [
+            531,
+            0,
+            0
+          ],
+          [
+            631,
+            0,
+            0
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.5808080808080808,
+            "recall": 1.0,
+            "f1-score": 0.7348242811501597,
+            "support": 1610.0
+          },
+          "Moderate": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 531.0
+          },
+          "Elevated": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 631.0
+          },
+          "accuracy": 0.5808080808080808,
+          "macro avg": {
+            "precision": 0.19360269360269358,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.24494142705005326,
+            "support": 2772.0
+          },
+          "weighted avg": {
+            "precision": 0.3373380267319661,
+            "recall": 0.5808080808080808,
+            "f1-score": 0.42679188046600186,
+            "support": 2772.0
+          }
+        }
+      },
+      "spatial_group_kfold_5": {
+        "accuracy_mean": 0.7079,
+        "accuracy_std": 0.0095,
+        "f1_macro_mean": 0.2763,
+        "f1_macro_std": 0.0022
+      }
+    },
+    "decision_tree": {
+      "model_name": "DecisionTreeClassifier",
+      "temporal_holdout": {
+        "accuracy": 0.6937,
+        "precision_macro": 0.5959,
+        "recall_macro": 0.5993,
+        "f1_macro": 0.5971,
+        "f1_weighted": 0.6894,
+        "confusion_matrix": [
+          [
+            1345,
+            175,
+            90
+          ],
+          [
+            223,
+            156,
+            152
+          ],
+          [
+            66,
+            143,
+            422
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.8231334149326806,
+            "recall": 0.8354037267080745,
+            "f1-score": 0.8292231812577066,
+            "support": 1610.0
+          },
+          "Moderate": {
+            "precision": 0.3291139240506329,
+            "recall": 0.2937853107344633,
+            "f1-score": 0.31044776119402984,
+            "support": 531.0
+          },
+          "Elevated": {
+            "precision": 0.6355421686746988,
+            "recall": 0.6687797147385103,
+            "f1-score": 0.6517374517374518,
+            "support": 631.0
+          },
+          "accuracy": 0.6937229437229437,
+          "macro avg": {
+            "precision": 0.595929835886004,
+            "recall": 0.5993229173936827,
+            "f1-score": 0.597136131396396,
+            "support": 2772.0
+          },
+          "weighted avg": {
+            "precision": 0.6857977634005182,
+            "recall": 0.6937229437229437,
+            "f1-score": 0.6894456764304724,
+            "support": 2772.0
+          }
+        }
+      },
+      "spatial_group_kfold_5": {
+        "accuracy_mean": 0.6693,
+        "accuracy_std": 0.0214,
+        "f1_macro_mean": 0.554,
+        "f1_macro_std": 0.0106
+      }
+    },
+    "random_forest": {
+      "model_name": "RandomForestClassifier",
+      "temporal_holdout": {
+        "accuracy": 0.7146,
+        "precision_macro": 0.6119,
+        "recall_macro": 0.6177,
+        "f1_macro": 0.6126,
+        "f1_weighted": 0.7053,
+        "confusion_matrix": [
+          [
+            1380,
+            148,
+            82
+          ],
+          [
+            224,
+            146,
+            161
+          ],
+          [
+            56,
+            120,
+            455
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.8313253012048193,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.8440366972477065,
+            "support": 1610.0
+          },
+          "Moderate": {
+            "precision": 0.3526570048309179,
+            "recall": 0.2749529190207156,
+            "f1-score": 0.308994708994709,
+            "support": 531.0
+          },
+          "Elevated": {
+            "precision": 0.6518624641833811,
+            "recall": 0.7210776545166403,
+            "f1-score": 0.6847253574115877,
+            "support": 631.0
+          },
+          "accuracy": 0.7146464646464646,
+          "macro avg": {
+            "precision": 0.611948256739706,
+            "recall": 0.6177244768934043,
+            "f1-score": 0.6125855878846677,
+            "support": 2772.0
+          },
+          "weighted avg": {
+            "precision": 0.6987805986308405,
+            "recall": 0.7146464646464646,
+            "f1-score": 0.7052802934962877,
+            "support": 2772.0
+          }
+        }
+      },
+      "spatial_group_kfold_5": {
+        "accuracy_mean": 0.7056,
+        "accuracy_std": 0.0162,
+        "f1_macro_mean": 0.5824,
+        "f1_macro_std": 0.0183
+      }
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "is_monsoon",
+      "mdi_importance": 0.1889,
+      "permutation_importance_f1": 0.0158,
+      "permutation_std": 0.0061
+    },
+    {
+      "feature": "prev_same_month_avg",
+      "mdi_importance": 0.1573,
+      "permutation_importance_f1": 0.0103,
+      "permutation_std": 0.0079
+    },
+    {
+      "feature": "month",
+      "mdi_importance": 0.1314,
+      "permutation_importance_f1": 0.0055,
+      "permutation_std": 0.0057
+    },
+    {
+      "feature": "month_cos",
+      "mdi_importance": 0.1201,
+      "permutation_importance_f1": 0.0163,
+      "permutation_std": 0.0062
+    },
+    {
+      "feature": "month_sin",
+      "mdi_importance": 0.1128,
+      "permutation_importance_f1": 0.0041,
+      "permutation_std": 0.0058
+    },
+    {
+      "feature": "prev_same_month_last_yr",
+      "mdi_importance": 0.046,
+      "permutation_importance_f1": -0.0052,
+      "permutation_std": 0.001
+    },
+    {
+      "feature": "mean_elev",
+      "mdi_importance": 0.0342,
+      "permutation_importance_f1": 0.0103,
+      "permutation_std": 0.0019
+    },
+    {
+      "feature": "prev_1m",
+      "mdi_importance": 0.0338,
+      "permutation_importance_f1": 0.006,
+      "permutation_std": 0.0047
+    },
+    {
+      "feature": "prev_12m",
+      "mdi_importance": 0.0335,
+      "permutation_importance_f1": 0.006,
+      "permutation_std": 0.0035
+    },
+    {
+      "feature": "centroid_lat",
+      "mdi_importance": 0.0295,
+      "permutation_importance_f1": 0.0033,
+      "permutation_std": 0.002
+    },
+    {
+      "feature": "prev_3m",
+      "mdi_importance": 0.0288,
+      "permutation_importance_f1": 0.013,
+      "permutation_std": 0.002
+    },
+    {
+      "feature": "centroid_lon",
+      "mdi_importance": 0.027,
+      "permutation_importance_f1": -0.0004,
+      "permutation_std": 0.0024
+    },
+    {
+      "feature": "province_name",
+      "mdi_importance": 0.0214,
+      "permutation_importance_f1": 0.0029,
+      "permutation_std": 0.0014
+    },
+    {
+      "feature": "rain_stations",
+      "mdi_importance": 0.0196,
+      "permutation_importance_f1": 0.0003,
+      "permutation_std": 0.0017
+    },
+    {
+      "feature": "river_stations",
+      "mdi_importance": 0.0157,
+      "permutation_importance_f1": 0.0028,
+      "permutation_std": 0.0029
+    }
+  ],
+  "limitations": [
+    "Trained on reported historical BIPAD incidents (presence-only reporting bias; rural minor events may be under-reported).",
+    "Does not use real-time rainfall forecasts, soil saturation, or slope geotechnical maps.",
+    "Outputs represent historical seasonal/district activity patterns, NOT an official disaster probability or emergency warning."
+  ],
+  "artifacts": {
+    "champion_model": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\ml\\artifacts\\model_v1.0.0.joblib",
+    "decision_tree_model": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\ml\\artifacts\\decision_tree_v1.0.0.joblib",
+    "baselines": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\ml\\artifacts\\district_feature_baselines_v1.0.0.json"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "total_incidents": 12907,
+  "total_districts": 77,
+  "districts_with_incidents": 77,
+  "total_stations": 967,
+  "date_min": "2011-05-10",
+  "date_max": "2026-12-03",
+  "monsoon_incidents_jun_sep": 11446,
+  "monsoon_share_pct": 88.68,
+  "disaster_type_counts": {
+    "Landslide": 6464,
+    "Heavy Rainfall": 3383,
+    "Flood": 3060
+  },
+  "loss_totals": {
+    "deaths": 3167,
+    "missing": 1042,
+    "injured": 2413,
+    "affected_families": 106861,
+    "houses_destroyed": 20418
+  },
+  "top_10_districts": {
+    "Kaski": 381,
+    "Taplejung": 345,
+    "Rolpa": 309,
+    "Sankhuwasabha": 305,
+    "Kathmandu": 290,
+    "Palpa": 268,
+    "Myagdi": 261,
+    "Panchthar": 255,
+    "Lalitpur": 252,
+    "Dang": 240
+  },
+  "figures_generated": [
+    "01_disaster_type_distribution.png",
+    "02_yearly_and_monthly_trends.png",
+    "03_top_districts_and_provinces.png",
+    "04_nepal_incident_spatial_map.png",
+    "05_feature_correlation_heatmap.png"
+  ]
+}
