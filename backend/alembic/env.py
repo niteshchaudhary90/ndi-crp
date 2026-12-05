@@ -22,8 +22,8 @@ config = context.config
 if config.config_file_name is not None:
     fileConfig(config.config_file_name)
 
-# Allow explicit DATABASE_URL env var or .env override
-configured_url = os.getenv("DATABASE_URL") or get_settings().database_url
+# Allow explicit DATABASE_URL env var or safe URL from .env POSTGRES_* settings
+configured_url = os.getenv("DATABASE_URL") or get_settings().effective_database_url
 config.set_main_option("sqlalchemy.url", configured_url.replace("%", "%%"))
 
 target_metadata = Base.metadata

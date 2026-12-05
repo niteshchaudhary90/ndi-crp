@@ -1,9 +1,11 @@
 """Application settings loaded from environment variables."""
 
 from functools import lru_cache
+import os
 from pathlib import Path
 from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
+from sqlalchemy.engine import URL
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent.parent
@@ -24,6 +26,11 @@ class Settings(BaseSettings):
         alias="CORS_ORIGINS",
     )
 
+    postgres_host: str = Field(default="localhost", alias="POSTGRES_HOST")
+    postgres_port: int = Field(default=5432, alias="POSTGRES_PORT")
+    postgres_db: str = Field(default="ndicrp_db", alias="POSTGRES_DB")
+    postgres_user: str = Field(default="ndicrp_user", alias="POSTGRES_USER")
+    postgres_password: str | None = Field(default=None, alias="POSTGRES_PASSWORD")
     database_url: str = Field(
         default="postgresql+psycopg2://ndicrp_user:CHANGE_ME@localhost:5432/ndicrp_db",
         alias="DATABASE_URL",
@@ -40,6 +47,23 @@ class Settings(BaseSettings):
         extra="ignore",
         populate_by_name=True,
     )
+
+    @property
+    def effective_database_url(self) -> str:
+        """Build URL safely (encoding special chars like `@` in password) unless env DATABASE_URL overrides."""
+        env_db_url = os.getenv("DATABASE_URL")
+        if env_db_url:
+            return env_db_url
+        if self.postgres_password and self.postgres_password != "CHANGE_ME_STRONG_LOCAL_PASSWORD":
+            return URL.create(
+                "postgresql+psycopg2",
+                username=self.postgres_user,
+                password=self.postgres_password,
+                host=self.postgres_host,
+                port=self.postgres_port,
+                database=self.postgres_db,
+            ).render_as_string(hide_password=False)
+        return self.database_url
 
     @property
     def cors_origins(self) -> list[str]:

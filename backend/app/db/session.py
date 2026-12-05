@@ -13,7 +13,7 @@ from app.core.config import get_settings
 
 def create_db_engine(database_url: str | None = None) -> Engine:
     """Create a SQLAlchemy engine configured for PostgreSQL or SQLite test runs."""
-    url = database_url or get_settings().database_url
+    url = database_url or get_settings().effective_database_url
     kwargs: dict[str, Any] = {"pool_pre_ping": True}
     if url.startswith("sqlite"):
         kwargs["connect_args"] = {"check_same_thread": False}

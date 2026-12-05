@@ -10,7 +10,7 @@ import pandas as pd
 from sqlalchemy import func, inspect, select
 from sqlalchemy.orm import Session
 
-from app.core.config import PROJECT_ROOT
+from app.core.config import PROJECT_ROOT, Settings
 from app.db.models import (
     DataSource,
     DisasterIncident,
@@ -49,12 +49,14 @@ def test_alembic_upgrade_downgrade_and_idempotent_seed(tmp_path: Path, monkeypat
 
     command.downgrade(alembic_cfg, "base")
     engine.dispose()
+
     engine = create_db_engine(test_url)
     tables_after_downgrade = set(inspect(engine).get_table_names())
     assert "disaster_incidents" not in tables_after_downgrade
 
     command.upgrade(alembic_cfg, "head")
     engine.dispose()
+
     engine = create_db_engine(test_url)
 
     # Prepare compact subset CSV fixture in tmp_path
@@ -157,3 +159,18 @@ def test_alembic_upgrade_downgrade_and_idempotent_seed(tmp_path: Path, monkeypat
         assert session.scalar(select(func.count(EnvironmentalMeasurement.id))) == 1
 
     engine.dispose()
+
+
+def test_effective_database_url_encodes_special_chars(monkeypatch) -> None:
+    """Verify passwords containing `@` are safely URL-encoded by effective_database_url."""
+    monkeypatch.delenv("DATABASE_URL", raising=False)
+    settings = Settings(
+        _env_file=None,
+        POSTGRES_USER="ndicrp_user",
+        POSTGRES_PASSWORD="Pass@12345",
+        POSTGRES_HOST="localhost",
+        POSTGRES_PORT=5432,
+        POSTGRES_DB="ndicrp_db",
+    )
+    assert settings.effective_database_url == "postgresql+psycopg2://ndicrp_user:Pass%4012345@localhost:5432/ndicrp_db"
+
