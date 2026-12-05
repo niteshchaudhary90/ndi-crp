@@ -1,0 +1,72 @@
+{
+  "retrieved_at_utc": "2026-12-05T06:43:51.734782+00:00",
+  "source_base_url": "https://bipadportal.gov.np/api/v1",
+  "datasets": {
+    "hazards.json": {
+      "url": "https://bipadportal.gov.np/api/v1/hazard/?limit=100",
+      "pages_fetched": 1,
+      "record_count": 47,
+      "file_path": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\data\\raw\\hazards.json"
+    },
+    "provinces.json": {
+      "url": "https://bipadportal.gov.np/api/v1/province/?limit=50",
+      "pages_fetched": 1,
+      "record_count": 7,
+      "file_path": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\data\\raw\\provinces.json"
+    },
+    "districts.json": {
+      "url": "https://bipadportal.gov.np/api/v1/district/?limit=100",
+      "pages_fetched": 1,
+      "record_count": 77,
+      "file_path": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\data\\raw\\districts.json"
+    },
+    "municipalities.json": {
+      "url": "https://bipadportal.gov.np/api/v1/municipality/?limit=1000",
+      "pages_fetched": 1,
+      "record_count": 774,
+      "file_path": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\data\\raw\\municipalities.json"
+    },
+    "wards.json": {
+      "url": "https://bipadportal.gov.np/api/v1/ward/?limit=1000",
+      "pages_fetched": 7,
+      "record_count": 6803,
+      "file_path": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\data\\raw\\wards.json"
+    },
+    "rain_stations.json": {
+      "url": "https://bipadportal.gov.np/api/v1/rain-stations/?limit=1000",
+      "pages_fetched": 1,
+      "record_count": 667,
+      "file_path": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\data\\raw\\rain_stations.json"
+    },
+    "river_stations.json": {
+      "url": "https://bipadportal.gov.np/api/v1/river-stations/?limit=1000",
+      "pages_fetched": 1,
+      "record_count": 284,
+      "file_path": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\data\\raw\\river_stations.json"
+    },
+    "weather_latest.json": {
+      "url": "https://bipadportal.gov.np/api/v1/weather/?limit=200",
+      "pages_fetched": 1,
+      "record_count": 16,
+      "file_path": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\data\\raw\\weather_latest.json"
+    },
+    "incidents_flood.json": {
+      "url": "https://bipadportal.gov.np/api/v1/incident/?hazard=11&limit=200&expand=loss",
+      "pages_fetched": 16,
+      "record_count": 3181,
+      "file_path": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\data\\raw\\incidents_flood.json"
+    },
+    "incidents_landslide.json": {
+      "url": "https://bipadportal.gov.np/api/v1/incident/?hazard=17&limit=200&expand=loss",
+      "pages_fetched": 34,
+      "record_count": 6678,
+      "file_path": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\data\\raw\\incidents_landslide.json"
+    },
+    "incidents_heavy_rainfall.json": {
+      "url": "https://bipadportal.gov.np/api/v1/incident/?hazard=14&limit=200&expand=loss",
+      "pages_fetched": 18,
+      "record_count": 3561,
+      "file_path": "C:\\Users\\dell\\.gemini\\antigravity\\scratch\\ndi-crp\\data\\raw\\incidents_heavy_rainfall.json"
+    }
+  }
+}

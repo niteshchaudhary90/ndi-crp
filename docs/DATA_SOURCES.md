@@ -20,11 +20,11 @@ This document tracks every external data source verified before ingestion, inclu
 | `/api/v1/province/` | Nepal provinces | 7 provinces | `id`, `title`, `titleEn` |
 | `/api/v1/district/` | Nepal districts | 77 districts | `id`, `title`, `title_en`, `title_ne`, `code`, `province`, `bbox`, `centroid` |
 | `/api/v1/municipality/` | Local administrative units | 774 entries | `id`, `title`, `title_en`, `title_ne`, `type`, `code`, `district`, `bbox`, `centroid` |
-| `/api/v1/ward/` | Ward boundaries & centroids | Ward-level hierarchy | `id`, `title`, `municipality`, `bbox`, `centroid` |
-| `/api/v1/incident/` | Historical disaster incidents | Floods observed `2011-06-05` to `2026-10-31`; Landslides observed `2011-05-14` to `2026-12-03` | `id`, `title`, `wards`, `point`, `incidentOn`, `reportedOn`, `verified`, `approved`, `cause`, `dataSource`, `source`, `hazard`, `loss` |
-| `/api/v1/rain-stations/` | Rainfall monitoring stations | 500 stations | `id`, `title`, `basin`, `measuredOn`, `point`, `elevation`, `averages`, `status`, `district`, `municipality` |
-| `/api/v1/river-stations/` | River gauge stations | 284 stations | `id`, `title`, `basin`, `point`, `waterLevel`, `dangerLevel`, `warningLevel`, `waterLevelOn`, `status`, `steady`, `district` |
-| `/api/v1/weather/` | Daily weather records | Station/city summaries | `id`, `location`, `recordedDate`, `minimumTemp`, `maximumTemp`, `currentTemp`, `humidity`, `weather`, `rainfall` |
+| `/api/v1/ward/` | Ward boundaries & centroids | 6,803 wards retrieved (`2026-12-05`) | `id`, `title`, `municipality`, `bbox`, `centroid` |
+| `/api/v1/incident/` | Historical disaster incidents | 13,420 raw target records retrieved (`Flood: 3,181`, `Landslide: 6,678`, `Heavy Rainfall: 3,561`) covering `2011-05-10` to `2026-12-03` | `id`, `title`, `wards`, `point`, `incidentOn`, `reportedOn`, `verified`, `approved`, `cause`, `dataSource`, `source`, `hazard`, `loss` |
+| `/api/v1/rain-stations/` | Rainfall monitoring stations | 667 stations retrieved (`2026-12-05`) | `id`, `title`, `basin`, `measuredOn`, `point`, `elevation`, `averages`, `status`, `district`, `municipality` |
+| `/api/v1/river-stations/` | River gauge stations | 284 stations retrieved (`2026-12-05`) | `id`, `title`, `basin`, `point`, `waterLevel`, `dangerLevel`, `warningLevel`, `waterLevelOn`, `status`, `steady`, `district` |
+| `/api/v1/weather/` | Daily weather records | 16 station summaries retrieved (`2026-12-05`) | `id`, `location`, `recordedDate`, `minimumTemp`, `maximumTemp`, `currentTemp`, `humidity`, `weather`, `rainfall` |
 
 ### Pagination Caveat Observed
 BIPAD's REST pagination response returns a sentinel maximum integer (`count: 9223372036854775807`) instead of an exact SQL `COUNT(*)`. Ingestion pipelines must iterate using `next` links and count actual retrieved rows rather than relying on `count`.
