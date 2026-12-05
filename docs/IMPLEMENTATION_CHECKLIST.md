@@ -9,14 +9,15 @@
 - [x] Create Python `.venv` and install verified backend/ML dependencies
 - [x] Initialize Git repository and create initial baseline commit (`Initial project setup`)
 - [x] Create and verify local ZIP backup script (`scripts/backup_project.ps1`)
-- [ ] Install missing local runtime tools on workstation (Node.js LTS, PostgreSQL, Docker Desktop)
+- [x] Install missing local runtime tools on workstation (Node.js v26.14.0, PostgreSQL 16.16, Docker 29.10.1)
 
 ## Milestone 2: Data Ingestion, Validation & Dictionary
-- [ ] Implement BIPAD API v1 ingestion (`ml/ingest_bipad.py`) for hazards, districts, municipalities, incidents, rain/river stations
-- [ ] Implement CSV/JSON cleaning, standardization, deduplication, and validation (`ml/preprocess.py`)
-- [ ] Save raw snapshots (`data/raw/`) and processed datasets (`data/processed/`)
-- [ ] Generate Data Validation Report (`data/reports/`)
-- [ ] Complete `docs/DATA_DICTIONARY.md` and `docs/DATA_SOURCES.md`
+- [x] Implement BIPAD API v1 ingestion (`ml/ingest_bipad.py`) for hazards, districts, municipalities, incidents, rain/river stations
+- [x] Implement CSV/JSON cleaning, standardization, deduplication, and validation (`ml/preprocess.py`)
+- [x] Save raw snapshots (`data/raw/`) and processed datasets (`data/processed/`)
+- [x] Generate Data Validation Report (`data/reports/`)
+- [x] Complete `docs/DATA_DICTIONARY.md` and `docs/DATA_SOURCES.md`
+- [x] Verify automated ingestion & preprocessing unit tests (`pytest`: 5/5 passed)
 
 ## Milestone 3: Exploratory Data Analysis & Explainable ML Pipeline
 - [ ] Implement EDA script (`ml/eda.py`) and save figures to `reports/figures/`

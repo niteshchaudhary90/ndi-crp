@@ -1,0 +1,775 @@
+municipality_id,bipad_id,district_id,code,name_en,name_ne,municipality_type,centroid_lat,centroid_lon
+1001,1001,1,aathraitribenimun,Aathrai Tribeni,आठराई त्रिवेणी,Rural Municipality,27.309575032224497,87.61937731907706
+1002,1002,1,maiwakholamun,Maiwakhola,मैवाखोला,Rural Municipality,27.37365024617376,87.51328914944986
+1003,1003,1,meringdenmun,Meringden,मेरिङदेन,Rural Municipality,27.465464117361883,87.54501893096187
+1004,1004,1,mikwakholamun,Mikwakhola,मिक्वाखोला,Rural Municipality,27.583550272727734,87.62781585795067
+1005,1005,1,phaktanglungmun,Phaktanglung,फक्ताङलुङ,Rural Municipality,27.703009327937185,87.89713038573582
+1006,1006,1,phunglingmun,Phungling,फुङलिङ,Municipality,27.380970092547596,87.71205398100277
+1007,1007,1,sidingbamun,Sidingba,सिदिङ्वा,Rural Municipality,27.352289932649747,87.94176573145141
+1008,1008,1,sirijanghamun,Sirijangha,सिरीजङ्घा,Rural Municipality,27.476015174396345,87.94650703496033
+1009,1009,1,yangwarakmuntaplejung,Pathibhara Yangwarak,पाथीभरा याङवरक,Rural Municipality,27.315315852286332,87.75250994225728
+2001,2001,2,phalelungmun,Falelung,फालेलुङ,Rural Municipality,27.17326283212461,87.9266055572498
+2002,2002,2,phalgunandamun,Falgunanda,फाल्गुनन्द,Rural Municipality,27.04965293808352,87.73921838583883
+2003,2003,2,hilihangmun,Hilihang,हिलिहाङ,Rural Municipality,27.22140280382932,87.76269112941165
+2004,2004,2,kummayakmun,Kummayak,कुम्मायक,Rural Municipality,27.068006549656765,87.63028160266983
+2005,2005,2,miklajungmunpanchthar,Miklajung,मिक्लाजुङ,Rural Municipality,26.924281619532266,87.6255517253226
+2006,2006,2,phidimmun,Phidim,फिदिम,Municipality,27.116915423950594,87.7993810728232
+2007,2007,2,tumwewamun,Tumbewa,तुम्वेवा,Rural Municipality,26.98185939957695,87.57900274268704
+2008,2008,2,yangwarakmunpanchthar,Yangwarak,याङवरक,Rural Municipality,27.282295487329957,87.9514629425803
+3001,3001,3,chulachulimun,Chulachuli,चुलाचुली,Rural Municipality,26.765846773919,87.68270593585665
+3002,3002,3,deumaimun,Deumai,देउमाई,Municipality,26.921258205339935,87.82997625512026
+3003,3003,3,phakphokthummun,Phakphokthum,फाकफोकथुम,Rural Municipality,26.965670423793263,87.74928144178088
+3004,3004,3,ilammun,Ilam,इलाम,Municipality,26.931357173383528,87.90870574329286
+3005,3005,3,maimun,Mai,माई,Municipality,26.766798245675115,87.86804388704392
+3006,3006,3,maijogmaimun,Maijogmai,माईजोगमाई,Rural Municipality,26.96236513996339,88.01253938293334
+3007,3007,3,mansebungmun,Mangsebung,माङसेबुङ,Rural Municipality,26.831955411523925,87.72810573026729
+3008,3008,3,rongmun,Rong,रोङ,Rural Municipality,26.80308777471678,88.0707327899741
+3009,3009,3,sandakpurmun,Sandakpur,सन्दकपुर,Rural Municipality,27.0505043564854,87.95464518877814
+3010,3010,3,suryodayamun,Suryodaya,सूर्योदय,Municipality,26.890694665529892,88.0686217757398
+4001,4001,4,arjundharamun,Arjundhara,अर्जुनधारा,Municipality,26.704597483302187,87.98432673450942
+4002,4002,4,bahradashimun,Barhadashi,बाह्रदशी,Rural Municipality,26.534546990297105,87.92856764427333
+4003,4003,4,bhadrapurmun,Bhadrapur,भद्रपुर,Municipality,26.524355147152793,88.07430940811537
+4004,4004,4,birtamodmun,Birtamode,बिर्तामोड,Municipality,26.608792065194063,87.9940353520019
+4005,4005,4,buddhashantimun,Buddhashanti,बुद्धशान्ति,Rural Municipality,26.732533505158624,88.06602360176852
+4006,4006,4,damakmun,Damak,दमक,Municipality,26.6730055120543,87.67667845467332
+4007,4007,4,gauradahamun,Gauradhaha,गौरादह,Municipality,26.53256484209302,87.70501686898355
+4008,4008,4,gaurigunjmun,Gauriganj,गौरीगञ्‍ज,Rural Municipality,26.4645426884609,87.74838144161187
+4009,4009,4,haldibarimun,Haldibari,हल्दीबारी,Rural Municipality,26.51569460529323,88.0015497424395
+4010,4010,4,jhapamun,Jhapa,झापा,Rural Municipality,26.51094327149473,87.86500353182763
+4011,4011,4,kachankawalmun,Kachankawal,कचनकवल,Rural Municipality,26.42371684631273,87.99957004873077
+4012,4012,4,kamalmun,Kamal,कमल,Rural Municipality,26.615250653570076,87.73517714325648
+4013,4013,4,kankaimun,Kankai,कनकाई,Municipality,26.640525388698045,87.9055978966974
+4014,4014,4,mechinagarmun,Mechinagar,मेचिनगर,Municipality,26.67536292246431,88.11578830246106
+4015,4015,4,shivasatakshimun,Shivasataxi,शिवसताक्षी,Municipality,26.612160675735968,87.8207531419584
+5001,5001,5,belbarimun,Belbari,बेलबारी,Municipality,26.62969614600504,87.43951603810595
+5002,5002,5,biratnagarmun,Biratnagar,विराटनगर,Metropolitan City,26.449432670637346,87.27721567619342
+5003,5003,5,budhigangamunmorang,Budhiganga,बुढीगंगा,Rural Municipality,26.561410718204325,87.29822465294326
+5004,5004,5,dhanapalthanmun,Dhanpalthan,धनपालथान,Rural Municipality,26.45679550754605,87.40267522643678
+5005,5005,5,gramthanmun,Gramthan,ग्रामथान,Rural Municipality,26.5539272841811,87.35548587801783
+5006,5006,5,jahadamun,Jahada,जहदा,Rural Municipality,26.405799648999988,87.33291315270898
+5007,5007,5,kanepokharimun,Kanepokhari,कानेपोखरी,Rural Municipality,26.596509516214656,87.500473453422
+5008,5008,5,kataharimun,Katahari,कटहरी,Rural Municipality,26.48718144655229,87.34337033274159
+5009,5009,5,kerabarimun,Kerabari,केराबारी,Rural Municipality,26.785917204833545,87.40422262558842
+5010,5010,5,letangmun,Letang,लेटाङ,Municipality,26.755488253640067,87.51668509700212
+5011,5011,5,miklajungmunmorang,Miklajung,मिक्लाजुङ,Rural Municipality,26.780951681115752,87.61238085917248
+5012,5012,5,patharishanishcharemun,Patahrishanishchare,पथरी शनिश्चरे,Municipality,26.611889669378684,87.56521745680702
+5013,5013,5,rangelimun,Rangeli,रंगेली,Municipality,26.494624622515214,87.47026358126041
+5014,5014,5,ratuwamaimun,Ratuwamai,रतुवामाई,Municipality,26.479227872585287,87.62006462241544
+5015,5015,5,sundarharaichamun,Sundarharaicha,सुन्दरहरैंचा,Municipality,26.657539273460287,87.34990784401506
+5016,5016,5,sunawarshimun,Sunwarshi,सुनवर्षी,Municipality,26.481412882492084,87.55469341209228
+5017,5017,5,urlabarimun,Uralabari,उर्लाबारी,Municipality,26.649324502561935,87.62177174492501
+6001,6001,6,barahamun,Barah,बराहक्षेत्र,Municipality,26.754771265843505,87.13359914271828
+6002,6002,6,barjumun,Barju,बर्जु,Rural Municipality,26.459603829932117,87.20604446433148
+6003,6003,6,bhokrahamun,Bhokraha Narsingh,भोक्राहा नरसिंह,Rural Municipality,26.591838228645884,87.09770973743994
+6004,6004,6,dewanganjmun,Devangunj,देवानगञ्ज,Rural Municipality,26.452518566299865,87.15065358595963
+6005,6005,6,dharan,Dharan,धरान,Submetropolitan City,26.80092439263363,87.27450419194452
+6006,6006,6,duhabimun,Duhabi,दुहवी,Municipality,26.554563592502788,87.2464965242467
+6007,6007,6,gadhimun,Gadhi,गढी,Rural Municipality,26.5606788171683,87.19672353999539
+6008,6008,6,harinagaramun,Harinagar,हरिनगर,Rural Municipality,26.498813546984085,87.11346389956697
+6009,6009,6,inaruwamun,Inaruwa,इनरुवा,Municipality,26.607115889285442,87.16242541190489
+6010,6010,6,itaharimun,Itahari,इटहरी,Submetropolitan City,26.67276416968107,87.265018064324
+6011,6011,6,koshimun,Koshi,कोशी,Rural Municipality,26.56714343172699,87.0072000954264
+6012,6012,6,ramdhunimun,Ramdhuni,रामधुनी,Municipality,26.68763432925855,87.18064139435654
+6099,6099,6,muni-6099,Koshi Tappu Wildlife Reserve,कोशी टापु वन्यजन्तु आरक्ष,Wildlife Reserve,26.652565340380974,87.02319900129521
+7001,7001,7,choubisemun,Chaubise,चौबिसे,Rural Municipality,26.9142195069321,87.47508009884316
+7002,7002,7,chhatharjorpatimun,Chhathar Jorpati,छथर जोरपाटी,Rural Municipality,27.02675855885569,87.38795098869879
+7003,7003,7,dhankutamun,Dhankuta,धनकुटा,Municipality,26.983257910629447,87.32841461756054
+7004,7004,7,khalsachhintangshahidbhumimun,Shahidbhumi,सहिदभूमि,Rural Municipality,26.954917053979578,87.21631757165184
+7005,7005,7,mahalaxmimundhankuta,Mahalaxmi,महालक्ष्मी,Municipality,27.137050785092086,87.33013836063165
+7006,7006,7,pakhribasmun,Pakhribas,पाख्रीबास,Municipality,27.052543538010294,87.25188476036243
+7007,7007,7,sangurigadhimun,Sangurigadhi,साँगुरीगढी,Rural Municipality,26.89613828659958,87.30747366232052
+8001,8001,8,aathraimun,Aathrai,आठराई,Rural Municipality,27.214303273468204,87.66114957776894
+8002,8002,8,chhatharmun,Chhathar,छथर,Rural Municipality,27.040390654488494,87.47911392461637
+8003,8003,8,laliguransmun,Laligurans,लालीगुराँस,Municipality,27.127991575912933,87.44813012883617
+8004,8004,8,menchhayayemmun,Menchayam,मेन्छयायेम,Rural Municipality,27.244228830682538,87.52090063998794
+8005,8005,8,myanglungmun,Myanglung,म्याङलुङ,Municipality,27.138794066443342,87.52608810939242
+8006,8006,8,phedapmun,Phedap,फेदाप,Rural Municipality,27.180399835801907,87.58461191530255
+9001,9001,10,bhotkholamun,Bhotkhola,भोटखोला,Rural Municipality,27.7590348859669,87.44875778039611
+9002,9002,10,chainpurmun,Chainpur,चैनपुर,Municipality,27.30525862583703,87.36131881692963
+9003,9003,10,chichilamun,Chichila,चिचिला,Rural Municipality,27.480048587349337,87.231940647282
+9004,9004,10,dharmadevimun,Dharmadevi,धर्मदेवी,Municipality,27.20794091242241,87.34616806993282
+9005,9005,10,khandbarimun,Khandbari,खाँदवारी,Municipality,27.3990443882452,87.1930043938588
+9006,9006,10,madimunsankhuwasabha,Madi,मादी,Municipality,27.257208817763633,87.41563739802825
+9007,9007,10,makalumun,Makalu,मकालु,Rural Municipality,27.684773989831267,87.22505230303466
+9008,9008,10,panchkhapanmun,Panchakhapan,पाँचखपन,Municipality,27.35501514487333,87.30719023806691
+9009,9009,10,savapokharimun,Savapokhari,सभापोखरी,Rural Municipality,27.447498405680093,87.36165481801436
+9010,9010,10,silichongmun,Silichong,सिलीचोङ,Rural Municipality,27.560620226796082,87.05397297003313
+10001,10001,9,aamchowkmun,Aamchowk,आमचोक,Rural Municipality,26.964873266704167,87.02139644209544
+10002,10002,9,arunmun,Arun,अरुण,Rural Municipality,27.18981901873179,87.19654449661081
+10003,10003,9,bhojpurmun,Bhojpur,भोजपुर,Municipality,27.201995335619014,87.05811373206156
+10004,10004,9,hatuwagadhimun,Hatuwagadhi,हतुवागढी,Rural Municipality,27.00416728135024,87.1291087059342
+10005,10005,9,pauwadungmamun,Pauwadungma,पौवादुङमा,Rural Municipality,27.125404106807583,87.14504183513664
+10006,10006,9,ramprasadraimun,Ramprasadrai,रामप्रसादराई,Rural Municipality,27.085257313917044,87.0213624607
+10007,10007,9,salpasilichhomun,Salpasilichho,साल्पासिलिछो,Rural Municipality,27.39884950088281,87.00329400226921
+10008,10008,9,shadanandamun,Shadananda,षडानन्द,Municipality,27.33004759024964,87.10887059726187
+10009,10009,9,tyamkemaiyummun,Temkemaiyung,टेम्केमैयुङ,Rural Municipality,27.21050590138104,86.9660271026273
+11001,11001,11,thulungdudhkoshimun,Thulung Dudhkoshi,थुलुङ दुधकोशी,Rural Municipality,27.429909574107157,86.6988161198216
+11002,11002,11,dudhkoshimun,Mapya Dudhkoshi,माप्य दुधकोशी,Rural Municipality,27.53331720285439,86.69294558070239
+11003,11003,11,khumbupasanglhamumun,Khumbu Pasanglhamu,खुम्वु पासाङल्हामु,Rural Municipality,27.877545472383176,86.72677003185396
+11004,11004,11,likhupikemun,Likhu Pike,लिखु पिके,Rural Municipality,27.556936265481234,86.43720083825713
+11005,11005,11,mahakulungmun,Mahakulung,माहाकुलुङ,Rural Municipality,27.64476684781446,86.9020906833416
+11006,11006,11,nechasalyanmun,Nechasalyan,नेचासल्यान,Rural Municipality,27.384983114425598,86.60182810939035
+11007,11007,11,solududhkundamun,Solududhkunda,सोलुदुधकुण्ड,Municipality,27.574676493385372,86.57187533201979
+11008,11008,11,sotangmun,Sotang,सोताङ,Rural Municipality,27.49699440906683,86.78686617595446
+12001,12001,13,champadevimun,Champadevi,चम्पादेवी,Rural Municipality,27.310325607733425,86.29147668419918
+12002,12002,13,chishankhugadhimun,Chisankhugadhi,चिशंखुगढी,Rural Municipality,27.307383247182376,86.61450252094302
+12003,12003,13,khijidembamun,Khijidemba,खिजीदेम्वा,Rural Municipality,27.45358816786619,86.36239112074584
+12004,12004,13,likhumunokhaldhunga,Likhu,लिखु,Rural Municipality,27.38093483802931,86.26662373175324
+12005,12005,13,manebhanjyangmun,Manebhanjyang,मानेभन्ज्याङ,Rural Municipality,27.217207801719212,86.4686303123159
+12006,12006,13,molungmun,Molung,मोलुङ,Rural Municipality,27.365482874738984,86.42803829335674
+12007,12007,13,siddhicharanmun,Siddhicharan,सिद्धिचरण,Municipality,27.323665136508005,86.51408042365414
+12008,12008,13,sunkoshimunokhaldhunga,Sunkoshi,सुनकोशी,Rural Municipality,27.269797537167726,86.37243059931141
+13001,13001,12,aiselukharkamun,Ainselukhark,ऐसेलुखर्क,Rural Municipality,27.37198712781233,86.76130212782937
+13002,13002,12,barahapokharimun,Barahapokhari,वराहपोखरी,Rural Municipality,26.93509009604331,86.82316882733001
+13003,13003,12,diprungmun,Diprung Chuichumma,दिप्रुङ चुइचुम्मा,Rural Municipality,27.103880249408988,86.78878926677284
+13004,13004,12,halesituwachungmun,Halesi Tuwachung,हलेसी तुवाचुङ,Municipality,27.166726658661233,86.60399330209121
+13005,13005,12,jantedhungamun,Jantedhunga,जन्तेढुङ्गा,Rural Municipality,26.97348859401397,86.91389619722133
+13006,13006,12,kepilasgadhimun,Kepilasagadhi,केपिलासगढी,Rural Municipality,27.344864048931345,86.88405525252742
+13007,13007,12,khotehangmun,Khotehang,खोटेहाङ,Rural Municipality,27.04823271667467,86.85059681079355
+13008,13008,12,lamidandamun,Rawa Besi,रावा बेसी,Rural Municipality,27.278822848636693,86.71022871633872
+13009,13009,12,rupakotmajhuwagadhimun,Diktel Rupakot Majhuwagadhi,दिक्तेल रुपाकोट मझुवागढी,Municipality,27.233125265668175,86.80263753312457
+13010,13010,12,sakelamun,Sakela,साकेला,Rural Municipality,27.172400529922946,86.88093322594116
+14001,14001,14,belakamun,Belaka,बेलका,Municipality,26.82457849703604,87.05011531102178
+14002,14002,14,chaudandigadhimun,Chaudandigadhi,चौदण्डीगढी,Municipality,26.80880549413736,86.88031113166447
+14003,14003,14,katarimun,Katari,कटारी,Municipality,26.998960662974827,86.3842242810029
+14004,14004,14,rautamaimun,Rautamai,रौतामाई,Rural Municipality,26.98209199825647,86.67121482321997
+14005,14005,14,sunkoshimunudayapur,Limchunbung,लिम्चुङबुङ,Rural Municipality,27.087218376455002,86.64094398104162
+14006,14006,14,taplimun,Tapli,ताप्ली,Rural Municipality,27.078455139688096,86.54298826295934
+14007,14007,14,triyugamun,Triyuga,त्रियुगा,Municipality,26.806982643944444,86.69094015335082
+14008,14008,14,udayapurgadhimun,Udayapurgadhi,उदयपुरगढी,Rural Municipality,26.937788398416306,86.53654259711058
+14099,14099,14,muni-14099,Koshi Tappu Wildlife Reserve,कोशी टापु वन्यजन्तु आरक्ष,Wildlife Reserve,26.71503018028365,86.99861606423813
+15001,15001,16,agnisairkrishnasawaranmun,Agnisair Krishna Savaran,अग्निसाइर कृष्णासवरन,Rural Municipality,26.64716812133527,86.79455389607581
+15002,15002,16,balanbihulmun,Balan Bihul,बलान-बिहुल,Rural Municipality,26.57158368003845,86.51967240639122
+15003,15003,16,belhichapenamun,Rajgadh,राजगढ़,Rural Municipality,26.49547978093762,86.67319214494067
+15004,15004,16,bishnupurmunsaptari,Bishnupur,बिष्णुपुर,Rural Municipality,26.521393978074258,86.70065006239028
+15005,15005,16,bodebarsainmun,Bode Barsain,बोदेबरसाईन,Municipality,26.56450917201016,86.57145726514554
+15006,15006,16,chhinnamastamun,Chhinnamasta,छिन्नमस्ता,Rural Municipality,26.46207957288851,86.73166956040788
+15007,15007,16,dakneshworimun,Dakneshwori,डाक्नेश्वरी,Municipality,26.530241948646243,86.63048483273616
+15008,15008,16,hanumannagarkankalinimun,Hanumannagar Kankalini,हनुमाननगर कङ्‌कालिनी,Municipality,26.51255225078719,86.87630741271239
+15009,15009,16,kanchanrupmun,Kanchanrup,कञ्चनरुप,Municipality,26.636182471660888,86.89828509900062
+15010,15010,16,khadakmun,Khadak,खडक,Municipality,26.640823601992686,86.60466497765023
+15011,15011,16,mahadevamun,Mahadeva,महादेवा,Rural Municipality,26.55070661455616,86.81575513380396
+15012,15012,16,rajbirajmun,Rajbiraj,राजविराज,Municipality,26.535569552487722,86.76546160884469
+15013,15013,16,rupanimun,Rupani,रुपनी,Rural Municipality,26.61272133910749,86.72973278492537
+15014,15014,16,saptakoshimun,Saptakoshi,सप्तकोशी,Municipality,26.710714954657945,86.92736714266123
+15015,15015,16,shambhunathmun,Shambhunath,शम्भुनाथ,Municipality,26.638243351178527,86.682106733291
+15016,15016,16,surungamun,Surunga,सुरुङ्‍गा,Municipality,26.69945782173254,86.53968997473496
+15017,15017,16,tilathikoiladimun,Tilathi Koiladi,तिलाठी कोईलाडी,Rural Municipality,26.48956299257675,86.80615090955841
+15018,15018,16,tirahutmun,Tirahut,तिरहुत,Rural Municipality,26.593352839755696,86.85344792151645
+15099,15099,16,muni-15099,Koshi Tappu Wildlife Reserve,कोशी टापु वन्यजन्तु आरक्ष,Wieldlife Reserve,26.642044585629264,86.97074962884541
+16001,16001,15,anarmamun,Arnama,अर्नमा,Rural Municipality,26.696204711797368,86.2883595555365
+16002,16002,15,aurahimunsiraha,Aurahi,औरही,Rural Municipality,26.642293064843216,86.30663832851587
+16003,16003,15,bariyapattimun,Bariyarpatti,बरियारपट्टी,Rural Municipality,26.630308631047967,86.36712916330454
+16004,16004,15,bhagwanpurmun,Bhagawanpur,भगवानपुर,Rural Municipality,26.5861661151765,86.47196899763739
+16005,16005,15,bishnupurmunsiraha,Bishnupur,विष्णुपुर,Rural Municipality,26.728932158991228,86.2513247778174
+16006,16006,15,dhangadhimaimun,Dhangadhimai,धनगढीमाई,Municipality,26.810763494109608,86.41376322446955
+16007,16007,15,golbazarmun,Golbazar,गोलबजार,Municipality,26.81478158475833,86.34391730300196
+16008,16008,15,kalyanpurmun,Kalyanpur,कल्याणपुर,Municipality,26.76055524344578,86.19971542472838
+16009,16009,15,karjanhamun,Karjanha,कर्जन्हा,Municipality,26.868246610892204,86.17953757079016
+16010,16010,15,lahanmun,Lahan,लहान,Municipality,26.756802051539818,86.48123664927408
+16011,16011,15,laxmipurpatarimun,Laxmipur Patari,लक्ष्मीपुर पतारी,Rural Municipality,26.668880386037756,86.4124549820856
+16012,16012,15,mirchaiyamun,Mirchaiya,मिर्चैयाँ,Municipality,26.83535987391481,86.25760605181807
+16013,16013,15,narahamun,Naraha,नरहा,Rural Municipality,26.775199976536985,86.2798669698264
+16014,16014,15,nawarajpurmun,Nawarajpur,नवराजपुर,Rural Municipality,26.607965128394817,86.43276639307177
+16015,16015,15,sakhuwanankarkattimun,Sakhuwanankarkatti,सखुवानन्कारकट्टी,Rural Municipality,26.636869124846335,86.46929958693592
+16016,16016,15,sirahamun,Siraha,सिरहा,Municipality,26.64748706849009,86.21959564538852
+16017,16017,15,sukhipurmun,Sukhipur,सुखीपुर,Municipality,26.696697231061314,86.3503038025811
+17001,17001,17,aurahimundhanusha,Aaurahi,औरही,Rural Municipality,26.711849205026642,86.01576181979226
+17002,17002,17,bateshwormun,Bateshwor,बटेश्वर,Rural Municipality,26.885122227120526,85.92281162194968
+17003,17003,17,bidehamun,Bideha,विदेह,Municipality,26.67901328023909,86.0604391990308
+17004,17004,17,kshireshwornathmun,Kshireshwornath,क्षिरेश्वरनाथ,Municipality,26.846579970459832,85.9734279186781
+17005,17005,17,dhanaujimun,Dhanauji,धनौजी,Rural Municipality,26.67733456223857,85.98328316879575
+17006,17006,17,dhanushadhammun,Dhanusadham,धनुषाधाम,Municipality,26.874248948336934,86.0431403278209
+17007,17007,17,ganeshmancharnathmun,Ganeshman Charnath,गणेशमान चारनाथ,Municipality,26.939341388838073,86.12338368355594
+17008,17008,17,hansapurmun,Hansapur,हंसपुर,Municipality,26.758069640027465,86.02759786790438
+17009,17009,17,janaknandinimun,Janaknandani,जनकनन्दिनी,Rural Municipality,26.644672930191017,86.13379707085669
+17010,17010,17,janakpurmun,Janakpurdham,जनकपुरधाम,Submetropolitan City,26.72577239446485,85.93437545503625
+17011,17011,17,kamalamun,Kamala,कमला,Municipality,26.69960853218928,86.15597305217408
+17012,17012,17,laxminiyamun,Lakshminiya,लक्ष्मीनिया,Rural Municipality,26.798226525206523,85.93424287605525
+17013,17013,17,mithilamun,Mithila,मिथिला,Municipality,26.979098581489502,85.96482730052138
+17014,17014,17,mithilabiharimun,Mithila Bihari,मिथिला बिहारी,Municipality,26.797513836673712,86.00114273892832
+17015,17015,17,mukhiyapattimusaharmiyamun,Mukhiyapatti Musaharmiya,मुखियापट्टी मुसहरमिया,Rural Municipality,26.604291922569857,85.87857354526905
+17016,17016,17,nagrainmun,Nagarain,नगराईन,Municipality,26.644425261683914,85.9246225645809
+17017,17017,17,sabailamun,Sabaila,सबैला,Municipality,26.798799160657733,86.10230028019448
+17018,17018,17,shahidnagarmun,Sahidnagar,शहीदनगर,Municipality,26.73507874839535,86.10684081502022
+18001,18001,18,aurahimunmahottari,Aurahi,औरही,Municipality,26.865964865246152,85.80074409187928
+18002,18002,18,balwamun,Balwa,बलवा,Municipality,26.76853719726402,85.81948110662921
+18003,18003,18,bardibasmun,Bardibas,बर्दिबास,Municipality,27.036061768186634,85.85534241754173
+18004,18004,18,bhagahamun,Bhangaha,भँगाहा,Municipality,26.849428532804986,85.87213489952481
+18005,18005,18,ekdaramun,Ekdara,एकडारा,Rural Municipality,26.68746312369754,85.76502706389886
+18006,18006,18,gaushalamun,Gaushala,गौशाला,Municipality,26.94954410934569,85.78159434842708
+18007,18007,18,jaleshwormun,Jaleswor,जलेश्वर,Municipality,26.646709917800415,85.79962664818788
+18008,18008,18,loharpattimun,Loharpatti,लोहरपट्टी,Municipality,26.7695948365122,85.86511745025382
+18009,18009,18,mahottarimun,Mahottari,महोत्तरी,Rural Municipality,26.703494549398297,85.81176561310458
+18010,18010,18,manarashiswamun,Manra Siswa,मनरा शिसवा,Municipality,26.72476998714949,85.75339161829204
+18011,18011,18,matihanimun,Matihani,मटिहानी,Municipality,26.642829418224004,85.85989304534175
+18012,18012,18,pipramun,Pipra,पिपरा,Rural Municipality,26.694454186467343,85.8684581320866
+18013,18013,18,ramgopalpurmun,Ramgopalpur,रामगोपालपुर,Municipality,26.810063452806748,85.7836161110084
+18014,18014,18,samsimun,Samsi,सम्सी,Rural Municipality,26.81279514120898,85.73526972372909
+18015,18015,18,sonmamun,Sonama,सोनमा,Rural Municipality,26.86700354688775,85.72299789757014
+19001,19001,19,bagmatimunsarlahi,Bagmati,बागमती,Municipality,27.0777370936382,85.4772433946535
+19002,19002,19,balramun,Balara,बलरा,Municipality,26.795306907529877,85.36873145897607
+19003,19003,19,barhathwamun,Barahathawa,बरहथवा,Municipality,26.98179614623015,85.45380207593347
+19004,19004,19,basbariyamun,Basbariya,बसबरीया,Rural Municipality,26.926056095427768,85.43937465129652
+19005,19005,19,bishnumun,Bishnu,विष्णु,Rural Municipality,26.815449212002406,85.47269397659275
+19006,19006,19,brahmapurimun,Brahmapuri,ब्रह्मपुरी,Rural Municipality,26.89026772692814,85.60990547152375
+19007,19007,19,chakraghattamun,Chakraghatta,चक्रघट्टा,Rural Municipality,26.89999312009228,85.50982774228562
+19008,19008,19,chandranagarmun,Chandranagar,चन्द्रनगर,Rural Municipality,26.93754702452161,85.60054713959347
+19009,19009,19,dhankaulmun,Dhankaul,धनकौल,Rural Municipality,26.8830777854521,85.40925418324723
+19010,19010,19,godaitamun,Godaita,गोडैता,Municipality,26.844414821921706,85.4456702422499
+19011,19011,19,haripurmun,Haripur,हरिपुर,Municipality,27.011273406090712,85.54846832162976
+19012,19012,19,haripurwamun,Haripurwa,हरिपुर्वा,Municipality,26.914715700470374,85.68691408598332
+19013,19013,19,harionmun,Harion,हरिवन,Municipality,27.100641500116613,85.57424481640062
+19014,19014,19,ishworpurmun,Ishworpur,ईश्वरपुर,Municipality,27.00935086989303,85.6939443609147
+19015,19015,19,kawilasimun,Kawilasi,कविलासी,Municipality,26.941122897057863,85.53686748258716
+19016,19016,19,kaudenamun,Kaudena,कौडेना,Rural Municipality,26.85878883022808,85.50729032309769
+19017,19017,19,lalbandimun,Lalbandi,लालबन्दी,Municipality,27.10290856225777,85.68904014419991
+19018,19018,19,malangwamun,Malangwa,मलंगवा,Municipality,26.858809996380455,85.54787157618654
+19019,19019,19,parsamun,Parsa,पर्सा,Rural Municipality,26.873714300739902,85.65388242731113
+19020,19020,19,ramnagarmun,Ramnagar,रामनगर,Rural Municipality,26.838188597244187,85.38160664033704
+20001,20001,20,dudhaulimun,Dudhouli,दुधौली,Municipality,27.032628508348964,86.23876082265126
+20002,20002,20,ghyanglekhmun,Ghyanglekh,घ्याङलेख,Rural Municipality,27.343391643593908,85.78627721774886
+20003,20003,20,golanjormun,Golanjor,गोलन्जोर,Rural Municipality,27.252220688887245,86.0675968034201
+20004,20004,20,hariharpurgadhimun,Hariharpurgadhi,हरिहरपुरगढी,Rural Municipality,27.251675803972546,85.54107741288541
+20005,20005,20,kamalamaimun,Kamalamai,कमलामार्इ,Municipality,27.187845631465844,85.93063021082966
+20006,20006,20,marinmun,Marin,मरिण,Rural Municipality,27.255397992808593,85.697326851862
+20007,20007,20,phikkalmun,Phikkal,फिक्कल,Rural Municipality,27.186980967452516,86.28613998527243
+20008,20008,20,sunkoshimunsindhuli,Sunkoshi,सुनकोशी,Rural Municipality,27.379676087632102,85.88149960861405
+20009,20009,20,tinpatanmun,Tinpatan,तीनपाटन,Rural Municipality,27.13388527514039,86.13218735375307
+21001,21001,21,dorambamun,Doramba,दोरम्बा,Rural Municipality,27.54942028003473,85.92120411974706
+21002,21002,21,gokulgangamun,Gokulganga,गोकुलगङ्गा,Rural Municipality,27.576397684842508,86.2642794743292
+21003,21003,21,khandadevimun,Khandadevi,खाँडादेवी,Rural Municipality,27.438212221309726,85.94304798746461
+21004,21004,21,likhutamakoshimun,Likhu Tamakoshi,लिखु तामाकोशी,Rural Municipality,27.439344178233807,86.1832746336586
+21005,21005,21,manthalimun,Manthali,मन्थली,Municipality,27.408812631443332,86.06437291002327
+21006,21006,21,ramechhapmun,Ramechhap,रामेछाप,Municipality,27.3161591924008,86.14646934984684
+21007,21007,21,sunapatimun,Sunapati,सुनापति,Rural Municipality,27.49575838971833,85.85587234263254
+21008,21008,21,umakundamun,Umakunda,उमाकुण्ड,Rural Municipality,27.660969895587712,86.42243288691164
+22001,22001,22,baiteshwormun,Baiteshwor,वैतेश्वर,Rural Municipality,27.63436273732908,86.12823121938186
+22002,22002,22,bhimeshwormun,Bhimeshwor,भीमेश्वर,Municipality,27.687083548013796,86.01806083627322
+22003,22003,22,bigumun,Bigu,विगु,Rural Municipality,27.935636983590022,86.15871758298346
+22004,22004,22,gaurishankarmun,Gaurishankar,गौरीशंकर,Rural Municipality,27.823557633026464,86.34343328736811
+22005,22005,22,jirimun,Jiri,जिरी,Municipality,27.663564401173115,86.28309064186847
+22006,22006,22,kalinchowkmun,Kalinchok,कालिन्चोक,Rural Municipality,27.74975003615778,86.08848701020824
+22007,22007,22,melungmun,Melung,मेलुङ,Rural Municipality,27.54425291450458,86.0434232128298
+22008,22008,22,shailungmun,Sailung,शैलुङ,Rural Municipality,27.618111457589702,85.97946165224272
+22009,22009,22,tamakoshimun,Tamakoshi,तामाकोशी,Rural Municipality,27.545613180149857,86.1217480788235
+23001,23001,24,balephimun,Balephi,बलेफी,Rural Municipality,27.781233340374094,85.80359914731353
+23002,23002,24,bahrabisemun,Barhabise,बाह्रविसे,Municipality,27.821772478807212,85.90010912899756
+23003,23003,24,bhotekoshimun,Bhotekoshi,भोटेकोशी,Rural Municipality,27.918085332007227,85.93622448197604
+23004,23004,24,chautarasangachowkgadhimun,Chautara Sangachokgadhi,चौतारा साँगाचोकगढी,Municipality,27.757954074006705,85.71978147602815
+23005,23005,24,helambumun,Helambu,हेलम्बु,Rural Municipality,28.000493050365606,85.52816926885505
+23006,23006,24,indrawatimun,Indrawati,ईन्द्रावती,Rural Municipality,27.78396064697998,85.6389946720484
+23007,23007,24,jugalmun,Jugal,जुगल,Rural Municipality,28.015490220644214,85.79108507481781
+23008,23008,24,lisankhupakharmun,Lisangkhu Pakhar,लिसंखु पाखर,Rural Municipality,27.673695009151615,85.87576875946762
+23009,23009,24,melamchimun,Melamchi,मेलम्ची,Municipality,27.82649673699201,85.54086094511635
+23010,23010,24,panchpokharithangpalmun,Panchpokhari Thangpal,पाँचपोखरी थाङपाल,Rural Municipality,28.013604885888867,85.64347922706821
+23011,23011,24,sunkoshimunsindhupalchowk,Sunkoshi,सुनकोशी,Rural Municipality,27.709526448706875,85.806929454414
+23012,23012,24,tripurasundarimunsindhupalchowk,Tripurasundari,त्रिपुरासुन्दरी,Rural Municipality,27.752879260420332,85.94529426367791
+24001,24001,30,banepamun,Banepa,बनेपा,Municipality,27.648341425370454,85.51361593544274
+24002,24002,30,bethanchowkmun,Bethanchowk,बेथानचोक,Rural Municipality,27.50703449528289,85.49598878463004
+24003,24003,30,bhumlumun,Bhumlu,भुम्लु,Rural Municipality,27.636322074492174,85.74575178047539
+24004,24004,30,chaurideuralimun,Chaurideurali,चौंरीदेउराली,Rural Municipality,27.5808108842169,85.80512721916637
+24005,24005,30,dhulikhelmun,Dhulikhel,धुलिखेल,Municipality,27.617968031784084,85.57227898142388
+24006,24006,30,khanikholamun,Khanikhola,खानीखोला,Rural Municipality,27.428756877472154,85.4967538646029
+24007,24007,30,mahabharatmun,Mahabharat,महाभारत,Rural Municipality,27.392395845032592,85.62166937795615
+24008,24008,30,mandandeupurmun,Mandandeupur,मण्डनदेउपुर,Municipality,27.7102219051168,85.59866845489208
+24009,24009,30,namobuddhamun,Namobuddha,नमोबुद्ध,Municipality,27.55322511571306,85.63978934638348
+24010,24010,30,panautimun,Panauti,पनौती,Municipality,27.577256663808953,85.47827187752432
+24011,24011,30,panchkhalmun,Panchkhal,पाँचखाल,Municipality,27.63698150863706,85.63862387506121
+24012,24012,30,roshimun,Roshi,रोशी,Rural Municipality,27.470431564901865,85.67118523045609
+24013,24013,30,temalmun,Temal,तेमाल,Rural Municipality,27.509665616819987,85.75713436610586
+25001,25001,28,bagmatimunlalitpur,Bagmati,वाग्मती,Rural Municipality,27.484318805517212,85.30411283850194
+25002,25002,28,godawarimunlalitpur,Godawari,गोदावरी,Municipality,27.58456089361849,85.3355822285523
+25003,25003,28,konjyosommun,Konjyosom,कोन्ज्योसोम,Rural Municipality,27.530474358076816,85.35024096331719
+25004,25004,28,lalitpurmun,Lalitpur,ललितपुर,Metropolitan City,27.65059945505367,85.31574657270446
+25005,25005,28,mahalaxmimunlalitpur,Mahalaxmi,महालक्ष्मी,Municipality,27.63508697870795,85.38023575843818
+25006,25006,28,mahankalmun,Mahankal,महाङ्काल,Rural Municipality,27.487752342222144,85.39884140581788
+26001,26001,29,bhaktapurmun,Bhaktapur,भक्तपुर,Municipality,27.675017765984723,85.42961727474352
+26002,26002,29,changunarayanmun,Changunarayan,चाँगुनारायण,Municipality,27.69626840747317,85.46272783458566
+26003,26003,29,madhyapurthimimun,Madhyapur Thimi,मध्यपुर थिमि,Municipality,27.682508396081907,85.38153689216587
+26004,26004,29,suryabinayakmun,Suryabinayak,सूर्यविनायक,Municipality,27.649272759427884,85.42546525142679
+27001,27001,27,budhanilkanthamun,Budhanilkantha,बुढानीलकण्ठ,Municipality,27.772306087206783,85.36228522220024
+27002,27002,27,chandragirimun,Chandragiri,चन्द्रागिरि,Municipality,27.68688537933637,85.2295513743239
+27003,27003,27,dakshinkalimun,Dakshinkali,दक्षिणकाली,Municipality,27.61621686685688,85.26113870286386
+27004,27004,27,gokarneshwormun,Gokarneshwor,गोकर्णेश्वर,Municipality,27.77394252939076,85.41397020346483
+27005,27005,27,kageshworimanoharamun,Kageshwori Manahora,कागेश्वरी मनोहरा,Municipality,27.735163344778055,85.41926836976558
+27006,27006,27,kathmandu,Kathmandu,काठमाडौँ,Metropolitan City,27.709023432456895,85.32727724898942
+27007,27007,27,kirtipurmun,Kirtipur,कीर्तिपुर,Municipality,27.666789956963008,85.27515324366072
+27008,27008,27,nagarjunmun,Nagarjun,नागार्जुन,Municipality,27.727294129231296,85.26139008787344
+27009,27009,27,shankharapurmun,Shankharapur,शंखरापुर,Municipality,27.753562013067544,85.49904538543808
+27010,27010,27,tarakeshwormunkathmandu,Tarakeshwor,तारकेश्वर,Municipality,27.777744577266326,85.29706174530592
+27011,27011,27,tokhamun,Tokha,टोखा,Municipality,27.77539895918779,85.33021381623813
+28001,28001,25,belkotgadhimun,Belkotgadhi,बेलकोटगढी,Municipality,27.824968691249367,85.12286518943999
+28002,28002,25,bidurmun,Bidur,विदुर,Municipality,27.925868921501536,85.13607411896302
+28003,28003,25,dupcheshwormun,Dupcheshwar,दुप्चेश्वर,Rural Municipality,27.93802595185437,85.42628610763575
+28004,28004,25,kakanimun,Kakani,ककनी,Rural Municipality,27.818482597860555,85.23120013969152
+28005,28005,25,kispangmun,Kispang,किस्पाङ,Rural Municipality,28.0316603759925,85.12538762878715
+28006,28006,25,likhumunnuwakot,Likhu,लिखु,Rural Municipality,27.89298755172183,85.22425562197355
+28007,28007,25,meghangmun,Meghang,म्यागङ,Rural Municipality,27.98860546737456,85.05630066640735
+28008,28008,25,panchakanyamun,Panchakanya,पञ्चकन्या,Rural Municipality,27.8940805253854,85.31475530658984
+28009,28009,25,shivapurimun,Shivapuri,शिवपुरी,Rural Municipality,27.852648212593035,85.37499568682557
+28010,28010,25,suryagadhimun,Suryagadhi,सूर्यगढी,Rural Municipality,27.945382680835394,85.2525988832193
+28011,28011,25,tadimun,Tadi,तादी,Rural Municipality,27.956218095131817,85.32970153147488
+28012,28012,25,tarakeshwormunnuwakot,Tarkeshwar,तारकेश्वर,Rural Municipality,27.88966680048774,85.03926495957882
+28088,28088,25,muni-28088,Shivapuri Watershed and Wildlife Reserve,शिवपुरी जलाधार तथा वन्यजन्तु आरक्ष,Watershed and Wildlife Reserve,27.81862015015047,85.36537795890914
+28099,28099,25,muni-28099,Langtang National Park,लाङ्टाङ राष्ट्रिय निकुन्ज,National Park,28.023477424576424,85.4386688802344
+29001,29001,23,gosaikundamun,Gosaikunda,गोसाईकुण्ड,Rural Municipality,28.21228552400856,85.50734351475305
+29002,29002,23,kalikamunrasuwa,Kalika,कालिका,Rural Municipality,28.027185965961134,85.22204152175705
+29003,29003,23,naukundamun,Naukunda,नौकुण्ड,Rural Municipality,28.02513634922499,85.30467460992074
+29004,29004,23,aamachhodingmomun,Aamachhodingmo,आमाछोदिङमो,Rural Municipality,28.215507461727967,85.25092238127546
+29005,29005,23,uttargayamun,Uttargaya,उत्तरगया,Rural Municipality,28.087388375259387,85.18393600848678
+30001,30001,26,benighatrorangmun,Benighat Rorang,बेनीघाट रोराङ,Rural Municipality,27.756397930739553,84.7664759045785
+30002,30002,26,dhunibeshimun,Dhunibeshi,धुनिवेशी,Municipality,27.729715266762902,85.17982428298072
+30003,30003,26,gajurimun,Gajuri,गजुरी,Rural Municipality,27.749569176437365,84.9032110284607
+30004,30004,26,galchhimun,Galchi,गल्छी,Rural Municipality,27.79296733422836,84.98763539769303
+30005,30005,26,gangajamunamun,Gangajamuna,गङ्गाजमुना,Rural Municipality,28.08644437839277,84.92984285935881
+30006,30006,26,jwalamukhimun,Jwalamukhi,ज्वालामूखी,Rural Municipality,27.923403459078898,84.79193693728693
+30007,30007,26,khaniyabasmun,Khaniyabash,खनियाबास,Rural Municipality,28.082336060918678,85.04256547911571
+30008,30008,26,netrawatidabjongmun,Netrawati Dabjong,नेत्रावती डबजोङ,Rural Municipality,27.986687650336115,84.97160241247028
+30009,30009,26,neelakanthamun,Neelakantha,नीलकण्ठ,Municipality,27.918863100056626,84.91955331595442
+30010,30010,26,rubivalleymun,Ruby Valley,रुवी भ्याली,Rural Municipality,28.22213747013595,85.09120210788845
+30011,30011,26,siddhalekmun,Siddhalek,सिद्धलेक,Rural Municipality,27.84255862641079,84.84535325343445
+30012,30012,26,thakremun,Thakre,थाक्रे,Rural Municipality,27.738305507518557,85.06455044886556
+30013,30013,26,tripurasundarimundhading,Tripurasundari,त्रिपुरासुन्दरी,Rural Municipality,28.021805855261583,84.85804032065998
+31001,31001,31,bagmatimunmakawanpur,Bagmati,बागमती,Rural Municipality,27.30481100599331,85.39789874073219
+31002,31002,31,bakaiyamun,Bakaiya,बकैया,Rural Municipality,27.33247487326434,85.25281615973402
+31003,31003,31,bhimphedimun,Bhimphedi,भिमफेदी,Rural Municipality,27.527813825189902,85.10444284405938
+31004,31004,31,hetaudamun,Hetauda,हेटौँडा,Submetropolitan City,27.41592885305367,85.02721872268827
+31005,31005,31,indrasarowarmun,Indrasarowar,इन्द्रसरोवर,Rural Municipality,27.593619845247307,85.19595348496914
+31006,31006,31,kailashmun,Kailash,कैलाश,Rural Municipality,27.609524587039335,84.94931669136135
+31007,31007,31,makawanpurgadhimun,Makawanpurgadhi,मकवानपुरगढी,Rural Municipality,27.44525260355668,85.13690832892603
+31008,31008,31,manaharimun,Manahari,मनहरी,Rural Municipality,27.472569561210566,84.85137628636005
+31009,31009,31,raksirangmun,Raksirang,राक्सिराङ्ग,Rural Municipality,27.59867346821332,84.83791405148568
+31010,31010,31,thahamun,Thaha,थाहा,Municipality,27.65156287440363,85.08608485978316
+31088,31088,31,muni-31088,Parsa National Park,पर्सा राष्ट्रिय निकुन्ज,Wildlife Reserve,27.495228785832303,84.77130508143522
+31099,31099,31,muni-31099,Chitwan National Park,चितवन राष्ट्रिय निकुञ्ज,National Park,27.492619536520866,84.70624757629025
+32001,32001,32,baudhimaimun,Baudhimai,बौधीमाई,Municipality,26.89057183373849,85.21873090695203
+32002,32002,32,brindawanmun,Brindaban,बृन्दावन,Municipality,27.04443482848959,85.3957383757168
+32003,32003,32,chandrapurmun,Chandrapur,चन्द्रपुर,Municipality,27.13891853923039,85.36820118272279
+32004,32004,32,dewahigonahimun,Dewahhi Gonahi,देवाही गोनाही,Municipality,26.932042003238458,85.25920682200018
+32005,32005,32,durgabhagawatimun,Durga Bhagwati,दुर्गा भगवती,Rural Municipality,26.83836669850486,85.32252185003927
+32006,32006,32,gadhimaimun,Gadhimai,गढीमाई,Municipality,26.942310342032133,85.36778059346496
+32007,32007,32,garudamun,Garuda,गरुडा,Municipality,26.953842477621272,85.31650789448865
+32008,32008,32,gaurmun,Gaur,गौर,Municipality,26.778214138064726,85.27477021857963
+32009,32009,32,gujaramun,Gujara,गुजरा,Municipality,27.104939430760655,85.26957759976507
+32010,32010,32,ishnathmun,Ishanath,ईशनाथ,Municipality,26.79345675123308,85.21340813502667
+32011,32011,32,katahariyamun,Katahariya,कटहरिया,Municipality,26.995648061545417,85.25017991849543
+32012,32012,32,madhavnarayanmun,Madhav Narayan,माधव नारायण,Municipality,26.890934278151402,85.3294362729296
+32013,32013,32,maulapurmun,Maulapur,मौलापुर,Municipality,26.929775648896275,85.20124313373863
+32014,32014,32,parohamun,Paroha,परोहा,Municipality,26.854800541832468,85.23482328298343
+32015,32015,32,phatuwabijaypurmun,Phatuwa Bijayapur,फतुवाबिजयपुर,Municipality,27.020381339250857,85.20344867322662
+32016,32016,32,rajdevimun,Rajdevi,राजदेवी,Municipality,26.77783527250645,85.31520973368352
+32017,32017,32,rajpurmunrautahat,Rajpur,राजपुर,Municipality,26.816948141269588,85.25587224921553
+32018,32018,32,yamunamaimun,Yemunamai,यमुनामाई,Rural Municipality,26.84556582621088,85.29683626939115
+33001,33001,33,aadarshakotwalmun,Adarshkotwal,आदर्श कोटवाल,Rural Municipality,26.944877000569974,85.14195400616735
+33002,33002,33,baragadhimun,Baragadhi,बारागढी,Rural Municipality,26.996558480122996,85.13617465973701
+33003,33003,33,bishrampurmun,Bishrampur,विश्रामपुर,Rural Municipality,26.987535594429783,84.9079339907388
+33004,33004,33,devtalmun,Devtal,देवताल,Rural Municipality,26.943759791359607,85.0047410072561
+33005,33005,33,jeetpursimaramun,Jitpur Simara,जीतपुर सिमरा,Submetropolitan City,27.200594590838868,85.00847428449086
+33006,33006,33,kalaiyamun,Kalaiya,कलैया,Submetropolitan City,27.028954330448887,85.00937157269544
+33007,33007,33,karaiyamaimun,Karaiyamai,करैयामाई,Rural Municipality,27.036951003185113,85.09638463563167
+33008,33008,33,kolhabimun,Kolhabi,कोल्हवी,Municipality,27.104202763090978,85.14550122388373
+33009,33009,33,mahagadimaimun,Mahagadhimai,महागढीमाई,Municipality,26.98251040432878,85.05782452141665
+33010,33010,33,nijgadhmun,Nijgadh,निजगढ,Municipality,27.23433573634956,85.13738520119352
+33011,33011,33,pachrautamun,Pacharauta,पचरौता,Municipality,26.89596298193746,85.07525326112739
+33012,33012,33,parwanipurmun,Parwanipur,परवानीपुर,Rural Municipality,27.056377058704076,84.93122380258693
+33013,33013,33,phetamun,Pheta,फेटा,Rural Municipality,27.00026540023672,84.94337373140884
+33014,33014,33,prasaunimun,Prasauni,प्रसौनी,Rural Municipality,27.047362163522866,84.95287987355024
+33015,33015,33,simraungadhmun,Simraungadh,सिम्रौनगढ,Municipality,26.89608856471896,85.13553367542377
+33016,33016,33,suwarnamun,Suwarna,सुवर्ण,Rural Municipality,26.918500332772748,85.03935265968995
+33099,33099,33,muni-33099,Parsa National Park,पर्सा राष्ट्रिय निकुन्ज,Wildlife Reserve,27.280093126414016,84.96763347956872
+34001,34001,34,bahudarmaimun,Bahudaramai,बहुदरमाई,Municipality,27.082925129786883,84.82733941197658
+34002,34002,34,bindabasinimun,Bindabasini,बिन्दबासिनी,Rural Municipality,27.035710720738418,84.79419459262314
+34003,34003,34,birgunjmun,Birgunj,वीरगंज,Metropolitan City,27.08274739398115,84.89386668949518
+34004,34004,34,chhipaharmaimun,Chhipaharmai,छिपहरमाई,Rural Municipality,27.058674750956023,84.67141233160659
+34005,34005,34,dhobinimun,Dhobini,धोबीनी,Rural Municipality,27.097077973182785,84.69399535309248
+34006,34006,34,jagarnathpurmun,Jagarnathpur,जगरनाथपुर,Rural Municipality,27.13934797588044,84.72304465928313
+34007,34007,34,jirabhawanimun,Jirabhawani,जिराभवानी,Rural Municipality,27.200251254196875,84.73228463864707
+34008,34008,34,kalikamaimun,Kalikamai,कालिकामाई,Rural Municipality,27.066016729294077,84.72645619164246
+34009,34009,34,pakahamainpurmun,Pakaha Mainpur,पकहाँ मैनपुर,Rural Municipality,27.028195243403562,84.7355100477778
+34010,34010,34,parsagadhimun,Parsagadhi,पर्सागढी,Municipality,27.171023471765793,84.88952411259923
+34011,34011,34,paterwasugaulimun,Paterwa Sugauli,पटेर्वा सुगौली,Rural Municipality,27.19324310047889,84.79020994347383
+34012,34012,34,pokhariyamun,Pokhariya,पोखरिया,Municipality,27.0771690475682,84.76368675151903
+34013,34013,34,sakhuwaprasaunimun,Sakhuwa Prasauni,सखुवा प्रसौनी,Rural Municipality,27.166728457631205,84.82559021222231
+34014,34014,34,thorimun,Thori,ठोरी,Rural Municipality,27.32080806097562,84.63474713474181
+34099,34099,34,muni-34099,Chitwan National Park,चितवन राष्ट्रिय निकुन्ज,National Park,27.34318301043589,84.77983287255043
+35001,35001,35,bharatpurmun,Bharatpur,भरतपुर,Metropolitan City,27.65290489670769,84.38414657735042
+35002,35002,35,ichchhakamanamun,Ichchhakamana,इच्छाकामना,Rural Municipality,27.802665197948055,84.59124784526335
+35003,35003,35,kalikamunchitwan,Kalika,कालिका,Municipality,27.70977363945519,84.58622193016683
+35004,35004,35,khairahanimun,Khairahani,खैरहनी,Municipality,27.60575823863787,84.57118542209622
+35005,35005,35,madimunchitwan,Madi,माडी,Municipality,27.420634592022132,84.37118224522679
+35006,35006,35,raptimunchitwan,Rapti,राप्ती,Municipality,27.64940632745406,84.68966018042083
+35007,35007,35,ratnanagarmun,Ratnanagar,रत्ननगर,Municipality,27.619152424687197,84.51393887409917
+35099,35099,35,muni-35099,Chitwan National Park,चितवन राष्ट्रिय निकुन्ज,National Park,27.511549422691367,84.3411870062625
+36001,36001,44,aarughatmun,Aarughat,आरूघाट,Rural Municipality,28.12067396642453,84.85017647061328
+36002,36002,44,ajirkotmun,Ajirkot,अजिरकोट,Rural Municipality,28.237075992881007,84.68152675954471
+36003,36003,44,bhimsenmun,BhimsenThapa,भिमसेनथापा,Rural Municipality,28.0117456561523,84.74040105095874
+36004,36004,44,chumanuwrimun,Chum Nubri,चुमनुव्री,Rural Municipality,28.533755160191856,84.83063861392927
+36005,36005,44,dharchemun,Dharche,धार्चे,Rural Municipality,28.304694470044502,84.92502022637201
+36006,36006,44,gandakimun,Gandaki,गण्डकी,Rural Municipality,27.859321625576822,84.70753666738524
+36007,36007,44,gorkhamun,Gorkha,गोरखा,Municipality,27.98293339450737,84.59934835764359
+36008,36008,44,palungtarmun,Palungtar,पालुङटार,Municipality,28.01032753247788,84.50616792102097
+36009,36009,44,shahidlakhanmun,Sahid Lakhan,शहिद लखन,Rural Municipality,27.92621498963495,84.63339570419012
+36010,36010,44,siranchowkmun,Siranchok,सिरानचोक,Rural Municipality,28.09125645837181,84.60115892182881
+36011,36011,44,sulikotmun,Barpak Sulikot,बारपाक सुलिकोट,Rural Municipality,28.162620397342355,84.73354606016471
+37001,37001,45,besishaharmun,Besishahar,बेसीशहर,Municipality,28.21745407360888,84.38038913637065
+37002,37002,45,dordimun,Dordi,दोर्दी,Rural Municipality,28.29273798086481,84.54612060054393
+37003,37003,45,dudhpokharimun,Dudhpokhari,दूधपोखरी,Rural Municipality,28.21609215802466,84.58626952454401
+37004,37004,45,kwholasotharmun,Kwholasothar,क्व्होलासोथार,Rural Municipality,28.29155815938348,84.25147355056177
+37005,37005,45,madhyanepalmun,MadhyaNepal,मध्यनेपाल,Municipality,28.149598479171026,84.26195116517972
+37006,37006,45,marsyangdimun,Marsyangdi,मर्स्याङदी,Rural Municipality,28.384473773011077,84.41625579030271
+37007,37007,45,rainasmun,Rainas,राइनास,Municipality,28.116657296432702,84.4956304710359
+37008,37008,45,sundarbazarmun,Sundarbazar,सुन्दरबजार,Municipality,28.153165080405532,84.36945041475506
+38001,38001,43,aanbookhairenimun,Aanbookhaireni,आँबूखैरेनी,Rural Municipality,27.875561905890038,84.4857388972591
+38002,38002,43,bandipurmun,Bandipur,बन्दिपुर,Rural Municipality,27.918930174124664,84.3940133228222
+38003,38003,43,bhanumun,Bhanu,भानु,Municipality,28.05408557231068,84.3968129579755
+38004,38004,43,bhimadmun,Bhimad,भिमाद,Municipality,27.96557781419413,84.0429145607285
+38005,38005,43,vyasmun,Vyas,व्यास,Municipality,28.013235445505668,84.28534820531407
+38006,38006,43,devghatmun,Devghat,देवघाट,Rural Municipality,27.81043167633434,84.3721487261601
+38007,38007,43,ghiringmun,Ghiring,घिरिङ,Rural Municipality,27.893198124498504,84.05206569872
+38008,38008,43,myagdemun,Myagde,म्याग्दे,Rural Municipality,28.00044800355965,84.16593856380071
+38009,38009,43,rishingmun,Rhishing,ऋषिङ्ग,Rural Municipality,27.898181939002143,84.21990368842532
+38010,38010,43,shuklagandakimun,Shuklagandaki,शुक्लागण्डकी,Municipality,28.064842221710954,84.06665512757468
+39001,39001,42,aandhikholamun,Aandhikhola,आँधिखोला,Rural Municipality,28.15657980811486,83.79796196308014
+39002,39002,42,arjunchauparimun,Arjunchaupari,अर्जुनचौपारी,Rural Municipality,28.10231875888239,83.75730580113289
+39003,39003,42,bheerkotmun,Bhirkot,भीरकोट,Municipality,28.03976384161088,83.77257323158817
+39004,39004,42,biruwamun,Biruwa,बिरुवा,Rural Municipality,28.00955596504518,83.89736468751676
+39005,39005,42,chapakotmun,Chapakot,चापाकोट,Municipality,27.912301319147563,83.8566248195196
+39006,39006,42,galyangmun,Galyang,गल्याङ,Municipality,27.95491650384722,83.67226401037678
+39007,39007,42,harinasmun,Harinas,हरिनास,Rural Municipality,27.983330294871358,83.95779671075238
+39008,39008,42,kaligandakimunsyangja,Kaligandagi,कालीगण्डकी,Rural Municipality,27.95077390517981,83.5342533551679
+39009,39009,42,phedikholamun,Phedikhola,फेदीखोला,Rural Municipality,28.171954032191834,83.86806302184235
+39010,39010,42,putalibazarmun,Putalibazar,पुतलीबजार,Municipality,28.098462029131877,83.89295219003844
+39011,39011,42,walingmun,Waling,वालिङ,Municipality,27.984367175281704,83.76688708060111
+40001,40001,46,annapurnamunkaski,Annapurna,अन्नपूर्ण,Rural Municipality,28.442434212933108,83.82525921459843
+40002,40002,46,machhapuchhremun,Machhapuchchhre,माछापुच्छ्रे,Rural Municipality,28.436111682180442,83.96112181892148
+40003,40003,46,madimunkaski,Madi,मादी,Rural Municipality,28.366072157529164,84.13723188635564
+40004,40004,46,pokharamun,Pokhara,पोखरा,Metropolitan City,28.210516049698754,83.98934377472725
+40005,40005,46,rupamun,Rupa,रूपा,Rural Municipality,28.142385237196226,84.17315806724388
+41001,41001,47,chamemun,Chame,चामे,Rural Municipality,28.51784924292056,84.25330359915887
+41002,41002,47,narpabhumimun,Narpa Bhoomi,नार्पा भूमि,Rural Municipality,28.769464700530698,84.23058194098726
+41003,41003,47,nashongmun,Nashong,नासोँ,Rural Municipality,28.589123245434955,84.41231333452045
+41004,41004,47,nesyangmun,Manang Ngisyang,मनाङ ङिस्याङ,Rural Municipality,28.659513034447276,84.02222379167337
+42001,42001,48,bahragaumuktichhetramun,Baragung Muktikhsetra,वारागुङ मुक्तिक्षेत्र,Rural Municipality,28.889749473433046,83.74894252250691
+42002,42002,48,dalomemun,Lo Ghekar Damodarkunda,लो-घेकर दामोदरकुण्ड,Rural Municipality,29.03508159267509,83.94338172740534
+42003,42003,48,gharapjhongmun,Gharapjhong,घरपझोङ,Rural Municipality,28.761662515979303,83.72619451149362
+42004,42004,48,lomanthangmun,Lomanthang,लोमन्थाङ,Rural Municipality,29.20832661468862,83.98601794036598
+42005,42005,48,thasangmun,Thasang,थासाङ,Rural Municipality,28.681011561183364,83.61472160161286
+43001,43001,49,annapurnamunmyagdi,Annapurna,अन्नपूर्ण,Rural Municipality,28.52984764116861,83.70910792653943
+43002,43002,49,benimun,Beni,बेनी,Municipality,28.352806162918732,83.53367982087929
+43003,43003,49,dhawalagirimun,Dhaulagiri,धवलागिरी,Rural Municipality,28.62341121339088,83.34858840270462
+43004,43004,49,malikamunmyagdi,Malika,मालिका,Rural Municipality,28.419401029283268,83.35342150052003
+43005,43005,49,mangalamun,Mangala,मंगला,Rural Municipality,28.37833536179629,83.45080724090424
+43006,43006,49,raghugangamun,Raghuganga,रघुगंगा,Rural Municipality,28.532936172778825,83.51773981153627
+43099,43099,49,muni-43099,Dhorpatan Hunting Reserve,ढोरपाटन शिकार आरक्ष,Hunting Reserve,28.620551293643874,83.12970843497877
+44001,44001,51,bihadimun,Bihadi,विहादी,Rural Municipality,28.056872102758415,83.59944586060169
+44002,44002,51,jaljalamun,Jaljala,जलजला,Rural Municipality,28.331413263516755,83.61758562602304
+44003,44003,51,kushmamun,Kushma,कुश्मा,Municipality,28.231637104462237,83.70427517630449
+44004,44004,51,mahashilamun,Mahashila,महाशिला,Rural Municipality,28.09448442420275,83.66934909513178
+44005,44005,51,modimun,Modi,मोदी,Rural Municipality,28.2997317772644,83.72506688670636
+44006,44006,51,paiyunmun,Painyu,पैयूं,Rural Municipality,28.044527124974575,83.66591478924346
+44007,44007,51,phalewasmun,Phalewas,फलेवास,Municipality,28.156156718316097,83.6861667653192
+45001,45001,50,badigadmun,Badigad,बडिगाड,Rural Municipality,28.271476228623843,83.24131413581009
+45002,45002,50,baglungmun,Baglung,बागलुङ,Municipality,28.246348018150652,83.59602774099011
+45003,45003,50,barengmun,Bareng,बरेङ,Rural Municipality,28.15026365650011,83.47174985679794
+45004,45004,50,dhorpatanmun,Dhorpatan,ढोरपाटन,Municipality,28.3943415234668,83.14016954177023
+45005,45005,50,galkotmun,Galkot,गलकोट,Municipality,28.23304692100717,83.38978410352414
+45006,45006,50,jaiminimun,Jaimini,जैमिनी,Municipality,28.15763731201562,83.58124149438758
+45007,45007,50,kathekholamun,Kanthekhola,काठेखोला,Rural Municipality,28.26193054335655,83.51216846993104
+45008,45008,50,nisikholamun,Nisikhola,निसीखोला,Rural Municipality,28.38268821039894,83.0205847669249
+45009,45009,50,tamankholamun,Taman Khola,तमानखोला,Rural Municipality,28.4368987387185,83.22315146578276
+45010,45010,50,tarakholamun,Tara Khola,ताराखोला,Rural Municipality,28.311922830425864,83.40177828774152
+45099,45099,50,muni-45099,Dhorpatan Hunting Reserve,ढोरपाटन शिकार आरक्ष,Hunting Reserve,28.538918096238323,83.02328127385293
+46001,46001,41,chandrakotmun,Chandrakot,चन्द्रकोट,Rural Municipality,28.10821153271512,83.4057416629156
+46002,46002,41,chhatrakotmun,Chatrakot,छत्रकोट,Rural Municipality,27.98410297231186,83.34719507399834
+46003,46003,41,dhurkotmun,Dhurkot,धुर्कोट,Rural Municipality,28.111625393620244,83.14308262414119
+46004,46004,41,gulmidarbarmun,Gulmidarbar,गुल्मी दरबार,Rural Municipality,28.034672330942445,83.30940695214089
+46005,46005,41,ismamun,Isma,इस्मा,Rural Municipality,28.15700460904304,83.21193159075965
+46006,46006,41,kaligandakimungulmi,Kaligandaki,कालीगण्डकी,Rural Municipality,28.05136773215909,83.542339408106
+46007,46007,41,madanemun,Madane,मदाने,Rural Municipality,28.176078278115536,83.07301488250032
+46008,46008,41,malikamungulmi,Malika,मालिका,Rural Municipality,28.215702256464887,83.1465885340103
+46009,46009,41,musikotmungulmi,Musikot,मुसिकोट,Municipality,28.167044667727946,83.29174995508033
+46010,46010,41,resungamun,Resunga,रेसुङ्गा,Municipality,28.067792759925105,83.25831702064265
+46011,46011,41,rurumun,Rurukshetra,रुरुक्षेत्र,Rural Municipality,27.980681895237144,83.42153557024334
+46012,46012,41,satyawatimun,Satyawati,सत्यवती,Rural Municipality,28.03146112520002,83.4682289594357
+47001,47001,39,baganaskalimun,Bagnaskali,बगनासकाली,Rural Municipality,27.886342457280424,83.59117189570789
+47002,47002,39,mathagadhimun,Mathagadhi,माथागढी,Rural Municipality,27.756703727018355,83.65638081088001
+47003,47003,39,nisdimun,Nisdi,निस्दी,Rural Municipality,27.77465583100217,83.89915861929494
+47004,47004,39,purbakholamun,Purbakhola,पुर्वखोला,Rural Municipality,27.814127503772408,83.773721329215
+47005,47005,39,rainadevichhaharamun,Rainadevi Chhahara,रैनादेवी छहरा,Rural Municipality,27.85151584357938,83.33230197616481
+47006,47006,39,rambhamun,Rambha,रम्भा,Rural Municipality,27.869106710563262,83.69258572722536
+47007,47007,39,rampurmun,Rampur,रामपुर,Municipality,27.853791898920957,83.88358060987838
+47008,47008,39,ribdikotmun,Ribdikot,रिब्दीकोट,Rural Municipality,27.857593276257692,83.42985035877342
+47009,47009,39,tansenmun,Tansen,तानसेन,Municipality,27.8666468015172,83.52043791771162
+47010,47010,39,tinaumun,Tinau,तिनाउ,Rural Municipality,27.7689134426937,83.47299150171244
+48001,48001,482,bardghatmun,Bardaghat,बर्दघाट,Municipality,27.55649857880949,83.79579566158955
+48002,48002,482,palhinandanmun,Palhi Nandan,पाल्हीनन्दन,Rural Municipality,27.46504010380373,83.67109355043368
+48003,48003,482,pratappurmun,Pratappur,प्रतापपुर,Rural Municipality,27.437712828585322,83.79069839638838
+48004,48004,482,ramgrammun,Ramgram,रामग्राम,Municipality,27.52687566196347,83.64899333567668
+48005,48005,482,sarawalmun,Sarawal,सरावल,Rural Municipality,27.506068700125372,83.73122834097383
+48006,48006,482,sunwalmun,Sunwal,सुनवल,Municipality,27.617973394215145,83.66561857432018
+48007,48007,482,sustamun,Susta,सुस्ता,Rural Municipality,27.42275137140536,83.85717689231613
+49001,49001,37,butwalmun,Butwal,बुटवल,Submetropolitan City,27.68911130212745,83.4331080182878
+49002,49002,37,devdahamun,Devdaha,देवदह,Municipality,27.651234252927583,83.5596955761821
+49003,49003,37,gaidahawamun,Gaidahawa,गैडहवा,Rural Municipality,27.57994118934622,83.27563771116046
+49004,49004,37,kanchanmun,Kanchan,कन्चन,Rural Municipality,27.64277229126149,83.26055986232119
+49005,49005,37,kotahimaimun,Kotahimai,कोटहीमाई,Rural Municipality,27.447124073728435,83.3503730934998
+49006,49006,37,lumbinisanskritikmun,Lumbini Sanskritik,लुम्बिनी सांस्कृतिक,Municipality,27.472870146250756,83.26661533597417
+49007,49007,37,marchawarimun,Marchawarimai,मर्चवारीमाई,Rural Municipality,27.37340798516459,83.35124155812832
+49008,49008,37,mayadevimunrupandehi,Mayadevi,मायादेवी,Rural Municipality,27.514932086238375,83.36248008909028
+49009,49009,37,omsatiyamun,Omsatiya,ओमसतिया,Rural Municipality,27.534630588649428,83.51027462767128
+49010,49010,37,rohinimun,Rohini,रोहिणी,Rural Municipality,27.49621584825281,83.54801534009631
+49011,49011,37,sainamainamun,Sainamaina,सैनामैना,Municipality,27.7119194960863,83.30568662721225
+49012,49012,37,sammarimaimun,Sammarimai,सम्मरीमाई,Rural Municipality,27.38967133232997,83.30437337086548
+49013,49013,37,siddharthanagarmun,Siddharthanagar,सिद्धार्थनगर,Municipality,27.50134777330929,83.44238140984191
+49014,49014,37,siyarimun,Siyari,सियारी,Rural Municipality,27.56693704359335,83.39602388140969
+49015,49015,37,shuddhodhanmunrupandehi,Shuddhodhan,शुद्धोदन,Rural Municipality,27.62237619568379,83.36876858941736
+49016,49016,37,tilottamamun,Tilottama,तिलोत्तमा,Municipality,27.60837197610051,83.48636973551233
+49099,49099,37,muni-49099,Lumbini Sanskritik Development Area,लुम्बिनी सांस्कृतिक विकास क्षेत्र,Development Area,27.48427831614044,83.27615818571245
+50001,50001,38,bangangamun,Banganga,बाणगङ्गा,Municipality,27.685052979684823,83.15771517614942
+50002,50002,38,bijaynagarmun,Bijayanagar,विजयनगर,Rural Municipality,27.65569656408148,82.76536920089892
+50003,50003,38,buddhabhumimun,Buddhabhumi,बुद्धभूमि,Municipality,27.685727454184875,82.99772773893987
+50004,50004,38,kapilvastumun,Kapilvastu,कपिलवस्तु,Municipality,27.563991098134498,83.07232831041544
+50005,50005,38,krishnanagarmun,Krishnanagar,कृष्णनगर,Municipality,27.529731801189833,82.81551770287975
+50006,50006,38,maharajgunjmun,Maharajgunj,महाराजगंज,Municipality,27.544012119271756,82.93588362430968
+50007,50007,38,mayadevimunkapilvastu,Mayadevi,मायादेवी,Rural Municipality,27.509088270261394,83.13083936798985
+50008,50008,38,shivrajmun,Shivraj,शिवराज,Municipality,27.693678497007408,82.8525062152889
+50009,50009,38,shuddhodhanmunkapilvastu,Suddhodhan,शुद्धोधन,Rural Municipality,27.515386858933198,83.19323954887804
+50010,50010,38,yasodharamun,Yasodhara,यसोधरा,Rural Municipality,27.482624803022663,83.02630972917713
+51001,51001,40,bhumikasthanmun,Bhumikasthan,भूमिकास्थान,Municipality,27.986625722173578,83.0366426152433
+51002,51002,40,chhatradevmun,Chhatradev,छत्रदेव,Rural Municipality,27.995286017356417,83.22558135407107
+51003,51003,40,malaranimun,Malarani,मालारानी,Rural Municipality,28.06509503483338,83.09118254274478
+51004,51004,40,paninimun,Panini,पाणिनी,Rural Municipality,27.887154113986757,83.24466342526405
+51005,51005,40,sandhikharkamun,Sandhikharka,सन्धिखर्क,Municipality,27.973809725978985,83.13776985429357
+51006,51006,40,shitagangamun,Sitganga,शितगंगा,Municipality,27.841177747180197,83.0140163460953
+52001,52001,53,airawatimun,Airawati,ऐरावती,Rural Municipality,27.992108491302393,82.92232717885261
+52002,52002,53,gaumukhimun,Gaumukhi,गौमुखी,Rural Municipality,28.254048311016874,83.0198926490865
+52003,52003,53,jhimrukmun,Jhimruk,झिमरुक,Rural Municipality,28.144402976528678,82.98234064450723
+52004,52004,53,mallaranimun,Mallarani,मल्लरानी,Rural Municipality,28.07197470222291,82.91173022677499
+52005,52005,53,mandavimun,Mandavi,माण्डवी,Rural Municipality,28.044788388236572,82.75933657162325
+52006,52006,53,naubahinimun,Naubahini,नौबहिनी,Rural Municipality,28.25256103177374,82.91622406820518
+52007,52007,53,pyuthanmun,Pyuthan,प्यूठान,Municipality,28.125594990749523,82.85113015234762
+52008,52008,53,sarumaranimun,Sarumarani,सरुमारानी,Rural Municipality,27.948078147939054,82.82948669776255
+52009,52009,53,swargadwarimun,Sworgadwary,स्वर्गद्वारी,Municipality,28.134056419187065,82.69405436077257
+53001,53001,54,duikholimun,Paribartan,परिवर्तन,Rural Municipality,28.480856362945083,82.54995622661524
+53002,53002,54,lungrimun,Lungri,लुङग्री,Rural Municipality,28.2734003782563,82.81682129426652
+53003,53003,54,madimunrolpa,Madi,माडी,Rural Municipality,28.392673164753923,82.49815074300075
+53004,53004,54,rolpamun,Rolpa,रोल्पा,Municipality,28.337235766238894,82.62619035911098
+53005,53005,54,runtigadhimun,Runtigadhi,रुन्टीगढी,Rural Municipality,28.187103338403606,82.51992337019121
+53006,53006,54,sukidahamun,Gangadev,गंगादेव,Rural Municipality,28.445147151182724,82.42120567976879
+53007,53007,54,sunchhaharimun,Sunchhahari,सुनछहरी,Rural Municipality,28.37595186247912,82.82395167391907
+53008,53008,54,suwarnawatimun,Sunil Smriti,सुनिलस्मृति,Rural Municipality,28.247416518198275,82.70702144018422
+53009,53009,54,thabangmun,Thabang,थबाङ,Rural Municipality,28.463725350094272,82.74180048306881
+53010,53010,54,trivenimunrolpa,Tribeni,त्रिवेणी,Rural Municipality,28.29651673998284,82.46665594208942
+54001,54001,542,aathbiskotmun,Aathbiskot,आठविसकोट,Municipality,28.84256435990417,82.51382495992675
+54002,54002,542,banphikotmun,Banphikot,बाँफिकोट,Rural Municipality,28.704116443611763,82.50283669965492
+54003,54003,542,chaurjaharimun,Chaurjahari,चौरजहारी,Municipality,28.635827967729146,82.26230680692623
+54004,54004,542,musikotmunrukum,Musikot,मुसिकोट,Municipality,28.611271035833017,82.47860816304615
+54005,54005,542,sanibherimun,Sanibheri,सानीभेरी,Rural Municipality,28.676670200575288,82.34238944750439
+54006,54006,542,trivenimunrukum,Triveni,त्रिवेणी,Rural Municipality,28.564590930103954,82.42017398666547
+55001,55001,55,bagchaurmun,Bagchaur,बागचौर,Municipality,28.475660467854606,82.32716595549898
+55002,55002,55,bangadkupindemun,Bangad Kupinde,बनगाड कुपिण्डे,Municipality,28.489467041617946,82.05380977447638
+55003,55003,55,chhatreshworimun,Chhatreshwori,छत्रेश्वरी,Rural Municipality,28.355544775330255,82.29126452658606
+55004,55004,55,darmamun,Darma,दार्मा,Rural Municipality,28.553140109867492,82.31179347315286
+55005,55005,55,dhorchaurmun,Siddha Kumakh,सिद्ध कुमाख,Rural Municipality,28.46708617710596,82.17933504593464
+55006,55006,55,kalimatimun,Kalimati,कालिमाटी,Rural Municipality,28.291399960611454,81.94944383795304
+55007,55007,55,kapurkotmun,Kapurkot,कपुरकोट,Rural Municipality,28.253556799065496,82.35997443650115
+55008,55008,55,kumakhmalikamun,Kumakh,कुमाख,Rural Municipality,28.558890838561677,82.19461907523221
+55009,55009,55,shaaradamun,Sharada,शारदा,Municipality,28.38177259399403,82.16229156666303
+55010,55010,55,trivenimunsalyan,Triveni,त्रिवेणी,Rural Municipality,28.281814013663848,82.23118227729711
+56001,56001,52,babaimun,Babai,बबई,Rural Municipality,28.173208333164148,82.0850512723486
+56002,56002,52,bangalachulimun,Banglachuli,बंगलाचुली,Rural Municipality,27.989760480503335,82.66046100708165
+56003,56003,52,dangisharanmun,Dangisharan,दंगीशरण,Rural Municipality,28.084838251110906,82.17528175574263
+56004,56004,52,gadhawamun,Gadhawa,गढवा,Rural Municipality,27.767244232661014,82.60512060014376
+56005,56005,52,ghorahimun,Ghorahi,घोराही,Submetropolitan City,28.023339790452198,82.47694378177152
+56006,56006,52,lamahimun,Lamahi,लमही,Municipality,27.913289219010718,82.41676475510079
+56007,56007,52,rajpurmundang,Rajpur,राजपुर,Rural Municipality,27.838762640984523,82.31088740611214
+56008,56008,52,raptimundang,Rapti,राप्ती,Rural Municipality,27.867598573798634,82.69947824084782
+56009,56009,52,shantinagarmun,Shantinagar,शान्तिनगर,Rural Municipality,28.183007867728257,82.1914823476665
+56010,56010,52,tulsipurmun,Tulsipur,तुलसीपुर,Submetropolitan City,28.111611462374217,82.30641317568079
+57001,57001,66,baijanathmun,Baijanath,बैजनाथ,Rural Municipality,28.238709255749644,81.63863193387837
+57002,57002,66,duduwamun,Duduwa,डुडुवा,Rural Municipality,28.030638196860764,81.70467030779403
+57003,57003,66,janakimunbanke,Janki,जानकी,Rural Municipality,28.090803903651217,81.60289218506502
+57004,57004,66,khajuramun,Khajura,खजुरा,Rural Municipality,28.12660820724425,81.557583431943
+57005,57005,66,kohalpurmun,Kohalpur,कोहलपुर,Municipality,28.215860962190593,81.71918844147186
+57006,57006,66,narainapurmun,Narainapur,नरैनापुर,Rural Municipality,27.927947233788128,81.86168825182365
+57007,57007,66,nepalgunjmun,Nepalgunj,नेपालगञ्ज,Submetropolitan City,28.060412185364857,81.64600785713083
+57008,57008,66,raptisonarimun,Rapti Sonari,राप्ती सोनारी,Rural Municipality,28.073119402632518,81.92309215590663
+58001,58001,65,badhaiyatalmun,Badhaiyatal,बढैयाताल,Rural Municipality,28.171166107410148,81.47906862802539
+58002,58002,65,bansgadhimun,Bansagadhi,बाँसगढी,Municipality,28.277929818020006,81.56351543172609
+58003,58003,65,barbardiyamun,Barbardiya,बारबर्दिया,Municipality,28.323055455703557,81.3824230586322
+58004,58004,65,geruwamun,Geruwa,गेरुवा,Rural Municipality,28.50161202759476,81.20066714535022
+58005,58005,65,gulariyamun,Gulariya,गुलरिया,Municipality,28.210927128836925,81.34569465152305
+58006,58006,65,madhuwanmun,Madhuwan,मधुवन,Municipality,28.340282637829638,81.25871128664053
+58007,58007,65,rajapurmun,Rajapur,राजापुर,Municipality,28.421326829076246,81.1375832636602
+58008,58008,65,thakurbabamun,Thakurbaba,ठाकुरबाबा,Municipality,28.442349431379807,81.29606266304471
+58099,58099,65,muni-58099,Bardiya National Park,बर्दिया राष्ट्रिय निकुन्ज,National Park,28.456909077691027,81.45439335400884
+59001,59001,64,barahatalmun,Barahtal,बराहताल,Rural Municipality,28.66241588762549,81.47401488676924
+59002,59002,64,bherigangamun,Bheriganga,भेरीगंगा,Municipality,28.457611425333294,81.69194677922198
+59003,59003,64,birendranagarmun,Birendranagar,वीरेन्द्रनगर,Municipality,28.602326178263894,81.63452469761843
+59004,59004,64,chaukunemun,Chaukune,चौकुने,Rural Municipality,28.875527831976942,81.19264894735072
+59005,59005,64,chingadmun,Chingad,चिङ्गाड,Rural Municipality,28.620713720766265,81.8316199822898
+59006,59006,64,gurbhakotmun,Gurbhakot,गुर्भाकोट,Municipality,28.429024780825596,81.8918573611054
+59007,59007,64,lekbeshimun,Lekbeshi,लेकबेशी,Municipality,28.539924714828786,81.7515795515729
+59008,59008,64,panchapurimun,Panchapuri,पञ्चपुरी,Municipality,28.789700667328212,81.38277405821077
+59009,59009,64,simtamun,Simta,सिम्ता,Rural Municipality,28.55225249824509,81.95330484217241
+60001,60001,63,aathabismun,Aathabis,आठबीस,Municipality,29.02360175229125,81.49079216051904
+60002,60002,63,bhagawatimaimun,Bhagawatimai,भगवतीमाई,Rural Municipality,28.79277579814216,81.83052043584166
+60003,60003,63,bhairabimun,Bhairabi,भैरवी,Rural Municipality,28.95247870968115,81.64286521249824
+60004,60004,63,chamundabindrasainimun,Chamunda Bindrasaini,चामुण्डा बिन्द्रासैनी,Municipality,28.93471733189155,81.55863273924727
+60005,60005,63,dullumun,Dullu,दुल्लू,Municipality,28.83181703584307,81.60660024347546
+60006,60006,63,dungeshwormun,Dungeshwor,डुङ्गेश्वर,Rural Municipality,28.748570748157857,81.71925600320976
+60007,60007,63,guransmun,Gurans,गुराँस,Rural Municipality,28.70635088357038,81.68336139879314
+60008,60008,63,mahabumun,Mahabu,महाबु,Rural Municipality,28.948345263202302,81.69338309162248
+60009,60009,63,narayanmun,Narayan,नारायण,Municipality,28.86193746187715,81.73906844567964
+60010,60010,63,naumulemun,Naumule,नौमूले,Rural Municipality,28.931216482983743,81.82282203199688
+60011,60011,63,thantikandhmun,Thantikandh,ठाटीकाँध,Rural Municipality,29.00208420037362,81.55090785974389
+61001,61001,62,barekotmun,Barekot,बारेकोट,Rural Municipality,28.994706825843057,82.28484327050617
+61002,61002,62,bherimun,Bheri,भेरी,Municipality,28.697428393192027,82.16303703461979
+61003,61003,62,chhedagadmun,Chhedagad,छेडागाड,Municipality,28.74843739868492,82.02663268081942
+61004,61004,62,junichaandemun,Junichande,जुनीचाँदे,Rural Municipality,28.896325733634427,81.97917367620556
+61005,61005,62,kushemun,Kushe,कुशे,Rural Municipality,28.878165059073346,82.13684231527462
+61006,61006,62,shibalayamun,Shiwalaya,शिवालय,Rural Municipality,28.685481808587717,81.9247193482125
+61007,61007,62,tribeninalgaadmun,Nalgaad,नलगाड,Municipality,28.87867255623824,82.3741200024564
+62001,62001,57,chharkatangsongmun,Chharka Tangsong,छार्का ताङसोङ,Rural Municipality,28.97924163982484,83.36755822962262
+62002,62002,57,dolpobuddhamun,Dolpo Buddha,डोल्पो बुद्ध,Rural Municipality,29.274144924087864,83.26514294972503
+62003,62003,57,jagdullamun,Jagadulla,जगदुल्ला,Rural Municipality,29.24042004571128,82.64656422214891
+62004,62004,57,kaikemun,Kaike,काईके,Rural Municipality,28.921986373190364,82.99006619181348
+62005,62005,57,mudkechulamun,Mudkechula,मुड्केचुला,Rural Municipality,29.050509098748112,82.51085973075486
+62006,62006,57,shephoksundomun,Shey Phoksundo,शे फोक्सुण्डो,Rural Municipality,29.382115203985585,82.9652710125383
+62007,62007,57,thulibherimun,Thuli Bheri,ठुली भेरी,Municipality,28.93203612527027,82.86690690085206
+62008,62008,57,tripurasundarimundolpa,Tripurasundari,त्रिपुरासुन्दरी,Municipality,29.022392752891356,82.74979811324205
+63001,63001,60,chandannathmun,Chandannath,चन्दननाथ,Municipality,29.295114545285717,82.15224639306527
+63002,63002,60,guthichaurmun,Guthichaur,गुठिचौर,Rural Municipality,29.19715725565085,82.36710242092033
+63003,63003,60,himamun,Hima,हिमा,Rural Municipality,29.274222836624517,81.93307318703094
+63004,63004,60,kankasundarimun,Kanakasundari,कनकासुन्दरी,Rural Municipality,29.418490599288656,82.05879934043816
+63005,63005,60,patarasimun,Patrasi,पातारासी,Rural Municipality,29.35900601885904,82.38518215582408
+63006,63006,60,sinjamun,Sinja,सिंजा,Rural Municipality,29.343294566449597,82.02764108509652
+63007,63007,60,tatopanimun,Tatopani,तातोपानी,Rural Municipality,29.136023172432115,82.12025733539197
+63008,63008,60,tilamun,Tila,तिला,Rural Municipality,29.18660209480613,81.98463873126737
+64001,64001,61,kalikamunkalikot,Shubhakalika,शुभ कालीका,Rural Municipality,29.079835806223837,81.62839926778459
+64002,64002,61,khandachakramun,Khandachakra,खाँडाचक्र,Municipality,29.150267951246732,81.67407033781478
+64003,64003,61,mahawaimun,Mahawai,महावै,Rural Municipality,29.04472062882326,81.85416828972656
+64004,64004,61,narharinathmun,Naraharinath,नरहरिनाथ,Rural Municipality,29.215329538023337,81.53225209806696
+64005,64005,61,pachaljharanamun,Pachaljharana,पचालझरना,Rural Municipality,29.24984851786518,81.71988461456014
+64006,64006,61,palatamun,Palata,पलाँता,Rural Municipality,29.350272492906477,81.8397036923177
+64007,64007,61,raskotmun,Raskot,रास्कोट,Municipality,29.272783753506374,81.64421544865303
+64008,64008,61,sannitrivenimun,Sanni Tribeni,सान्नी त्रिवेणी,Rural Municipality,29.284455526145486,81.58951436451686
+64009,64009,61,tilagufamun,Tilagufa,तिलागुफा,Municipality,29.145936853535844,81.85572231027298
+65001,65001,58,chhayanathraramun,Chhayanath Rara,छायाँनाथ रारा,Municipality,29.532968771415895,82.16815043496268
+65002,65002,58,khatyadmun,Khatyad,खत्याड,Rural Municipality,29.514241734291346,81.89315345537688
+65003,65003,58,mugumkarmarongmun,Mugum Karmarong,मुगूम कार्मारोङ,Rural Municipality,29.649513961809383,82.5474203245054
+65004,65004,58,sorumun,Soru,सोरु,Rural Municipality,29.62832089814473,81.98372368139718
+66001,66001,59,adanchulimun,Adanchuli,अदानचुली,Rural Municipality,29.70538756427917,81.8464236751316
+66002,66002,59,chankhelimun,Chankheli,चंखेली,Rural Municipality,29.848199124715585,82.25132486762983
+66003,66003,59,kharpunathmun,Kharpunath,खार्पुनाथ,Rural Municipality,30.02328887988271,82.04150537508797
+66004,66004,59,namkhamun,Namkha,नाम्खा,Rural Municipality,30.17667942348516,81.61043561976847
+66005,66005,59,sarkegadmun,Sarkegad,सर्केगाड,Rural Municipality,29.79246141018428,81.93085095131867
+66006,66006,59,simkotmun,Simkot,सिमकोट,Rural Municipality,30.12989550783916,81.92202617828724
+66007,66007,59,tajakotmun,Tanjakot,ताँजाकोट,Rural Municipality,29.6847204420491,81.75771970163477
+67001,67001,70,badimalikamun,Badimalika,बडीमालिका,Municipality,29.43265504641257,81.49578703828587
+67002,67002,70,budhigangamunbajura,Budhiganga,बुढीगंगा,Municipality,29.362396725463366,81.31853956294665
+67003,67003,70,budhinandamun,Budhinanda,बुढीनन्दा,Municipality,29.529497974592786,81.61743269642464
+67004,67004,70,chhededahamun,Khaptad Chhededaha,खप्तड छेडेदह,Rural Municipality,29.406985468461183,81.29745175556378
+67005,67005,70,gaumulmun,Gaumul,गौमुल,Rural Municipality,29.559241892448945,81.4493928382104
+67006,67006,70,himalimun,Himali,हिमाली,Rural Municipality,29.75170398267015,81.65827073378287
+67007,67007,70,pandavgufamun,Jagannath,जगन्नाथ,Rural Municipality,29.39188168075594,81.66066143078449
+67008,67008,70,swamikartikmun,Swami Kartik,स्वामीकार्तिक खापर,Rural Municipality,29.437027474313382,81.75609207047718
+67009,67009,70,trivenimunbajura,Tribeni,त्रिवेणी,Municipality,29.32930745689695,81.41978160826767
+67099,67099,70,muni-67099,Khaptad National Park,खप्तड राष्ट्रिय निकुन्ज,National Park,29.391972290799227,81.1965411568319
+68001,68001,71,bitthadchirmun,Bitthadchir,बित्थडचिर,Rural Municipality,29.516592175719737,80.83345344493387
+68002,68002,71,bungalmun,Bungal,बुंगल,Municipality,29.660222457752813,80.92967711108544
+68003,68003,71,chhabispathiveramun,Chabispathivera,छबिसपाथिभेरा,Rural Municipality,29.559358034927676,81.0570445682574
+68004,68004,71,durgathalimun,Durgathali,दुर्गाथली,Rural Municipality,29.52829999914593,81.00439472995686
+68005,68005,71,jayaprithvimun,JayaPrithivi,जयपृथ्वी,Municipality,29.540211169162763,81.19183535622963
+68006,68006,71,kandamun,Saipal,साईपाल,Rural Municipality,29.867530163770486,81.29848812050446
+68007,68007,71,kedarasyumun,Kedarseu,केदारस्यूँ,Rural Municipality,29.513318424808507,80.93244328623229
+68008,68008,71,khaptadchhannamun,Khaptadchhanna,खप्तडछान्ना,Rural Municipality,29.454879987687942,81.19597357910072
+68009,68009,71,mastamun,Masta,मष्टा,Rural Municipality,29.545260885092436,81.28984323094352
+68010,68010,71,surmamun,Surma,सूर्मा,Rural Municipality,29.678363811148138,81.1251549881934
+68011,68011,71,talkotmun,Talkot,तलकोट,Rural Municipality,29.66048138017094,81.29455908992882
+68012,68012,71,thalaramun,Thalara,थलारा,Rural Municipality,29.44970202108958,81.00678012822682
+68099,68099,71,muni-68099,Khaptad National Park,खप्तड राष्ट्रिय निकुन्ज,National Park,29.424076840051214,81.11291151151501
+69001,69001,69,bannigadhijaygadhmun,Bannigadhi Jayagadh,बान्नीगढ़ी जयगढ़,Rural Municipality,29.1892355071553,81.29846017425724
+69002,69002,69,chaurpatimun,Chaurpati,चौरपाटी,Rural Municipality,29.181881557713268,81.12736782497454
+69003,69003,69,dhakarimun,Dhakari,ढकारी,Rural Municipality,28.975813494728804,81.22811321425894
+69004,69004,69,kamalbazarmun,Kamalbazar,कमलबजार,Municipality,29.059941415464433,81.33821150113513
+69005,69005,69,mangalsenmun,Mangalsen,मंगलसेन,Municipality,29.101692002616954,81.22509017209063
+69006,69006,69,mellekhmun,Mellekh,मेल्लेख,Rural Municipality,29.262579055343007,81.31928884089795
+69007,69007,69,panchadewalbinayakmun,Panchadewal Binayak,पंचदेवल विनायक,Municipality,29.108208666621827,81.45232078404835
+69008,69008,69,ramaroshanmun,Ramaroshan,रामारोशन,Rural Municipality,29.20366646728735,81.41978810095519
+69009,69009,69,sanfebagarmun,Sanphebagar,साँफेबगर,Municipality,29.268507107722968,81.20587670459027
+69010,69010,69,turmakhadmun,Turmakhad,तुर्माखाँद,Rural Municipality,28.886534347281234,81.48808058523721
+69099,69099,69,muni-69099,Khaptad National Park,खप्तड राष्ट्रिय निकुन्ज,National Park,29.34403394346729,81.16876962279888
+70001,70001,68,aadarshamun,Aadarsha,आदर्श,Rural Municipality,29.344277784287872,80.87525062895591
+70002,70002,68,badikedarmun,Badikedar,बडीकेदार,Rural Municipality,29.02162187498181,80.88069804429878
+70003,70003,68,bogatanmun,Bogtan,बोगटान,Rural Municipality,29.05479122396354,81.03830514702092
+70004,70004,68,dipayalsilgadhimun,Dipayal Silgadi,दिपायल सिलगढ़ी,Municipality,29.263652003454787,80.96827943615303
+70005,70005,68,jorayalmun,Jorayal,जोरायल,Rural Municipality,29.107878335774444,80.69907928251466
+70006,70006,68,kisinghmun,K I Singh,के.आई.सिंह,Rural Municipality,29.171030053966724,80.96354802952013
+70007,70007,68,purbichaukimun,Purbichauki,पूर्वीचौकी,Rural Municipality,29.274847980923266,81.0644088064792
+70008,70008,68,sayalmun,Sayal,सायल,Rural Municipality,29.373857120871193,80.9728742964488
+70009,70009,68,shikharmun,Shikhar,शिखर,Municipality,29.235258490942172,80.81920394204319
+70099,70099,68,muni-70099,Khaptad National Park,खप्तड राष्ट्रिय निकुन्ज,National Park,29.365850397873455,81.10080498075732
+71001,71001,67,bardgoriyamun,Bardagoriya,बर्दगोरिया,Rural Municipality,28.680341531785864,81.04096969932742
+71002,71002,67,bhajanimun,Bhajani,भजनी,Municipality,28.517425217189405,80.96392506195048
+71003,71003,67,churemun,Chure,चुरे,Rural Municipality,28.931655415798275,80.70236342570587
+71004,71004,67,dhangadhimun,Dhangadhi,धनगढी,Submetropolitan City,28.693149812305652,80.6547442950228
+71005,71005,67,gaurigangamun,Gauriganga,गौरीगंगा,Municipality,28.75305980071857,80.78149882461535
+71006,71006,67,ghodaghodimun,Ghodaghodi,घोडाघोडी,Municipality,28.705532441021706,80.94001677537169
+71007,71007,67,godawarimunkailali,Godawari_Kailali,गोदावरी,Municipality,28.869818074863026,80.57616401946466
+71008,71008,67,janakimunkailali,Janaki,जानकी,Rural Municipality,28.569511163999884,81.14224739015131
+71009,71009,67,joshipurmun,Joshipur,जोशीपुर,Rural Municipality,28.575069054660847,81.02512492100429
+71010,71010,67,kailarimun,Kailari,कैलारी,Rural Municipality,28.595770081946718,80.80977380740158
+71011,71011,67,lamkichuhamun,Lamkichuha,लम्किचुहा,Municipality,28.651287584131143,81.15441751060149
+71012,71012,67,mohanyalmun,Mohanyal,मोहन्याल,Rural Municipality,28.81708873547946,81.04924572024447
+71013,71013,67,tikapurmun,Tikapur,टीकापुर,Municipality,28.485190958758647,81.08659888293285
+72001,72001,75,bedkotmun,Bedkot,बेदकोट,Municipality,28.99368719386942,80.27064037664194
+72002,72002,75,belaurimun,Belauri,बेलौरी,Municipality,28.700357495979205,80.35260549868593
+72003,72003,75,beldandimun,Beldandi,बेलडाँडी,Rural Municipality,28.773515853950297,80.26346723550158
+72004,72004,75,bheemdattamun,Bhimdatta,भीमदत्त,Municipality,29.006766584473784,80.16800489387411
+72005,72005,75,krishnapurmun,Krishnapur,कृष्णपुर,Municipality,28.861210786820678,80.46910113434649
+72006,72006,75,laljhadimun,Laljhadi,लालझाडी,Rural Municipality,28.761871266694182,80.427871424983
+72007,72007,75,mahakalimunkanchanpur,Dodhara Chandani,दोधारा चादँनी,Municipality,28.896102745350912,80.08461829122696
+72008,72008,75,punarbasmun,Punarbas,पुनर्वास,Municipality,28.64771880292701,80.47703781148488
+72009,72009,75,shuklaphantamun,Shuklaphanta,शुक्लाफाँटा,Municipality,28.928749217622947,80.37817844227132
+72099,72099,75,muni-72099,Shuklaphanta National Park,शुक्लाफाँटा राष्ट्रिय निकुन्ज,National Park,28.866867820746602,80.24078320523755
+73001,73001,74,ajayamerumun,Ajaymeru,अजयमेरु,Rural Municipality,29.361323096908947,80.51776184712067
+73002,73002,74,aalitalmun,Alital,आलिताल,Rural Municipality,29.135217630861433,80.51081172156893
+73003,73003,74,amargadhimun,Amargadhi,अमरगढी,Municipality,29.282648636805128,80.58311333450968
+73004,73004,74,bhageshwormun,Bhageshwar,भागेश्वर,Rural Municipality,29.28121010809307,80.40491911349822
+73005,73005,74,ganyapadhuramun,Ganayapdhura,गन्यापधुरा,Rural Municipality,29.245920611358,80.67739800367374
+73006,73006,74,navadurgamun,Nawadurga,नवदुर्गा,Rural Municipality,29.358143788812608,80.7003240413055
+73007,73007,74,parshurammun,Parashuram,परशुराम,Municipality,29.128756185138347,80.34474709352618
+74001,74001,73,dasharathchandmun,Dasharathchanda,दशरथचन्द,Municipality,29.53481811101822,80.43063209577963
+74002,74002,73,dilasainimun,Dilasaini,डिलाशैनी,Rural Municipality,29.665263414244613,80.64773398441238
+74003,74003,73,dogdakedarmun,Dogadakedar,दोगडाकेदार,Rural Municipality,29.596928884448918,80.52834607439273
+74004,74004,73,melaulimun,Melauli,मेलौली,Municipality,29.429231634205827,80.41998037637953
+74005,74005,73,pancheshwormun,Pancheshwar,पन्चेश्वर,Rural Municipality,29.4474520191734,80.31898377237322
+74006,74006,73,patanmun,Patan,पाटन,Municipality,29.445220951481744,80.57832986119419
+74007,74007,73,purchaudimun,Purchaudi,पुर्चौडी,Municipality,29.59945880203419,80.69975760984654
+74008,74008,73,shivanathmun,Shivanath,शिवनाथ,Rural Municipality,29.371096072609507,80.33537956372898
+74009,74009,73,sigasmun,Sigas,सिगास,Rural Municipality,29.45055202956798,80.78128022039581
+74010,74010,73,sunaryamun,Surnaya,सुर्नया,Rural Municipality,29.526032296333547,80.60550196859548
+75001,75001,72,apihimalmun,Apihimal,अपिहिमाल,Rural Municipality,29.860613821957692,80.90550517451166
+75002,75002,72,vyansmun,Byas,व्यास,Rural Municipality,30.055699405889698,80.89020737231554
+75003,75003,72,duhunmun,Dunhu,दुहुँ,Rural Municipality,29.885689885172855,80.6158000706363
+75004,75004,72,lekammun,Lekam,लेकम,Rural Municipality,29.659712278467353,80.45701560453405
+75005,75005,72,mahakalimundarchula,Mahakali,महाकाली,Municipality,29.804356762855907,80.54124417958461
+75006,75006,72,malikarjunmun,Malikaarjun,मालिकार्जुन,Rural Municipality,29.733377985254837,80.4350683296019
+75007,75007,72,marmamun,Marma,मार्मा,Rural Municipality,29.73936475446494,80.81988256658141
+75008,75008,72,naugadmun,Naugad,नौगाड,Rural Municipality,29.794071281268913,80.66511219704977
+75009,75009,72,shailyashikharmun,Shailyashikhar,शैल्यशिखर,Municipality,29.709222715383625,80.56971923210172
+76001,76001,481,binayitribenimun,Binayee Tribeni,विनयी-त्रिवेणी,Rural Municipality,27.636629948104723,83.84248518526968
+76002,76002,481,bulingtarmun,Bulingtar,बुलिङटार,Rural Municipality,27.808596217383325,84.19504305818644
+76003,76003,481,baudikalimun,Baudikali,बौदीकाली,Rural Municipality,27.812295452539573,84.06367526466408
+76004,76004,481,devchulimun,Devchuli,देवचुली,Municipality,27.715609778225268,84.20559282053597
+76005,76005,481,gaindakotmun,Gaidakot,गैंडाकोट,Municipality,27.72983901063315,84.32936214846724
+76006,76006,481,hupsekotmun,Hupsekot,हुप्सेकोट,Rural Municipality,27.717170668563362,84.05424554952441
+76007,76007,481,kawasotimun,Kawasoti,कावासोती,Municipality,27.641770934214062,84.12166984330729
+76008,76008,481,madhyabindumun,Madhyabindu,मध्यविन्दु,Municipality,27.628160962843758,83.9802300344439
+76099,76099,481,muni-76099,Chitwan National Park,चितवन राष्ट्रिय निकुन्ज,National Park,27.57433746304974,84.12170840215512
+77001,77001,541,bhumemun,Bhume,भूमे,Rural Municipality,28.546291910106245,82.70006551220379
+77002,77002,541,puthauttargangamun,Putha Uttarganga,पुथा उत्तरगंगा,Rural Municipality,28.645546971539734,82.82145885546105
+77003,77003,541,sisnemun,Sisne,सिस्ने,Rural Municipality,28.730358241949325,82.63797606308438
+77099,77099,541,muni-77099,Dhorpatan Hunting Reserve,ढोरपाटन शिकार आरक्ष,Hunting Reserve,28.73609907853103,82.96612094477237

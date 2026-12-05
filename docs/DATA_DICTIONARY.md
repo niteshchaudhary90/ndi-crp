@@ -1,34 +1,39 @@
 # Data Dictionary (NDI-CRP)
 
-> Status: Initial schema aligned with verified BIPAD API v1 fields (`2026-12-05`). Will be updated with exact observed non-null rates and value ranges after Milestone 2 ingestion & validation run.
+> Verified Date: `2026-12-05` after ingesting `13,420` raw BIPAD records and producing `12,907` deduplicated incident records and `967` station/weather records.
 
 ## 1. Processed Incidents Dataset (`data/processed/incidents_cleaned.csv`)
-| Field Name | Type | Description | Source Mapping / Notes |
-| :--- | :--- | :--- | :--- |
-| `disaster_id` | `string` | Unique internal/external incident identifier (e.g. `bipad-448`) | Derived from BIPAD `id` |
-| `bipad_incident_id` | `integer` | Original numeric ID in BIPAD Portal | BIPAD `incident.id` |
-| `hazard_id` | `integer` | Numeric hazard classification ID (`11=Flood`, `17=Landslide`, `14=Heavy Rainfall`) | BIPAD `hazard.id` |
-| `disaster_type` | `string` | Standardized English hazard label (`Flood`, `Landslide`, `Heavy Rainfall`, etc.) | BIPAD `hazard.titleEn` |
-| `title` | `string` | Incident headline/title | BIPAD `incident.title` |
-| `district_id` | `integer` | Standardized district ID (1..77) | Resolved from `wards[0].municipality.district.id` |
-| `district` | `string` | Standardized English district name | Resolved from `wards[0].municipality.district.titleEn` |
-| `province` | `string` | Province name (7 provinces of Nepal) | Resolved from district `province` |
-| `municipality_id` | `integer` | Standardized municipality ID | Resolved from `wards[0].municipality.id` |
-| `municipality` | `string` | Standardized English municipality name | Resolved from `wards[0].municipality.titleEn` |
-| `latitude` | `float` | WGS84 latitude in decimal degrees (`26.3` to `30.5` bounds for Nepal) | BIPAD `point.coordinates[1]` |
-| `longitude` | `float` | WGS84 longitude in decimal degrees (`80.0` to `88.2` bounds for Nepal) | BIPAD `point.coordinates[0]` |
-| `event_date` | `date` | ISO-8601 date (`YYYY-MM-DD`) of disaster occurrence | Parsed from BIPAD `incidentOn` |
-| `reported_at` | `datetime` | ISO-8601 timestamp when incident was reported | BIPAD `reportedOn` |
-| `verified` | `boolean` | Whether record is marked verified in BIPAD | BIPAD `verified` |
-| `cause` | `string` | Recorded cause description if present | BIPAD `cause` |
-| `deaths` | `integer` | Total human fatalities recorded | BIPAD `loss.peopleDeathCount` |
-| `missing` | `integer` | Total missing persons recorded | BIPAD `loss.peopleMissingCount` |
-| `injured` | `integer` | Total injured persons recorded | BIPAD `loss.peopleInjuredCount` |
-| `affected_families` | `integer` | Number of affected families | BIPAD `loss.familyAffectedCount` |
-| `houses_destroyed` | `integer` | Residential houses destroyed | BIPAD `loss.infrastructureDestroyedHouseCount` |
-| `estimated_loss_npr` | `integer` | Estimated economic loss in NPR | BIPAD `loss.estimatedLoss` |
-| `historical_event_count` | `integer` | Prior historical incident count in same district before `event_date` (computed chronologically without future leakage) | Engineered in `ml/preprocess.py` |
-| `source` | `string` | Provenance identifier (e.g. `bipad_portal_api_v1`) | BIPAD `dataSource` / `source` |
+| Field Name | Type | Missing (`12,907` rows) | Description | Source Mapping / Notes |
+| :--- | :--- | ---: | :--- | :--- |
+| `disaster_id` | `string` | 0 | Unique internal/external incident identifier (e.g. `bipad-448`) | Derived from BIPAD `id` |
+| `bipad_incident_id` | `integer` | 0 | Original numeric ID in BIPAD Portal | BIPAD `incident.id` |
+| `hazard_id` | `integer` | 0 | Numeric hazard classification ID (`11=Flood`, `17=Landslide`, `14=Heavy Rainfall`) | BIPAD `hazard` |
+| `disaster_type` | `string` | 0 | Standardized English hazard label (`Flood`, `Landslide`, `Heavy Rainfall`) | Mapped via BIPAD `/hazard/` |
+| `title` | `string` | 0 | Incident headline/title | BIPAD `incident.title` |
+| `district_id` | `integer` | 0 | Standardized district ID (`1..77`) | Resolved via `wards -> municipality -> district` |
+| `district` | `string` | 0 | Standardized English district name | Joined from `districts.csv` |
+| `province` | `string` | 0 | Province name (`7` provinces of Nepal) | Joined from `provinces.json` |
+| `municipality_id` | `integer` | 0 | Standardized municipality ID | Resolved via `wards.json` |
+| `municipality` | `string` | 0 | Standardized English municipality name | Joined from `municipalities.csv` |
+| `district_resolution_method` | `string` | 0 | How location was resolved (`ward_hierarchy`, `centroid_fallback`) | Pipeline audit field |
+| `latitude` | `float` | 0 | WGS84 latitude in decimal degrees (`26.30..30.50`) | BIPAD `point.coordinates[1]` |
+| `longitude` | `float` | 0 | WGS84 longitude in decimal degrees (`80.00..88.25`) | BIPAD `point.coordinates[0]` |
+| `has_valid_coordinates` | `boolean` | 0 | Whether coordinate passed Nepal bounding-box check | Pipeline validation flag |
+| `event_date` | `date` | 0 | ISO-8601 date (`YYYY-MM-DD`) in Nepal time (`2011-05-10` to `2026-12-03`) | Parsed from BIPAD `incidentOn` |
+| `incident_timestamp` | `datetime` | 0 | Full ISO-8601 timestamp (`+05:45`) | BIPAD `incidentOn` |
+| `reported_at` | `datetime` | 0 | Timestamp when incident was reported | BIPAD `reportedOn` |
+| `verified` | `boolean` | 0 | Whether record is marked verified in BIPAD | BIPAD `verified` |
+| `cause` | `string` | 12,901 | Recorded cause description if present | BIPAD `cause` (mostly null) |
+| `deaths` | `integer` | 0 | Total human fatalities recorded | BIPAD `loss.peopleDeathCount` |
+| `missing` | `integer` | 0 | Total missing persons recorded | BIPAD `loss.peopleMissingCount` |
+| `injured` | `integer` | 0 | Total injured persons recorded | BIPAD `loss.peopleInjuredCount` |
+| `affected_families` | `integer` | 0 | Number of affected families | BIPAD `loss.familyAffectedCount` |
+| `houses_destroyed` | `integer` | 0 | Residential houses destroyed | BIPAD `loss.infrastructureDestroyedHouseCount` |
+| `estimated_loss_npr` | `integer` | 10,113 | Estimated economic loss in NPR (`null` when unrecorded) | BIPAD `loss.estimatedLoss` |
+| `source` | `string` | 0 | Provenance identifier (e.g. `drr_api`, `bipad_portal_api_v1`) | BIPAD `dataSource` |
+| `historical_event_count` | `integer` | 0 | Prior historical incident count in same district strictly before this event | Computed chronologically without future leakage |
+| `nearest_rain_station_id` | `string` | 0 | Nearest BIPAD rain station ID (`rain-<id>`) | Computed via Haversine distance |
+| `nearest_rain_station_km` | `float` | 0 | Distance in km to nearest rain station | Computed via Haversine distance |
 
 ---
 

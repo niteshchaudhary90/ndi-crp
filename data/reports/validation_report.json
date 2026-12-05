@@ -1,0 +1,94 @@
+{
+  "generated_at_utc": "2026-12-05T06:47:18.674439+00:00",
+  "districts_count": 77,
+  "municipalities_count": 774,
+  "incidents": {
+    "raw_incident_files": {
+      "incidents_flood.json": 3181,
+      "incidents_heavy_rainfall.json": 3561,
+      "incidents_landslide.json": 6678
+    },
+    "raw_total_records": 13420,
+    "external_rows_loaded": 0,
+    "invalid_dates_dropped": 0,
+    "out_of_bounds_coords_nullified": 0,
+    "centroid_fallback_resolutions": 0,
+    "unresolved_district_records": 0,
+    "exact_id_duplicates_removed": 0,
+    "content_duplicates_removed": 513,
+    "near_duplicates_flagged": 1425,
+    "cleaned_total_records": 12907,
+    "date_range": {
+      "min": "2011-05-10",
+      "max": "2026-12-03"
+    },
+    "district_coverage_count": 77,
+    "disaster_type_counts": {
+      "Landslide": 6464,
+      "Heavy Rainfall": 3383,
+      "Flood": 3060
+    },
+    "missing_values": {
+      "disaster_id": 0,
+      "bipad_incident_id": 0,
+      "hazard_id": 0,
+      "disaster_type": 0,
+      "title": 0,
+      "district_id": 0,
+      "district": 0,
+      "province": 0,
+      "municipality_id": 0,
+      "municipality": 0,
+      "district_resolution_method": 0,
+      "latitude": 0,
+      "longitude": 0,
+      "has_valid_coordinates": 0,
+      "event_date": 0,
+      "incident_timestamp": 0,
+      "reported_at": 0,
+      "verified": 0,
+      "cause": 12901,
+      "deaths": 0,
+      "missing": 0,
+      "injured": 0,
+      "affected_families": 0,
+      "houses_destroyed": 0,
+      "estimated_loss_npr": 10113,
+      "source": 0,
+      "historical_event_count": 0,
+      "nearest_rain_station_id": 0,
+      "nearest_rain_station_km": 0
+    }
+  },
+  "environmental_stations": {
+    "total_cleaned_records": 967,
+    "duplicates_removed": 0,
+    "by_type": {
+      "rain_station": 667,
+      "river_station": 284,
+      "weather": 16
+    },
+    "missing_values": {
+      "station_external_id": 0,
+      "measurement_type": 0,
+      "station_name": 0,
+      "basin": 143,
+      "district_id": 17,
+      "municipality_id": 17,
+      "latitude": 17,
+      "longitude": 17,
+      "elevation_m": 219,
+      "measured_at": 295,
+      "rainfall_1h_mm": 580,
+      "rainfall_24h_mm": 510,
+      "river_water_level_m": 692,
+      "river_warning_level_m": 714,
+      "river_danger_level_m": 804,
+      "temperature_min_c": 951,
+      "temperature_max_c": 951,
+      "humidity_pct": 967,
+      "station_status": 2,
+      "source": 0
+    }
+  }
+}
