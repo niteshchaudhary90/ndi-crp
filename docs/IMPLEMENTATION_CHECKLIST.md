@@ -32,13 +32,14 @@
 - [x] Initialize Alembic and create initial migration (`0001_initial_schema.py`)
 - [x] Implement and verify idempotent database seed script (`backend/app/db/seed.py`)
 - [x] Complete `docs/DATABASE_SCHEMA.md`
-- [ ] Run `alembic upgrade head` and `python -m app.db.seed` against live PostgreSQL once `.env` is configured with local DB password
+- [x] Run `alembic upgrade head` and `python -m app.db.seed` against live PostgreSQL (`77` districts, `774` municipalities, `12,907` incidents, `967` stations, `4` data sources)
 
 ## Milestone 5: FastAPI Backend & Automated Backend/ML Tests
-- [ ] Implement Pydantic schemas, service layer, and all required `/api/*` endpoints
-- [ ] Configure CORS, structured logging, environment validation, and error handling
-- [ ] Write and execute Pytest suite (API + DB + ML tests)
-- [ ] Complete `docs/API_DOCUMENTATION.md` and `docs/TESTING.md`
+- [x] Implement Pydantic schemas, service layer, and all required `/api/*` endpoints
+- [x] Configure CORS, structured logging, environment validation, and error handling
+- [x] Write and execute Pytest suite (API + DB + ML + ingestion + preprocessing tests)
+- [x] Verify live FastAPI endpoints against seeded PostgreSQL 16 (`ndicrp_db`)
+- [x] Complete `docs/API_DOCUMENTATION.md` and `docs/TESTING.md`
 
 ## Milestone 6: React + TypeScript Frontend & Interactive Nepal Map
 - [ ] Scaffold Vite + React + TypeScript + Tailwind CSS frontend
