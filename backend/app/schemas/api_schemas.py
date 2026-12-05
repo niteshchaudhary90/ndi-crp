@@ -213,3 +213,57 @@ class DataSourceItem(BaseModel):
     coverage_notes: str | None = None
     last_retrieved_at: datetime | None = None
     record_count: int
+
+
+class LiveAlertItem(BaseModel):
+    alert_id: str
+    alert_source: str
+    severity: Literal["DANGER", "WARNING", "INFO"]
+    title: str
+    hazard_type: str
+    district_id: int | None = None
+    district_name: str | None = None
+    basin: str | None = None
+    latitude: float | None = None
+    longitude: float | None = None
+    water_level_m: float | None = None
+    warning_level_m: float | None = None
+    danger_level_m: float | None = None
+    rainfall_24h_mm: float | None = None
+    started_at: str | None = None
+    expires_at: str | None = None
+    verified: bool = True
+    description: str | None = None
+
+
+class LiveAlertsResponse(BaseModel):
+    fetched_at_utc: datetime
+    is_live_feed: bool
+    source_attribution: str
+    official_notice: str
+    total_alerts: int
+    danger_count: int
+    warning_count: int
+    items: list[LiveAlertItem]
+
+
+class ChatTurn(BaseModel):
+    role: Literal["user", "assistant"]
+    content: str = Field(..., min_length=1, max_length=2000)
+
+
+class AssistantChatRequest(BaseModel):
+    message: str = Field(..., min_length=1, max_length=1500)
+    history: list[ChatTurn] = Field(default_factory=list, max_length=10)
+    district_id: int | None = Field(default=None, ge=1)
+
+
+class AssistantChatResponse(BaseModel):
+    reply: str
+    provider_used: str
+    model_name: str
+    grounded_districts: list[str] = Field(default_factory=list)
+    live_danger_alerts_count: int = 0
+    setup_hint: str | None = None
+    disclaimer: str
+

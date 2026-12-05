@@ -3,6 +3,7 @@ import { NavLink } from "react-router-dom";
 import {
   Activity,
   BarChart3,
+  BellRing,
   Database,
   History,
   Info,
@@ -14,9 +15,11 @@ import {
 } from "lucide-react";
 import { api } from "../api/client";
 import type { HealthResponse } from "../types/api";
+import { AiAssistantDrawer } from "./AiAssistantDrawer";
 
 const NAV_ITEMS = [
   { to: "/", label: "Overview", icon: LayoutDashboard },
+  { to: "/alerts", label: "Live Alerts", icon: BellRing },
   { to: "/map", label: "Nepal Map", icon: MapIcon },
   { to: "/risk-analysis", label: "Risk Analysis", icon: Activity },
   { to: "/historical", label: "Historical", icon: History },
@@ -129,6 +132,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
         <main className="mx-auto w-full max-w-7xl flex-1 p-4 sm:p-6">{children}</main>
       </div>
+
+      <AiAssistantDrawer />
     </div>
   );
 }

@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { Layout } from "./components/Layout";
 import { OverviewPage } from "./pages/OverviewPage";
+import { AlertsPage } from "./pages/AlertsPage";
 import { MapPage } from "./pages/MapPage";
 import { RiskAnalysisPage } from "./pages/RiskAnalysisPage";
 import { HistoricalAnalysisPage } from "./pages/HistoricalAnalysisPage";
@@ -14,6 +15,7 @@ export function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<OverviewPage />} />
+          <Route path="/alerts" element={<AlertsPage />} />
           <Route path="/map" element={<MapPage />} />
           <Route path="/risk-analysis" element={<RiskAnalysisPage />} />
           <Route path="/historical" element={<HistoricalAnalysisPage />} />

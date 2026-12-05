@@ -83,3 +83,12 @@ Runs the trained Random Forest historical activity tier classifier, computes loc
 ## 6. Model Metadata & Data Provenance
 - **`GET /api/models/info`:** Returns active model name, version, temporal & spatial validation metrics, feature importances, and model/dataset limitations.
 - **`GET /api/data/sources`:** Returns registered datasets, source URLs, retrieval dates, license notes, and record counts.
+
+---
+
+## 7. Live Official Alert Relay & Open-Source AI Assistant
+### `GET /api/alerts/live`
+Relays verified official alerts from `https://bipadportal.gov.np/api/v1/alert/` plus live DHM river/rain stations exceeding Warning or Danger levels (`district_id` and `severity` query filters supported). Falls back gracefully to locally cached DB snapshots when offline.
+
+### `POST /api/assistant/chat`
+Answers user questions grounded in live PostgreSQL statistics, Random Forest explanations, and live alerts. Connects to any OpenAI-compatible open-source LLM (`LLM_BASE_URL` e.g. local Ollama `http://127.0.0.1:11434/v1`) and falls back transparently to a grounded database analytical engine when the local LLM service is offline.

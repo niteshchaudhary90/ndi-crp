@@ -1,8 +1,11 @@
 import type {
+  AssistantChatRequest,
+  AssistantChatResponse,
   DataSourceItem,
   DistrictStatItem,
   HealthResponse,
   IncidentDetailResponse,
+  LiveAlertsResponse,
   LocationsResponse,
   ModelInfoResponse,
   OverviewStatisticsResponse,
@@ -88,4 +91,16 @@ export const api = {
     }),
   getModelInfo: () => requestJson<ModelInfoResponse>("/api/models/info"),
   getDataSources: () => requestJson<DataSourceItem[]>("/api/data/sources"),
+  getLiveAlerts: (params?: { district_id?: number; severity?: string }) => {
+    const qs = new URLSearchParams();
+    if (params?.district_id) qs.set("district_id", String(params.district_id));
+    if (params?.severity) qs.set("severity", params.severity);
+    const q = qs.toString();
+    return requestJson<LiveAlertsResponse>(`/api/alerts/live${q ? `?${q}` : ""}`);
+  },
+  chatAssistant: (payload: AssistantChatRequest) =>
+    requestJson<AssistantChatResponse>("/api/assistant/chat", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    }),
 };

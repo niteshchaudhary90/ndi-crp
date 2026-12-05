@@ -19,8 +19,8 @@ Nepal faces frequent floods, landslides, and extreme rainfall events—with **`8
 ## Key Features
 - **Automated BIPAD API v1 ETL (`ml/ingest_bipad.py`, `ml/preprocess.py`):** Ingested `13,420` raw Flood, Landslide, and Heavy Rainfall records (`2011-05-10` to `2026-12-03`), removed `513` legacy `drr_api` content duplicates, mapped all `77 / 77` districts and `774` municipalities/local levels, and paired `967` DHM/BIPAD monitoring stations.
 - **Explainable ML Pipeline (`ml/train.py`, `ml/explain.py`):** Leakage-free district-month historical activity tier classifier (`Low = 0`, `Moderate = 1–2`, `Elevated = 3+`) with local baseline-contrast factor explanations and separate deterministic DHM hydro-met station threshold indicators.
-- **FastAPI REST Backend (`backend/app/`):** 10+ validated endpoints (`/api/health`, `/api/incidents`, `/api/statistics/*`, `/api/locations`, `/api/predictions`, `/api/models/info`, `/api/data/sources`) with Swagger docs at `/docs`.
-- **7-Page React SaaS UI (`frontend/`):** Overview Dashboard, Interactive Nepal Leaflet Map (77 district cluster bubbles + filtered event markers + station overlay), Risk Analysis, Historical Explorer, ML Analytics, Data Sources, and About.
+- **FastAPI REST Backend (`backend/app/`):** 12+ validated endpoints (`/api/health`, `/api/incidents`, `/api/statistics/*`, `/api/locations`, `/api/predictions`, `/api/models/info`, `/api/data/sources`, `/api/alerts/live`, `/api/assistant/chat`) with Swagger docs at `/docs`.
+- **8-Page React SaaS UI + AI Assistant (`frontend/`):** Overview Dashboard, Live Official Alerts Relay (`/alerts` with browser notifications), Interactive Nepal Leaflet Map, Risk Analysis, Historical Explorer, ML Analytics, Data Sources, About, plus a floating ChatGPT-style Open-Source AI Assistant (`Ollama / OpenAI-Compatible` + grounded PostgreSQL fallback).
 - **Mandatory Backup & Recovery (`scripts/`):** External ZIP snapshot utility (`backup_project.ps1`) and PostgreSQL custom-format dump/restore scripts (`backup_db.ps1`, `restore_db.ps1`).
 
 ---

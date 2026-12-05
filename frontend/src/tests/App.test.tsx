@@ -158,6 +158,50 @@ function buildDefaultFetchMock() {
         created_at: "2026-12-05T08:00:00Z",
       });
     }
+    if (url.includes("/api/alerts/live")) {
+      return mockJsonResponse({
+        fetched_at_utc: "2026-12-05T08:55:00Z",
+        is_live_feed: true,
+        source_attribution: "Relayed directly from Official NDRRMA BIPAD Portal & DHM Telemetry Stations.",
+        official_notice: "Official emergency authority remains with NDRRMA and DHM.",
+        total_alerts: 1,
+        danger_count: 1,
+        warning_count: 0,
+        items: [
+          {
+            alert_id: "dhm-river-1",
+            alert_source: "Live DHM River Gauge Station",
+            severity: "DANGER",
+            title: "Bagmati at Karmaiya — Above Danger Level",
+            hazard_type: "Flood",
+            district_id: 31,
+            district_name: "Rautahat",
+            basin: "Bagmati",
+            latitude: 27.11,
+            longitude: 85.37,
+            water_level_m: 122.4,
+            warning_level_m: 120.0,
+            danger_level_m: 122.0,
+            rainfall_24h_mm: null,
+            started_at: "2026-12-05T08:50:00Z",
+            expires_at: null,
+            verified: true,
+            description: "River gauge status: ABOVE DANGER LEVEL.",
+          },
+        ],
+      });
+    }
+    if (url.includes("/api/assistant/chat") && init?.method === "POST") {
+      return mockJsonResponse({
+        reply: "Rautahat currently has 1 DANGER river gauge alert at Bagmati Karmaiya.",
+        provider_used: "openai_compatible (http://127.0.0.1:11434/v1)",
+        model_name: "llama3.2",
+        grounded_districts: ["Rautahat"],
+        live_danger_alerts_count: 1,
+        setup_hint: null,
+        disclaimer: "AI Assistant disclaimer.",
+      });
+    }
     return mockJsonResponse([]);
   });
 }
@@ -218,5 +262,23 @@ describe("NDI-CRP Frontend Dashboard", () => {
 
     expect(await screen.findByText(/Elevated Activity Pattern/i)).toBeInTheDocument();
     expect(screen.getByText(/EXPERIMENTAL EDUCATIONAL OUTPUT ONLY/i)).toBeInTheDocument();
+  });
+
+  it("navigates to Live Alerts and opens AI Assistant drawer", async () => {
+    globalThis.fetch = buildDefaultFetchMock();
+    render(<App />);
+
+    await screen.findByText("12,907");
+    fireEvent.click(screen.getByRole("link", { name: /live alerts/i }));
+    expect(
+      await screen.findByRole("heading", { name: /Bagmati at Karmaiya — Above Danger Level/i })
+    ).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: /open ai disaster assistant/i }));
+    const input = await screen.findByPlaceholderText(/Ask about Nepal districts/i);
+    fireEvent.change(input, { target: { value: "Show Rautahat flood danger" } });
+    fireEvent.click(screen.getByRole("button", { name: /send message/i }));
+
+    expect(await screen.findByText(/Rautahat currently has 1 DANGER river gauge alert/i)).toBeInTheDocument();
   });
 });

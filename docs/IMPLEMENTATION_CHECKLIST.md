@@ -53,3 +53,9 @@
 - [x] Create Dockerfiles, `.dockerignore`, `nginx.conf`, and validated `docker-compose.yml` (`docker compose config` exit 0)
 - [x] Complete `docs/BACKUP_AND_RECOVERY.md`, `docs/DEPLOYMENT.md`, and final `README.md` with verified screenshots
 - [x] Execute full live browser QA across all 7 pages, final `pytest` + `vitest` + `vite build`, and prepare internship portfolio notes
+
+## Milestone 8: Live Official Alert Relay & Open-Source AI Assistant
+- [x] Implement `GET /api/alerts/live` relaying real NDRRMA BIPAD `/api/v1/alert/` & DHM Danger/Warning river/rain stations
+- [x] Implement `POST /api/assistant/chat` supporting OpenAI-compatible open-source LLMs (Ollama / Llama 3.2) + PostgreSQL grounded fallback
+- [x] Build frontend `Live Alerts` page (`/alerts` with browser notification opt-in) and floating `AiAssistantDrawer`
+- [x] Verify automated backend (`17/17` Pytest) and frontend (`5/5` Vitest + `vite build`) test suites

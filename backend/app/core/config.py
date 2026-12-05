@@ -40,6 +40,14 @@ class Settings(BaseSettings):
         alias="MODEL_ARTIFACTS_DIR",
     )
     active_model_version: str = Field(default="v1.0.0", alias="ACTIVE_MODEL_VERSION")
+    bipad_api_base_url: str = Field(
+        default="https://bipadportal.gov.np/api/v1",
+        alias="BIPAD_API_BASE_URL",
+    )
+    llm_base_url: str = Field(default="http://127.0.0.1:11434/v1", alias="LLM_BASE_URL")
+    llm_api_key: str = Field(default="ollama", alias="LLM_API_KEY")
+    llm_model: str = Field(default="llama3.2", alias="LLM_MODEL")
+    llm_timeout_seconds: int = Field(default=25, alias="LLM_TIMEOUT_SECONDS")
 
     model_config = SettingsConfigDict(
         env_file=str(PROJECT_ROOT / ".env"),

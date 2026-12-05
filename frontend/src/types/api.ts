@@ -248,3 +248,56 @@ export interface DataSourceItem {
   last_retrieved_at: string | null;
   record_count: number;
 }
+
+export interface LiveAlertItem {
+  alert_id: string;
+  alert_source: string;
+  severity: "DANGER" | "WARNING" | "INFO";
+  title: string;
+  hazard_type: string;
+  district_id: number | null;
+  district_name: string | null;
+  basin: string | null;
+  latitude: number | null;
+  longitude: number | null;
+  water_level_m: number | null;
+  warning_level_m: number | null;
+  danger_level_m: number | null;
+  rainfall_24h_mm: number | null;
+  started_at: string | null;
+  expires_at: string | null;
+  verified: boolean;
+  description: string | null;
+}
+
+export interface LiveAlertsResponse {
+  fetched_at_utc: string;
+  is_live_feed: boolean;
+  source_attribution: string;
+  official_notice: string;
+  total_alerts: number;
+  danger_count: number;
+  warning_count: number;
+  items: LiveAlertItem[];
+}
+
+export interface ChatTurn {
+  role: "user" | "assistant";
+  content: string;
+}
+
+export interface AssistantChatRequest {
+  message: string;
+  history?: ChatTurn[];
+  district_id?: number | null;
+}
+
+export interface AssistantChatResponse {
+  reply: string;
+  provider_used: string;
+  model_name: string;
+  grounded_districts: string[];
+  live_danger_alerts_count: number;
+  setup_hint: string | null;
+  disclaimer: string;
+}
